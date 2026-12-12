@@ -1,0 +1,28 @@
+{
+  "model": "N2",
+  "initialization": "original FLOWR.ROOT pretrained weights",
+  "training": false,
+  "adapters": false,
+  "steps": 100,
+  "common_eval_seed": 202609260,
+  "direction": "replicate modulo 2",
+  "precision": "float32",
+  "tf32": false,
+  "failure_resampling": false,
+  "decoding": {
+    "sanitise": false,
+    "valence_repair": false
+  },
+  "evaluation": {
+    "exhaustiveness": 8,
+    "n_poses": 9,
+    "box_size": [
+      20,
+      20,
+      20
+    ],
+    "cpu": 1,
+    "MaxVina": "maximum signed raw Dock score, conditional on dual success",
+    "DHA": "both scores strictly lower than the corresponding frozen references; failures retained"
+  }
+}

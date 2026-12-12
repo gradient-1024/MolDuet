@@ -1,0 +1,5850 @@
+{
+  "schema_version": 1,
+  "model": "Graph-GA",
+  "dataset": "R10",
+  "tasks": [
+    {
+      "id": "GraphGA__R10_p000_r000",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 0,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100000,
+        9100001
+      ],
+      "embedding_seed": 12710000,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r001",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 1,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100002,
+        9100003
+      ],
+      "embedding_seed": 12710001,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r002",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 2,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100004,
+        9100005
+      ],
+      "embedding_seed": 12710002,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r003",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 3,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100006,
+        9100007
+      ],
+      "embedding_seed": 12710003,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r004",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 4,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100008,
+        9100009
+      ],
+      "embedding_seed": 12710004,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r005",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 5,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100010,
+        9100011
+      ],
+      "embedding_seed": 12710005,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r006",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 6,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100012,
+        9100013
+      ],
+      "embedding_seed": 12710006,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r007",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 7,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100014,
+        9100015
+      ],
+      "embedding_seed": 12710007,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r008",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 8,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100016,
+        9100017
+      ],
+      "embedding_seed": 12710008,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r009",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 9,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9100018,
+        9100019
+      ],
+      "embedding_seed": 12710009,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r010",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 10,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102000,
+        9102001
+      ],
+      "embedding_seed": 12710010,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r011",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 11,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102002,
+        9102003
+      ],
+      "embedding_seed": 12710011,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r012",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 12,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102004,
+        9102005
+      ],
+      "embedding_seed": 12710012,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r013",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 13,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102006,
+        9102007
+      ],
+      "embedding_seed": 12710013,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r014",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 14,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102008,
+        9102009
+      ],
+      "embedding_seed": 12710014,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r015",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 15,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102010,
+        9102011
+      ],
+      "embedding_seed": 12710015,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r016",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 16,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102012,
+        9102013
+      ],
+      "embedding_seed": 12710016,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r017",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 17,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102014,
+        9102015
+      ],
+      "embedding_seed": 12710017,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r018",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 18,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102016,
+        9102017
+      ],
+      "embedding_seed": 12710018,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r019",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 19,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9102018,
+        9102019
+      ],
+      "embedding_seed": 12710019,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r020",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 20,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104000,
+        9104001
+      ],
+      "embedding_seed": 12710020,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r021",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 21,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104002,
+        9104003
+      ],
+      "embedding_seed": 12710021,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r022",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 22,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104004,
+        9104005
+      ],
+      "embedding_seed": 12710022,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r023",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 23,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104006,
+        9104007
+      ],
+      "embedding_seed": 12710023,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r024",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 24,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104008,
+        9104009
+      ],
+      "embedding_seed": 12710024,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r025",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 25,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104010,
+        9104011
+      ],
+      "embedding_seed": 12710025,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r026",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 26,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104012,
+        9104013
+      ],
+      "embedding_seed": 12710026,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r027",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 27,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104014,
+        9104015
+      ],
+      "embedding_seed": 12710027,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r028",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 28,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104016,
+        9104017
+      ],
+      "embedding_seed": 12710028,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r029",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 29,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9104018,
+        9104019
+      ],
+      "embedding_seed": 12710029,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r030",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 30,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9106000,
+        9106001
+      ],
+      "embedding_seed": 12710030,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p000_r031",
+      "dataset": "R10",
+      "pair": 0,
+      "pair_id": "pair_00",
+      "replicate": 31,
+      "receptors": [
+        "target_000",
+        "target_001"
+      ],
+      "dock_seeds": [
+        9106002,
+        9106003
+      ],
+      "embedding_seed": 12710031,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r000",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 0,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100020,
+        9100021
+      ],
+      "embedding_seed": 12710100,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r001",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 1,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100022,
+        9100023
+      ],
+      "embedding_seed": 12710101,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r002",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 2,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100024,
+        9100025
+      ],
+      "embedding_seed": 12710102,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r003",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 3,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100026,
+        9100027
+      ],
+      "embedding_seed": 12710103,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r004",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 4,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100028,
+        9100029
+      ],
+      "embedding_seed": 12710104,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r005",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 5,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100030,
+        9100031
+      ],
+      "embedding_seed": 12710105,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r006",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 6,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100032,
+        9100033
+      ],
+      "embedding_seed": 12710106,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r007",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 7,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100034,
+        9100035
+      ],
+      "embedding_seed": 12710107,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r008",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 8,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100036,
+        9100037
+      ],
+      "embedding_seed": 12710108,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r009",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 9,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9100038,
+        9100039
+      ],
+      "embedding_seed": 12710109,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r010",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 10,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102020,
+        9102021
+      ],
+      "embedding_seed": 12710110,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r011",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 11,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102022,
+        9102023
+      ],
+      "embedding_seed": 12710111,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r012",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 12,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102024,
+        9102025
+      ],
+      "embedding_seed": 12710112,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r013",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 13,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102026,
+        9102027
+      ],
+      "embedding_seed": 12710113,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r014",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 14,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102028,
+        9102029
+      ],
+      "embedding_seed": 12710114,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r015",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 15,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102030,
+        9102031
+      ],
+      "embedding_seed": 12710115,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r016",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 16,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102032,
+        9102033
+      ],
+      "embedding_seed": 12710116,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r017",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 17,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102034,
+        9102035
+      ],
+      "embedding_seed": 12710117,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r018",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 18,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102036,
+        9102037
+      ],
+      "embedding_seed": 12710118,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r019",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 19,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9102038,
+        9102039
+      ],
+      "embedding_seed": 12710119,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r020",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 20,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104020,
+        9104021
+      ],
+      "embedding_seed": 12710120,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r021",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 21,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104022,
+        9104023
+      ],
+      "embedding_seed": 12710121,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r022",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 22,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104024,
+        9104025
+      ],
+      "embedding_seed": 12710122,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r023",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 23,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104026,
+        9104027
+      ],
+      "embedding_seed": 12710123,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r024",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 24,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104028,
+        9104029
+      ],
+      "embedding_seed": 12710124,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r025",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 25,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104030,
+        9104031
+      ],
+      "embedding_seed": 12710125,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r026",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 26,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104032,
+        9104033
+      ],
+      "embedding_seed": 12710126,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r027",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 27,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104034,
+        9104035
+      ],
+      "embedding_seed": 12710127,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r028",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 28,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104036,
+        9104037
+      ],
+      "embedding_seed": 12710128,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r029",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 29,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9104038,
+        9104039
+      ],
+      "embedding_seed": 12710129,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r030",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 30,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9106020,
+        9106021
+      ],
+      "embedding_seed": 12710130,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p001_r031",
+      "dataset": "R10",
+      "pair": 1,
+      "pair_id": "pair_01",
+      "replicate": 31,
+      "receptors": [
+        "target_002",
+        "target_003"
+      ],
+      "dock_seeds": [
+        9106022,
+        9106023
+      ],
+      "embedding_seed": 12710131,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r000",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 0,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100040,
+        9100041
+      ],
+      "embedding_seed": 12710200,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r001",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 1,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100042,
+        9100043
+      ],
+      "embedding_seed": 12710201,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r002",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 2,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100044,
+        9100045
+      ],
+      "embedding_seed": 12710202,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r003",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 3,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100046,
+        9100047
+      ],
+      "embedding_seed": 12710203,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r004",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 4,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100048,
+        9100049
+      ],
+      "embedding_seed": 12710204,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r005",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 5,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100050,
+        9100051
+      ],
+      "embedding_seed": 12710205,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r006",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 6,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100052,
+        9100053
+      ],
+      "embedding_seed": 12710206,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r007",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 7,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100054,
+        9100055
+      ],
+      "embedding_seed": 12710207,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r008",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 8,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100056,
+        9100057
+      ],
+      "embedding_seed": 12710208,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r009",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 9,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9100058,
+        9100059
+      ],
+      "embedding_seed": 12710209,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r010",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 10,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102040,
+        9102041
+      ],
+      "embedding_seed": 12710210,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r011",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 11,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102042,
+        9102043
+      ],
+      "embedding_seed": 12710211,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r012",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 12,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102044,
+        9102045
+      ],
+      "embedding_seed": 12710212,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r013",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 13,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102046,
+        9102047
+      ],
+      "embedding_seed": 12710213,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r014",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 14,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102048,
+        9102049
+      ],
+      "embedding_seed": 12710214,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r015",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 15,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102050,
+        9102051
+      ],
+      "embedding_seed": 12710215,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r016",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 16,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102052,
+        9102053
+      ],
+      "embedding_seed": 12710216,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r017",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 17,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102054,
+        9102055
+      ],
+      "embedding_seed": 12710217,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r018",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 18,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102056,
+        9102057
+      ],
+      "embedding_seed": 12710218,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r019",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 19,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9102058,
+        9102059
+      ],
+      "embedding_seed": 12710219,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r020",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 20,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104040,
+        9104041
+      ],
+      "embedding_seed": 12710220,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r021",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 21,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104042,
+        9104043
+      ],
+      "embedding_seed": 12710221,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r022",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 22,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104044,
+        9104045
+      ],
+      "embedding_seed": 12710222,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r023",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 23,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104046,
+        9104047
+      ],
+      "embedding_seed": 12710223,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r024",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 24,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104048,
+        9104049
+      ],
+      "embedding_seed": 12710224,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r025",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 25,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104050,
+        9104051
+      ],
+      "embedding_seed": 12710225,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r026",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 26,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104052,
+        9104053
+      ],
+      "embedding_seed": 12710226,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r027",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 27,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104054,
+        9104055
+      ],
+      "embedding_seed": 12710227,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r028",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 28,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104056,
+        9104057
+      ],
+      "embedding_seed": 12710228,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r029",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 29,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9104058,
+        9104059
+      ],
+      "embedding_seed": 12710229,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r030",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 30,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9106040,
+        9106041
+      ],
+      "embedding_seed": 12710230,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p002_r031",
+      "dataset": "R10",
+      "pair": 2,
+      "pair_id": "pair_02",
+      "replicate": 31,
+      "receptors": [
+        "target_004",
+        "target_005"
+      ],
+      "dock_seeds": [
+        9106042,
+        9106043
+      ],
+      "embedding_seed": 12710231,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r000",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 0,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100060,
+        9100061
+      ],
+      "embedding_seed": 12710300,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r001",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 1,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100062,
+        9100063
+      ],
+      "embedding_seed": 12710301,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r002",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 2,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100064,
+        9100065
+      ],
+      "embedding_seed": 12710302,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r003",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 3,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100066,
+        9100067
+      ],
+      "embedding_seed": 12710303,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r004",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 4,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100068,
+        9100069
+      ],
+      "embedding_seed": 12710304,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r005",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 5,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100070,
+        9100071
+      ],
+      "embedding_seed": 12710305,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r006",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 6,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100072,
+        9100073
+      ],
+      "embedding_seed": 12710306,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r007",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 7,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100074,
+        9100075
+      ],
+      "embedding_seed": 12710307,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r008",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 8,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100076,
+        9100077
+      ],
+      "embedding_seed": 12710308,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r009",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 9,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9100078,
+        9100079
+      ],
+      "embedding_seed": 12710309,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r010",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 10,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102060,
+        9102061
+      ],
+      "embedding_seed": 12710310,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r011",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 11,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102062,
+        9102063
+      ],
+      "embedding_seed": 12710311,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r012",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 12,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102064,
+        9102065
+      ],
+      "embedding_seed": 12710312,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r013",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 13,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102066,
+        9102067
+      ],
+      "embedding_seed": 12710313,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r014",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 14,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102068,
+        9102069
+      ],
+      "embedding_seed": 12710314,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r015",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 15,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102070,
+        9102071
+      ],
+      "embedding_seed": 12710315,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r016",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 16,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102072,
+        9102073
+      ],
+      "embedding_seed": 12710316,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r017",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 17,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102074,
+        9102075
+      ],
+      "embedding_seed": 12710317,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r018",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 18,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102076,
+        9102077
+      ],
+      "embedding_seed": 12710318,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r019",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 19,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9102078,
+        9102079
+      ],
+      "embedding_seed": 12710319,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r020",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 20,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104060,
+        9104061
+      ],
+      "embedding_seed": 12710320,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r021",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 21,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104062,
+        9104063
+      ],
+      "embedding_seed": 12710321,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r022",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 22,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104064,
+        9104065
+      ],
+      "embedding_seed": 12710322,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r023",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 23,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104066,
+        9104067
+      ],
+      "embedding_seed": 12710323,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r024",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 24,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104068,
+        9104069
+      ],
+      "embedding_seed": 12710324,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r025",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 25,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104070,
+        9104071
+      ],
+      "embedding_seed": 12710325,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r026",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 26,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104072,
+        9104073
+      ],
+      "embedding_seed": 12710326,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r027",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 27,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104074,
+        9104075
+      ],
+      "embedding_seed": 12710327,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r028",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 28,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104076,
+        9104077
+      ],
+      "embedding_seed": 12710328,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r029",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 29,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9104078,
+        9104079
+      ],
+      "embedding_seed": 12710329,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r030",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 30,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9106060,
+        9106061
+      ],
+      "embedding_seed": 12710330,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p003_r031",
+      "dataset": "R10",
+      "pair": 3,
+      "pair_id": "pair_03",
+      "replicate": 31,
+      "receptors": [
+        "target_006",
+        "target_007"
+      ],
+      "dock_seeds": [
+        9106062,
+        9106063
+      ],
+      "embedding_seed": 12710331,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r000",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 0,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100080,
+        9100081
+      ],
+      "embedding_seed": 12710400,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r001",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 1,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100082,
+        9100083
+      ],
+      "embedding_seed": 12710401,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r002",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 2,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100084,
+        9100085
+      ],
+      "embedding_seed": 12710402,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r003",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 3,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100086,
+        9100087
+      ],
+      "embedding_seed": 12710403,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r004",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 4,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100088,
+        9100089
+      ],
+      "embedding_seed": 12710404,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r005",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 5,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100090,
+        9100091
+      ],
+      "embedding_seed": 12710405,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r006",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 6,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100092,
+        9100093
+      ],
+      "embedding_seed": 12710406,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r007",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 7,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100094,
+        9100095
+      ],
+      "embedding_seed": 12710407,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r008",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 8,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100096,
+        9100097
+      ],
+      "embedding_seed": 12710408,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r009",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 9,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9100098,
+        9100099
+      ],
+      "embedding_seed": 12710409,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r010",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 10,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102080,
+        9102081
+      ],
+      "embedding_seed": 12710410,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r011",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 11,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102082,
+        9102083
+      ],
+      "embedding_seed": 12710411,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r012",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 12,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102084,
+        9102085
+      ],
+      "embedding_seed": 12710412,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r013",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 13,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102086,
+        9102087
+      ],
+      "embedding_seed": 12710413,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r014",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 14,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102088,
+        9102089
+      ],
+      "embedding_seed": 12710414,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r015",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 15,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102090,
+        9102091
+      ],
+      "embedding_seed": 12710415,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r016",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 16,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102092,
+        9102093
+      ],
+      "embedding_seed": 12710416,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r017",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 17,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102094,
+        9102095
+      ],
+      "embedding_seed": 12710417,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r018",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 18,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102096,
+        9102097
+      ],
+      "embedding_seed": 12710418,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r019",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 19,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9102098,
+        9102099
+      ],
+      "embedding_seed": 12710419,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r020",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 20,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104080,
+        9104081
+      ],
+      "embedding_seed": 12710420,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r021",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 21,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104082,
+        9104083
+      ],
+      "embedding_seed": 12710421,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r022",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 22,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104084,
+        9104085
+      ],
+      "embedding_seed": 12710422,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r023",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 23,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104086,
+        9104087
+      ],
+      "embedding_seed": 12710423,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r024",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 24,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104088,
+        9104089
+      ],
+      "embedding_seed": 12710424,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r025",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 25,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104090,
+        9104091
+      ],
+      "embedding_seed": 12710425,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r026",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 26,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104092,
+        9104093
+      ],
+      "embedding_seed": 12710426,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r027",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 27,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104094,
+        9104095
+      ],
+      "embedding_seed": 12710427,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r028",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 28,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104096,
+        9104097
+      ],
+      "embedding_seed": 12710428,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r029",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 29,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9104098,
+        9104099
+      ],
+      "embedding_seed": 12710429,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r030",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 30,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9106080,
+        9106081
+      ],
+      "embedding_seed": 12710430,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p004_r031",
+      "dataset": "R10",
+      "pair": 4,
+      "pair_id": "pair_04",
+      "replicate": 31,
+      "receptors": [
+        "target_008",
+        "target_009"
+      ],
+      "dock_seeds": [
+        9106082,
+        9106083
+      ],
+      "embedding_seed": 12710431,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r000",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 0,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100100,
+        9100101
+      ],
+      "embedding_seed": 12710500,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r001",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 1,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100102,
+        9100103
+      ],
+      "embedding_seed": 12710501,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r002",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 2,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100104,
+        9100105
+      ],
+      "embedding_seed": 12710502,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r003",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 3,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100106,
+        9100107
+      ],
+      "embedding_seed": 12710503,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r004",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 4,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100108,
+        9100109
+      ],
+      "embedding_seed": 12710504,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r005",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 5,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100110,
+        9100111
+      ],
+      "embedding_seed": 12710505,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r006",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 6,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100112,
+        9100113
+      ],
+      "embedding_seed": 12710506,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r007",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 7,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100114,
+        9100115
+      ],
+      "embedding_seed": 12710507,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r008",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 8,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100116,
+        9100117
+      ],
+      "embedding_seed": 12710508,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r009",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 9,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9100118,
+        9100119
+      ],
+      "embedding_seed": 12710509,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r010",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 10,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102100,
+        9102101
+      ],
+      "embedding_seed": 12710510,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r011",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 11,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102102,
+        9102103
+      ],
+      "embedding_seed": 12710511,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r012",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 12,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102104,
+        9102105
+      ],
+      "embedding_seed": 12710512,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r013",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 13,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102106,
+        9102107
+      ],
+      "embedding_seed": 12710513,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r014",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 14,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102108,
+        9102109
+      ],
+      "embedding_seed": 12710514,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r015",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 15,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102110,
+        9102111
+      ],
+      "embedding_seed": 12710515,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r016",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 16,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102112,
+        9102113
+      ],
+      "embedding_seed": 12710516,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r017",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 17,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102114,
+        9102115
+      ],
+      "embedding_seed": 12710517,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r018",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 18,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102116,
+        9102117
+      ],
+      "embedding_seed": 12710518,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r019",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 19,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9102118,
+        9102119
+      ],
+      "embedding_seed": 12710519,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r020",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 20,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104100,
+        9104101
+      ],
+      "embedding_seed": 12710520,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r021",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 21,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104102,
+        9104103
+      ],
+      "embedding_seed": 12710521,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r022",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 22,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104104,
+        9104105
+      ],
+      "embedding_seed": 12710522,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r023",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 23,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104106,
+        9104107
+      ],
+      "embedding_seed": 12710523,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r024",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 24,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104108,
+        9104109
+      ],
+      "embedding_seed": 12710524,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r025",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 25,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104110,
+        9104111
+      ],
+      "embedding_seed": 12710525,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r026",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 26,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104112,
+        9104113
+      ],
+      "embedding_seed": 12710526,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r027",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 27,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104114,
+        9104115
+      ],
+      "embedding_seed": 12710527,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r028",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 28,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104116,
+        9104117
+      ],
+      "embedding_seed": 12710528,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r029",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 29,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9104118,
+        9104119
+      ],
+      "embedding_seed": 12710529,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r030",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 30,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9106100,
+        9106101
+      ],
+      "embedding_seed": 12710530,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p005_r031",
+      "dataset": "R10",
+      "pair": 5,
+      "pair_id": "pair_05",
+      "replicate": 31,
+      "receptors": [
+        "target_010",
+        "target_011"
+      ],
+      "dock_seeds": [
+        9106102,
+        9106103
+      ],
+      "embedding_seed": 12710531,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r000",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 0,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100120,
+        9100121
+      ],
+      "embedding_seed": 12710600,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r001",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 1,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100122,
+        9100123
+      ],
+      "embedding_seed": 12710601,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r002",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 2,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100124,
+        9100125
+      ],
+      "embedding_seed": 12710602,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r003",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 3,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100126,
+        9100127
+      ],
+      "embedding_seed": 12710603,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r004",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 4,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100128,
+        9100129
+      ],
+      "embedding_seed": 12710604,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r005",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 5,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100130,
+        9100131
+      ],
+      "embedding_seed": 12710605,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r006",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 6,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100132,
+        9100133
+      ],
+      "embedding_seed": 12710606,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r007",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 7,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100134,
+        9100135
+      ],
+      "embedding_seed": 12710607,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r008",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 8,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100136,
+        9100137
+      ],
+      "embedding_seed": 12710608,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r009",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 9,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9100138,
+        9100139
+      ],
+      "embedding_seed": 12710609,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r010",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 10,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102120,
+        9102121
+      ],
+      "embedding_seed": 12710610,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r011",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 11,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102122,
+        9102123
+      ],
+      "embedding_seed": 12710611,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r012",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 12,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102124,
+        9102125
+      ],
+      "embedding_seed": 12710612,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r013",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 13,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102126,
+        9102127
+      ],
+      "embedding_seed": 12710613,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r014",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 14,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102128,
+        9102129
+      ],
+      "embedding_seed": 12710614,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r015",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 15,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102130,
+        9102131
+      ],
+      "embedding_seed": 12710615,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r016",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 16,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102132,
+        9102133
+      ],
+      "embedding_seed": 12710616,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r017",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 17,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102134,
+        9102135
+      ],
+      "embedding_seed": 12710617,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r018",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 18,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102136,
+        9102137
+      ],
+      "embedding_seed": 12710618,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r019",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 19,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9102138,
+        9102139
+      ],
+      "embedding_seed": 12710619,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r020",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 20,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104120,
+        9104121
+      ],
+      "embedding_seed": 12710620,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r021",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 21,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104122,
+        9104123
+      ],
+      "embedding_seed": 12710621,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r022",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 22,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104124,
+        9104125
+      ],
+      "embedding_seed": 12710622,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r023",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 23,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104126,
+        9104127
+      ],
+      "embedding_seed": 12710623,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r024",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 24,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104128,
+        9104129
+      ],
+      "embedding_seed": 12710624,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r025",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 25,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104130,
+        9104131
+      ],
+      "embedding_seed": 12710625,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r026",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 26,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104132,
+        9104133
+      ],
+      "embedding_seed": 12710626,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r027",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 27,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104134,
+        9104135
+      ],
+      "embedding_seed": 12710627,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r028",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 28,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104136,
+        9104137
+      ],
+      "embedding_seed": 12710628,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r029",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 29,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9104138,
+        9104139
+      ],
+      "embedding_seed": 12710629,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r030",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 30,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9106120,
+        9106121
+      ],
+      "embedding_seed": 12710630,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p006_r031",
+      "dataset": "R10",
+      "pair": 6,
+      "pair_id": "pair_06",
+      "replicate": 31,
+      "receptors": [
+        "target_012",
+        "target_013"
+      ],
+      "dock_seeds": [
+        9106122,
+        9106123
+      ],
+      "embedding_seed": 12710631,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r000",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 0,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100140,
+        9100141
+      ],
+      "embedding_seed": 12710700,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r001",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 1,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100142,
+        9100143
+      ],
+      "embedding_seed": 12710701,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r002",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 2,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100144,
+        9100145
+      ],
+      "embedding_seed": 12710702,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r003",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 3,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100146,
+        9100147
+      ],
+      "embedding_seed": 12710703,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r004",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 4,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100148,
+        9100149
+      ],
+      "embedding_seed": 12710704,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r005",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 5,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100150,
+        9100151
+      ],
+      "embedding_seed": 12710705,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r006",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 6,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100152,
+        9100153
+      ],
+      "embedding_seed": 12710706,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r007",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 7,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100154,
+        9100155
+      ],
+      "embedding_seed": 12710707,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r008",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 8,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100156,
+        9100157
+      ],
+      "embedding_seed": 12710708,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r009",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 9,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9100158,
+        9100159
+      ],
+      "embedding_seed": 12710709,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r010",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 10,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102140,
+        9102141
+      ],
+      "embedding_seed": 12710710,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r011",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 11,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102142,
+        9102143
+      ],
+      "embedding_seed": 12710711,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r012",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 12,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102144,
+        9102145
+      ],
+      "embedding_seed": 12710712,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r013",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 13,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102146,
+        9102147
+      ],
+      "embedding_seed": 12710713,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r014",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 14,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102148,
+        9102149
+      ],
+      "embedding_seed": 12710714,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r015",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 15,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102150,
+        9102151
+      ],
+      "embedding_seed": 12710715,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r016",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 16,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102152,
+        9102153
+      ],
+      "embedding_seed": 12710716,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r017",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 17,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102154,
+        9102155
+      ],
+      "embedding_seed": 12710717,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r018",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 18,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102156,
+        9102157
+      ],
+      "embedding_seed": 12710718,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r019",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 19,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9102158,
+        9102159
+      ],
+      "embedding_seed": 12710719,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r020",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 20,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104140,
+        9104141
+      ],
+      "embedding_seed": 12710720,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r021",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 21,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104142,
+        9104143
+      ],
+      "embedding_seed": 12710721,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r022",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 22,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104144,
+        9104145
+      ],
+      "embedding_seed": 12710722,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r023",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 23,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104146,
+        9104147
+      ],
+      "embedding_seed": 12710723,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r024",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 24,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104148,
+        9104149
+      ],
+      "embedding_seed": 12710724,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r025",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 25,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104150,
+        9104151
+      ],
+      "embedding_seed": 12710725,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r026",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 26,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104152,
+        9104153
+      ],
+      "embedding_seed": 12710726,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r027",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 27,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104154,
+        9104155
+      ],
+      "embedding_seed": 12710727,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r028",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 28,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104156,
+        9104157
+      ],
+      "embedding_seed": 12710728,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r029",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 29,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9104158,
+        9104159
+      ],
+      "embedding_seed": 12710729,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r030",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 30,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9106140,
+        9106141
+      ],
+      "embedding_seed": 12710730,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p007_r031",
+      "dataset": "R10",
+      "pair": 7,
+      "pair_id": "pair_07",
+      "replicate": 31,
+      "receptors": [
+        "target_014",
+        "target_015"
+      ],
+      "dock_seeds": [
+        9106142,
+        9106143
+      ],
+      "embedding_seed": 12710731,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r000",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 0,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100160,
+        9100161
+      ],
+      "embedding_seed": 12710800,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r001",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 1,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100162,
+        9100163
+      ],
+      "embedding_seed": 12710801,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r002",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 2,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100164,
+        9100165
+      ],
+      "embedding_seed": 12710802,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r003",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 3,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100166,
+        9100167
+      ],
+      "embedding_seed": 12710803,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r004",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 4,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100168,
+        9100169
+      ],
+      "embedding_seed": 12710804,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r005",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 5,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100170,
+        9100171
+      ],
+      "embedding_seed": 12710805,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r006",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 6,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100172,
+        9100173
+      ],
+      "embedding_seed": 12710806,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r007",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 7,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100174,
+        9100175
+      ],
+      "embedding_seed": 12710807,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r008",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 8,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100176,
+        9100177
+      ],
+      "embedding_seed": 12710808,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r009",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 9,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9100178,
+        9100179
+      ],
+      "embedding_seed": 12710809,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r010",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 10,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102160,
+        9102161
+      ],
+      "embedding_seed": 12710810,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r011",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 11,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102162,
+        9102163
+      ],
+      "embedding_seed": 12710811,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r012",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 12,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102164,
+        9102165
+      ],
+      "embedding_seed": 12710812,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r013",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 13,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102166,
+        9102167
+      ],
+      "embedding_seed": 12710813,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r014",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 14,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102168,
+        9102169
+      ],
+      "embedding_seed": 12710814,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r015",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 15,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102170,
+        9102171
+      ],
+      "embedding_seed": 12710815,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r016",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 16,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102172,
+        9102173
+      ],
+      "embedding_seed": 12710816,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r017",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 17,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102174,
+        9102175
+      ],
+      "embedding_seed": 12710817,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r018",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 18,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102176,
+        9102177
+      ],
+      "embedding_seed": 12710818,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r019",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 19,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9102178,
+        9102179
+      ],
+      "embedding_seed": 12710819,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r020",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 20,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104160,
+        9104161
+      ],
+      "embedding_seed": 12710820,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r021",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 21,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104162,
+        9104163
+      ],
+      "embedding_seed": 12710821,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r022",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 22,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104164,
+        9104165
+      ],
+      "embedding_seed": 12710822,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r023",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 23,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104166,
+        9104167
+      ],
+      "embedding_seed": 12710823,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r024",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 24,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104168,
+        9104169
+      ],
+      "embedding_seed": 12710824,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r025",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 25,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104170,
+        9104171
+      ],
+      "embedding_seed": 12710825,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r026",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 26,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104172,
+        9104173
+      ],
+      "embedding_seed": 12710826,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r027",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 27,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104174,
+        9104175
+      ],
+      "embedding_seed": 12710827,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r028",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 28,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104176,
+        9104177
+      ],
+      "embedding_seed": 12710828,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r029",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 29,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9104178,
+        9104179
+      ],
+      "embedding_seed": 12710829,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r030",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 30,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9106160,
+        9106161
+      ],
+      "embedding_seed": 12710830,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p008_r031",
+      "dataset": "R10",
+      "pair": 8,
+      "pair_id": "pair_08",
+      "replicate": 31,
+      "receptors": [
+        "target_016",
+        "target_017"
+      ],
+      "dock_seeds": [
+        9106162,
+        9106163
+      ],
+      "embedding_seed": 12710831,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r000",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 0,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100180,
+        9100181
+      ],
+      "embedding_seed": 12710900,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r001",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 1,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100182,
+        9100183
+      ],
+      "embedding_seed": 12710901,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r002",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 2,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100184,
+        9100185
+      ],
+      "embedding_seed": 12710902,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r003",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 3,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100186,
+        9100187
+      ],
+      "embedding_seed": 12710903,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r004",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 4,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100188,
+        9100189
+      ],
+      "embedding_seed": 12710904,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r005",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 5,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100190,
+        9100191
+      ],
+      "embedding_seed": 12710905,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r006",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 6,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100192,
+        9100193
+      ],
+      "embedding_seed": 12710906,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r007",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 7,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100194,
+        9100195
+      ],
+      "embedding_seed": 12710907,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r008",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 8,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100196,
+        9100197
+      ],
+      "embedding_seed": 12710908,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r009",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 9,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9100198,
+        9100199
+      ],
+      "embedding_seed": 12710909,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r010",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 10,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102180,
+        9102181
+      ],
+      "embedding_seed": 12710910,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r011",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 11,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102182,
+        9102183
+      ],
+      "embedding_seed": 12710911,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r012",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 12,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102184,
+        9102185
+      ],
+      "embedding_seed": 12710912,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r013",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 13,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102186,
+        9102187
+      ],
+      "embedding_seed": 12710913,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r014",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 14,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102188,
+        9102189
+      ],
+      "embedding_seed": 12710914,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r015",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 15,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102190,
+        9102191
+      ],
+      "embedding_seed": 12710915,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r016",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 16,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102192,
+        9102193
+      ],
+      "embedding_seed": 12710916,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r017",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 17,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102194,
+        9102195
+      ],
+      "embedding_seed": 12710917,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r018",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 18,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102196,
+        9102197
+      ],
+      "embedding_seed": 12710918,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r019",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 19,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9102198,
+        9102199
+      ],
+      "embedding_seed": 12710919,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r020",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 20,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104180,
+        9104181
+      ],
+      "embedding_seed": 12710920,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r021",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 21,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104182,
+        9104183
+      ],
+      "embedding_seed": 12710921,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r022",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 22,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104184,
+        9104185
+      ],
+      "embedding_seed": 12710922,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r023",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 23,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104186,
+        9104187
+      ],
+      "embedding_seed": 12710923,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r024",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 24,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104188,
+        9104189
+      ],
+      "embedding_seed": 12710924,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r025",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 25,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104190,
+        9104191
+      ],
+      "embedding_seed": 12710925,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r026",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 26,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104192,
+        9104193
+      ],
+      "embedding_seed": 12710926,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r027",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 27,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104194,
+        9104195
+      ],
+      "embedding_seed": 12710927,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r028",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 28,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104196,
+        9104197
+      ],
+      "embedding_seed": 12710928,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r029",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 29,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9104198,
+        9104199
+      ],
+      "embedding_seed": 12710929,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r030",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 30,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9106180,
+        9106181
+      ],
+      "embedding_seed": 12710930,
+      "reference_complete": true
+    },
+    {
+      "id": "GraphGA__R10_p009_r031",
+      "dataset": "R10",
+      "pair": 9,
+      "pair_id": "pair_09",
+      "replicate": 31,
+      "receptors": [
+        "target_018",
+        "target_019"
+      ],
+      "dock_seeds": [
+        9106182,
+        9106183
+      ],
+      "embedding_seed": 12710931,
+      "reference_complete": true
+    }
+  ],
+  "receptors": {
+    "target_000": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_000/pdbqt.pdbqt",
+      "center": [
+        153.70208740234375,
+        115.04704284667969,
+        154.65293884277344
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_001": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_001/pdbqt.pdbqt",
+      "center": [
+        114.7781982421875,
+        107.02262878417969,
+        108.98965454101562
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_002": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_002/pdbqt.pdbqt",
+      "center": [
+        -0.12531107664108276,
+        -9.976356506347656,
+        -51.843509674072266
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_003": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_003/pdbqt.pdbqt",
+      "center": [
+        139.27272033691406,
+        136.7834930419922,
+        166.58802795410156
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_004": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_004/pdbqt.pdbqt",
+      "center": [
+        132.39230346679688,
+        133.32102966308594,
+        160.07400512695312
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_005": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_005/pdbqt.pdbqt",
+      "center": [
+        -14.905966758728027,
+        -9.283400535583496,
+        -34.88813400268555
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_006": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_006/pdbqt.pdbqt",
+      "center": [
+        -14.028812408447266,
+        -9.152432441711426,
+        11.902992248535156
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_007": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_007/pdbqt.pdbqt",
+      "center": [
+        -15.440784454345703,
+        25.013151168823242,
+        29.524858474731445
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_008": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_008/pdbqt.pdbqt",
+      "center": [
+        -1.3999749422073364,
+        19.683835983276367,
+        51.752403259277344
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_009": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_009/pdbqt.pdbqt",
+      "center": [
+        -102.73736572265625,
+        69.5215072631836,
+        1.791946291923523
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_010": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_010/pdbqt.pdbqt",
+      "center": [
+        8.054686546325684,
+        -18.276792526245117,
+        9.324345588684082
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_011": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_011/pdbqt.pdbqt",
+      "center": [
+        26.536144256591797,
+        7.940833568572998,
+        18.230695724487305
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_012": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_012/pdbqt.pdbqt",
+      "center": [
+        82.78854370117188,
+        11.677081108093262,
+        19.82399559020996
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_013": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_013/pdbqt.pdbqt",
+      "center": [
+        168.31910705566406,
+        63.8034782409668,
+        -21.574323654174805
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_014": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_014/pdbqt.pdbqt",
+      "center": [
+        -18.47486686706543,
+        12.42899227142334,
+        4.234221935272217
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_015": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_015/pdbqt.pdbqt",
+      "center": [
+        39.2415657043457,
+        -41.615135192871094,
+        71.82625579833984
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_016": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_016/pdbqt.pdbqt",
+      "center": [
+        126.25685119628906,
+        143.10594177246094,
+        145.26547241210938
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_017": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_017/pdbqt.pdbqt",
+      "center": [
+        12.925186157226562,
+        -6.809480667114258,
+        23.79771614074707
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_018": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_018/pdbqt.pdbqt",
+      "center": [
+        -21.986051559448242,
+        -18.68979835510254,
+        -23.960023880004883
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "target_019": {
+      "pdbqt": "data/evaluation_inputs/receptors/target_019/pdbqt.pdbqt",
+      "center": [
+        20.83368682861328,
+        -6.16858434677124,
+        -6.474870681762695
+      ],
+      "box_size": [
+        20,
+        20,
+        20
+      ]
+    }
+  },
+  "references": {
+    "target_000": {
+      "success": true,
+      "score": -9.064,
+      "seed": 12700000,
+      "reference_record": "data/evaluation_inputs/references/target_000/REFERENCE.json"
+    },
+    "target_001": {
+      "success": true,
+      "score": -12.02,
+      "seed": 12700001,
+      "reference_record": "data/evaluation_inputs/references/target_001/REFERENCE.json"
+    },
+    "target_002": {
+      "success": true,
+      "score": -8.88,
+      "seed": 12700002,
+      "reference_record": "data/evaluation_inputs/references/target_002/REFERENCE.json"
+    },
+    "target_003": {
+      "success": true,
+      "score": -7.96,
+      "seed": 12700003,
+      "reference_record": "data/evaluation_inputs/references/target_003/REFERENCE.json"
+    },
+    "target_004": {
+      "success": true,
+      "score": -10.953,
+      "seed": 12700004,
+      "reference_record": "data/evaluation_inputs/references/target_004/REFERENCE.json"
+    },
+    "target_005": {
+      "success": true,
+      "score": -10.001,
+      "seed": 12700005,
+      "reference_record": "data/evaluation_inputs/references/target_005/REFERENCE.json"
+    },
+    "target_006": {
+      "success": true,
+      "score": -10.909,
+      "seed": 12700006,
+      "reference_record": "data/evaluation_inputs/references/target_006/REFERENCE.json"
+    },
+    "target_007": {
+      "success": true,
+      "score": -7.991,
+      "seed": 12700007,
+      "reference_record": "data/evaluation_inputs/references/target_007/REFERENCE.json"
+    },
+    "target_008": {
+      "success": true,
+      "score": -7.97,
+      "seed": 12700008,
+      "reference_record": "data/evaluation_inputs/references/target_008/REFERENCE.json"
+    },
+    "target_009": {
+      "success": true,
+      "score": -8.627,
+      "seed": 12700009,
+      "reference_record": "data/evaluation_inputs/references/target_009/REFERENCE.json"
+    },
+    "target_010": {
+      "success": true,
+      "score": -10.021,
+      "seed": 12700010,
+      "reference_record": "data/evaluation_inputs/references/target_010/REFERENCE.json"
+    },
+    "target_011": {
+      "success": true,
+      "score": -8.755,
+      "seed": 12700011,
+      "reference_record": "data/evaluation_inputs/references/target_011/REFERENCE.json"
+    },
+    "target_012": {
+      "success": true,
+      "score": -8.914,
+      "seed": 12700012,
+      "reference_record": "data/evaluation_inputs/references/target_012/REFERENCE.json"
+    },
+    "target_013": {
+      "success": true,
+      "score": -10.269,
+      "seed": 12700013,
+      "reference_record": "data/evaluation_inputs/references/target_013/REFERENCE.json"
+    },
+    "target_014": {
+      "success": true,
+      "score": -10.426,
+      "seed": 12700014,
+      "reference_record": "data/evaluation_inputs/references/target_014/REFERENCE.json"
+    },
+    "target_015": {
+      "success": true,
+      "score": -8.357,
+      "seed": 12700015,
+      "reference_record": "data/evaluation_inputs/references/target_015/REFERENCE.json"
+    },
+    "target_016": {
+      "success": true,
+      "score": -7.306,
+      "seed": 12700016,
+      "reference_record": "data/evaluation_inputs/references/target_016/REFERENCE.json"
+    },
+    "target_017": {
+      "success": true,
+      "score": -11.619,
+      "seed": 12700017,
+      "reference_record": "data/evaluation_inputs/references/target_017/REFERENCE.json"
+    },
+    "target_018": {
+      "success": true,
+      "score": -7.103,
+      "seed": 12700018,
+      "reference_record": "data/evaluation_inputs/references/target_018/REFERENCE.json"
+    },
+    "target_019": {
+      "success": true,
+      "score": -8.465,
+      "seed": 12700019,
+      "reference_record": "data/evaluation_inputs/references/target_019/REFERENCE.json"
+    }
+  },
+  "protocol": {
+    "rdkit": "2024.03.4",
+    "meeko": "0.5.1",
+    "vina": "1.2.7",
+    "box_size": [
+      20,
+      20,
+      20
+    ],
+    "exhaustiveness": 8,
+    "n_poses": 9,
+    "cpu_per_dock": 1,
+    "initializer": "ETKDGv3; enforceChirality=True; one conformer; MMFF94s maxIters=200",
+    "failure_resampling": false,
+    "references": "frozen current MolDuet reference outcomes",
+    "initialization_identity": "one retained pre-scoring Graph-GA identity for both receptors; specified stereo preserved, unresolved stereo admitted",
+    "selection": "final evolved candidate identities frozen before independent evaluation with DP-E final seeds"
+  },
+  "path_basis": "repository_root"
+}

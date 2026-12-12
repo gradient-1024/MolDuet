@@ -1,0 +1,212 @@
+{
+  "owner": "gradient-1024",
+  "repository": "MolDuet",
+  "visibility": "public",
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "A100_inputs.zip",
+      "bytes": 16786774,
+      "extract_to": "data",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_DualDiff.zip",
+      "bytes": 41697488,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_MolDuet.zip",
+      "bytes": 33546201,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_FuseDiff.zip",
+      "bytes": 16789338,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_N1.zip",
+      "bytes": 30175170,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_N2.zip",
+      "bytes": 39421675,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_N3.zip",
+      "bytes": 34395438,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_N4.zip",
+      "bytes": 27495554,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_SimpleFusion.zip",
+      "bytes": 42902468,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "MolDuet_weights.zip",
+      "bytes": 248027723,
+      "extract_to": "checkpoints",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "native_structures.zip",
+      "bytes": 21564056,
+      "extract_to": "results/structures",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "native_structures_sdf.zip",
+      "bytes": 40556295,
+      "extract_to": "results/structures",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "R10_inputs.zip",
+      "bytes": 3155708,
+      "extract_to": "data",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_local_pose_receipts.zip",
+      "bytes": 88900753,
+      "extract_to": "results/pose_scores",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "receptors_references_alignment.zip",
+      "bytes": 52460322,
+      "extract_to": "data/evaluation_inputs",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "training_metadata.zip",
+      "bytes": 22588747,
+      "extract_to": "data",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_MolDuet.zip",
+      "bytes": 81226911,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_N1.zip",
+      "bytes": 80812986,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_N2.zip",
+      "bytes": 81313560,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_N3.zip",
+      "bytes": 80897415,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_N4.zip",
+      "bytes": 80542971,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_SimpleFusion.zip",
+      "bytes": 82214633,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_FuseDiff.zip",
+      "bytes": 32925613,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_DualDiff.zip",
+      "bytes": 929134,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "analysis_inputs.zip",
+      "bytes": 6502037,
+      "extract_to": "results/analysis_inputs",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "training_structures.zip",
+      "bytes": 94248038,
+      "extract_to": "data",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "current_metrics.zip",
+      "bytes": 43723529,
+      "extract_to": "results/current",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "current_molecule_structures.zip",
+      "bytes": 5261716,
+      "extract_to": "results/structures",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "current_molecule_structures_sdf.zip",
+      "bytes": 6563172,
+      "extract_to": "results/structures",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_GraphGA.zip",
+      "bytes": 5558197,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "GraphGA_search.zip",
+      "bytes": 9425299,
+      "extract_to": "results/graph_ga",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "LaMGen_data.zip",
+      "bytes": 3323064,
+      "extract_to": "results/lamgen",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "raw_outputs_LaMGen.zip",
+      "bytes": 8460963,
+      "extract_to": "results",
+      "release_tag": "v1.0.0"
+    },
+    {
+      "name": "Dock_LaMGen.zip",
+      "bytes": 44628304,
+      "extract_to": "results/docking",
+      "release_tag": "v1.0.0"
+    }
+  ]
+}

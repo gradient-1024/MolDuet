@@ -1,0 +1,1762 @@
+[
+  {
+    "dataset": "A100",
+    "pair": 0,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 22.22222222222222,
+    "MaxVina": {
+      "n": 18,
+      "mean": -7.991888888888888,
+      "median": -7.875
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 1,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -8.656526315789472,
+      "median": -8.884
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 2,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 45.0,
+    "Valid_DHA_percent": 50.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.4835,
+      "median": -8.561
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 3,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 3,
+    "Attempt_DHA_percent": 15.0,
+    "Valid_DHA_percent": 15.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -7.1578,
+      "median": -8.1735
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 4,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -1.0221666666666667,
+      "median": -3.5825
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 5,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 11,
+    "Attempt_DHA_percent": 55.0,
+    "Valid_DHA_percent": 61.111111111111114,
+    "MaxVina": {
+      "n": 18,
+      "mean": -7.816611111111111,
+      "median": -7.6865000000000006
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 6,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 21.05263157894737,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.91878947368421,
+      "median": -8.01
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 7,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 2,
+    "Attempt_DHA_percent": 10.0,
+    "Valid_DHA_percent": 10.526315789473685,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.698,
+      "median": -7.868
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 8,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 7,
+    "Attempt_DHA_percent": 35.0,
+    "Valid_DHA_percent": 36.8421052631579,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.819578947368421,
+      "median": -7.836
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 9,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.479105263157895,
+      "median": -7.633
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 10,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 10,
+    "Attempt_DHA_percent": 50.0,
+    "Valid_DHA_percent": 50.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -6.681900000000001,
+      "median": -7.184
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 11,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 8,
+    "Attempt_DHA_percent": 40.0,
+    "Valid_DHA_percent": 40.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -7.7184,
+      "median": -7.660500000000001
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 12,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 29.41176470588235,
+    "MaxVina": {
+      "n": 17,
+      "mean": -7.347941176470589,
+      "median": -7.174
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 13,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.660789473684211,
+      "median": -7.545
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 14,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 6,
+    "Attempt_DHA_percent": 30.0,
+    "Valid_DHA_percent": 33.333333333333336,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.47488888888889,
+      "median": -8.4925
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 15,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.703157894736841,
+      "median": -8.013
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 16,
+    "attempts": 20,
+    "chemical_valid": 16,
+    "dual_Dock": 16,
+    "DHA_hits": 6,
+    "Attempt_DHA_percent": 30.0,
+    "Valid_DHA_percent": 37.5,
+    "MaxVina": {
+      "n": 16,
+      "mean": -8.5824375,
+      "median": -8.6275
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 17,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 11,
+    "Attempt_DHA_percent": 55.0,
+    "Valid_DHA_percent": 57.89473684210526,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.978842105263158,
+      "median": -8.156
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 18,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 3,
+    "Attempt_DHA_percent": 15.0,
+    "Valid_DHA_percent": 15.789473684210526,
+    "MaxVina": {
+      "n": 19,
+      "mean": -6.458157894736842,
+      "median": -6.395
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 19,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.555555555555555,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.066277777777778,
+      "median": -7.991
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 20,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 3,
+    "Attempt_DHA_percent": 15.0,
+    "Valid_DHA_percent": 16.666666666666668,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.404944444444444,
+      "median": -8.508
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 21,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.2631578947368425,
+    "MaxVina": {
+      "n": 19,
+      "mean": -6.706526315789474,
+      "median": -6.891
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 22,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.7452,
+      "median": -8.7075
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 23,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 15,
+    "Attempt_DHA_percent": 75.0,
+    "Valid_DHA_percent": 83.33333333333333,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.7035,
+      "median": -8.455
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 24,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 16,
+    "Attempt_DHA_percent": 80.0,
+    "Valid_DHA_percent": 88.88888888888889,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.04138888888889,
+      "median": -8.0765
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 25,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 2,
+    "Attempt_DHA_percent": 10.0,
+    "Valid_DHA_percent": 10.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -6.54495,
+      "median": -6.7445
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 26,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 3,
+    "Attempt_DHA_percent": 15.0,
+    "Valid_DHA_percent": 16.666666666666668,
+    "MaxVina": {
+      "n": 18,
+      "mean": -7.516555555555556,
+      "median": -7.355
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 27,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 14,
+    "Attempt_DHA_percent": 70.0,
+    "Valid_DHA_percent": 70.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -7.4769499999999995,
+      "median": -7.4465
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 28,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 20.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -6.76315,
+      "median": -6.890000000000001
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 29,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 8,
+    "Attempt_DHA_percent": 40.0,
+    "Valid_DHA_percent": 40.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -6.4786,
+      "median": -6.444
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 30,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 17,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 45.0,
+    "Valid_DHA_percent": 50.0,
+    "MaxVina": {
+      "n": 17,
+      "mean": -6.31164705882353,
+      "median": -6.452
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 31,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 3,
+    "Attempt_DHA_percent": 15.0,
+    "Valid_DHA_percent": 17.647058823529413,
+    "MaxVina": {
+      "n": 17,
+      "mean": -7.563470588235295,
+      "median": -7.817
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 32,
+    "attempts": 20,
+    "chemical_valid": 16,
+    "dual_Dock": 16,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 16,
+      "mean": -8.2746875,
+      "median": -8.553
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 33,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 26.31578947368421,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.128473684210526,
+      "median": -7.2
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 34,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 18,
+    "DHA_hits": 7,
+    "Attempt_DHA_percent": 35.0,
+    "Valid_DHA_percent": 36.8421052631579,
+    "MaxVina": {
+      "n": 18,
+      "mean": -5.398666666666667,
+      "median": -7.231999999999999
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 35,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 6,
+    "Attempt_DHA_percent": 30.0,
+    "Valid_DHA_percent": 33.333333333333336,
+    "MaxVina": {
+      "n": 18,
+      "mean": -7.444999999999999,
+      "median": -7.632
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 36,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 13,
+    "Attempt_DHA_percent": 65.0,
+    "Valid_DHA_percent": 72.22222222222223,
+    "MaxVina": {
+      "n": 18,
+      "mean": -7.7253333333333325,
+      "median": -7.7265
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 37,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 25.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -7.1185,
+      "median": -7.7725
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 38,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -5.954277777777778,
+      "median": -6.0825
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 39,
+    "attempts": 20,
+    "chemical_valid": 16,
+    "dual_Dock": 16,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 6.25,
+    "MaxVina": {
+      "n": 16,
+      "mean": -7.9392499999999995,
+      "median": -7.9639999999999995
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 40,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.555555555555555,
+    "MaxVina": {
+      "n": 18,
+      "mean": -7.892944444444445,
+      "median": -8.100999999999999
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 41,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 2,
+    "Attempt_DHA_percent": 10.0,
+    "Valid_DHA_percent": 10.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -7.6212,
+      "median": -7.788
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 42,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 21.05263157894737,
+    "MaxVina": {
+      "n": 19,
+      "mean": -9.169421052631579,
+      "median": -8.977
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 43,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 20.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -9.26215,
+      "median": -9.6875
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 44,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 18,
+    "Attempt_DHA_percent": 90.0,
+    "Valid_DHA_percent": 90.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -4.96565,
+      "median": -6.295
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 45,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 14,
+    "Attempt_DHA_percent": 70.0,
+    "Valid_DHA_percent": 73.6842105263158,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.9070526315789476,
+      "median": -7.684
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 46,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 6,
+    "Attempt_DHA_percent": 30.0,
+    "Valid_DHA_percent": 30.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.3858,
+      "median": -8.5745
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 47,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 13,
+    "Attempt_DHA_percent": 65.0,
+    "Valid_DHA_percent": 65.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.2392,
+      "median": -8.121
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 48,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 10,
+    "Attempt_DHA_percent": 50.0,
+    "Valid_DHA_percent": 58.8235294117647,
+    "MaxVina": {
+      "n": 17,
+      "mean": -6.957882352941176,
+      "median": -7.021
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 49,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 15,
+    "Attempt_DHA_percent": 75.0,
+    "Valid_DHA_percent": 78.94736842105263,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.132631578947369,
+      "median": -7.149
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 50,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 20.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.28555,
+      "median": -8.468
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 51,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 17,
+      "mean": -7.269058823529412,
+      "median": -7.315
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 52,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 18,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 26.31578947368421,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.075166666666668,
+      "median": -7.739
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 53,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 11,
+    "Attempt_DHA_percent": 55.0,
+    "Valid_DHA_percent": 57.89473684210526,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.724947368421053,
+      "median": -7.831
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 54,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 8,
+    "Attempt_DHA_percent": 40.0,
+    "Valid_DHA_percent": 42.10526315789474,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.25821052631579,
+      "median": -7.306
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 55,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 12,
+    "Attempt_DHA_percent": 60.0,
+    "Valid_DHA_percent": 63.1578947368421,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.35321052631579,
+      "median": -7.393
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 56,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -3.938833333333333,
+      "median": -5.355
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 57,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -4.669263157894736,
+      "median": -5.309
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 58,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 21.05263157894737,
+    "MaxVina": {
+      "n": 19,
+      "mean": -8.035526315789474,
+      "median": -8.034
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 59,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -3.9395000000000002,
+      "median": -4.837
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 60,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.56545,
+      "median": -8.8945
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 61,
+    "attempts": 20,
+    "chemical_valid": 16,
+    "dual_Dock": 16,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 31.25,
+    "MaxVina": {
+      "n": 16,
+      "mean": -7.6779375000000005,
+      "median": -7.7635000000000005
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 62,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 6,
+    "Attempt_DHA_percent": 30.0,
+    "Valid_DHA_percent": 30.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -9.069700000000001,
+      "median": -8.8955
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 63,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -9.083473684210526,
+      "median": -9.159
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 64,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 16,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 16,
+      "mean": -5.7368749999999995,
+      "median": -5.798500000000001
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 65,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -5.0798499999999995,
+      "median": -5.8155
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 66,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 2,
+    "Attempt_DHA_percent": 10.0,
+    "Valid_DHA_percent": 11.764705882352942,
+    "MaxVina": {
+      "n": 17,
+      "mean": -8.360470588235293,
+      "median": -8.081
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 67,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -8.990631578947369,
+      "median": -8.982
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 68,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -4.9612105263157895,
+      "median": -7.074
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 69,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -7.4617,
+      "median": -7.34
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 70,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -3.498277777777778,
+      "median": -5.085
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 71,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 7,
+    "Attempt_DHA_percent": 35.0,
+    "Valid_DHA_percent": 36.8421052631579,
+    "MaxVina": {
+      "n": 19,
+      "mean": -6.814473684210526,
+      "median": -7.524
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 72,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 7,
+    "Attempt_DHA_percent": 35.0,
+    "Valid_DHA_percent": 38.888888888888886,
+    "MaxVina": {
+      "n": 18,
+      "mean": -6.867444444444445,
+      "median": -6.7989999999999995
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 73,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 26.31578947368421,
+    "MaxVina": {
+      "n": 19,
+      "mean": -6.828631578947369,
+      "median": -7.011
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 74,
+    "attempts": 20,
+    "chemical_valid": 16,
+    "dual_Dock": 16,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 16,
+      "mean": -9.1916875,
+      "median": -9.2715
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 75,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 25.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -6.77825,
+      "median": -6.741
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 76,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 21.05263157894737,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.880842105263158,
+      "median": -7.896
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 77,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.555555555555555,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.096499999999999,
+      "median": -8.3875
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 78,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.2631578947368425,
+    "MaxVina": {
+      "n": 19,
+      "mean": -6.3334210526315795,
+      "median": -6.221
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 79,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 19,
+      "mean": -8.470947368421053,
+      "median": -8.519
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 80,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 10,
+    "Attempt_DHA_percent": 50.0,
+    "Valid_DHA_percent": 50.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.537099999999999,
+      "median": -8.5985
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 81,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 14,
+    "Attempt_DHA_percent": 70.0,
+    "Valid_DHA_percent": 73.6842105263158,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.384894736842105,
+      "median": -7.085
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 82,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 4,
+    "Attempt_DHA_percent": 20.0,
+    "Valid_DHA_percent": 23.529411764705884,
+    "MaxVina": {
+      "n": 17,
+      "mean": -7.6930000000000005,
+      "median": -8.051
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 83,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 13,
+    "Attempt_DHA_percent": 65.0,
+    "Valid_DHA_percent": 68.42105263157895,
+    "MaxVina": {
+      "n": 19,
+      "mean": -8.012473684210526,
+      "median": -8.492
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 84,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 45.0,
+    "Valid_DHA_percent": 45.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.17475,
+      "median": -8.2515
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 85,
+    "attempts": 20,
+    "chemical_valid": 17,
+    "dual_Dock": 17,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 45.0,
+    "Valid_DHA_percent": 52.94117647058823,
+    "MaxVina": {
+      "n": 17,
+      "mean": -8.137529411764705,
+      "median": -8.104
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 86,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 26.31578947368421,
+    "MaxVina": {
+      "n": 19,
+      "mean": -8.277157894736842,
+      "median": -8.638
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 87,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.2631578947368425,
+    "MaxVina": {
+      "n": 19,
+      "mean": -6.701578947368421,
+      "median": -6.621
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 88,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 18,
+    "DHA_hits": 2,
+    "Attempt_DHA_percent": 10.0,
+    "Valid_DHA_percent": 10.526315789473685,
+    "MaxVina": {
+      "n": 18,
+      "mean": -4.890444444444444,
+      "median": -6.355499999999999
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 89,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -2.4522,
+      "median": -6.2219999999999995
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 90,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -3.0597777777777777,
+      "median": -4.9185
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 91,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 18,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 18,
+      "mean": -1.1977777777777778,
+      "median": -2.7385
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 92,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.3153,
+      "median": -8.381499999999999
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 93,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 13,
+    "Attempt_DHA_percent": 65.0,
+    "Valid_DHA_percent": 72.22222222222223,
+    "MaxVina": {
+      "n": 18,
+      "mean": -6.835555555555556,
+      "median": -7.1075
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 94,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 45.0,
+    "Valid_DHA_percent": 45.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -8.561499999999999,
+      "median": -8.395
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 95,
+    "attempts": 20,
+    "chemical_valid": 18,
+    "dual_Dock": 18,
+    "DHA_hits": 5,
+    "Attempt_DHA_percent": 25.0,
+    "Valid_DHA_percent": 27.77777777777778,
+    "MaxVina": {
+      "n": 18,
+      "mean": -8.015722222222221,
+      "median": -7.9305
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 96,
+    "attempts": 20,
+    "chemical_valid": 20,
+    "dual_Dock": 20,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 20,
+      "mean": -6.246,
+      "median": -6.301500000000001
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 97,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 18,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 5.0,
+    "Valid_DHA_percent": 5.2631578947368425,
+    "MaxVina": {
+      "n": 18,
+      "mean": -5.658166666666666,
+      "median": -6.3035
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 98,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 19,
+    "DHA_hits": 12,
+    "Attempt_DHA_percent": 60.0,
+    "Valid_DHA_percent": 63.1578947368421,
+    "MaxVina": {
+      "n": 19,
+      "mean": -7.712052631578947,
+      "median": -7.714
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "A100",
+    "pair": 99,
+    "attempts": 20,
+    "chemical_valid": 19,
+    "dual_Dock": 17,
+    "DHA_hits": 2,
+    "Attempt_DHA_percent": 10.0,
+    "Valid_DHA_percent": 10.526315789473685,
+    "MaxVina": {
+      "n": 17,
+      "mean": -2.7679411764705883,
+      "median": -5.342
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 0,
+    "attempts": 32,
+    "chemical_valid": 30,
+    "dual_Dock": 30,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 3.125,
+    "Valid_DHA_percent": 3.3333333333333335,
+    "MaxVina": {
+      "n": 30,
+      "mean": -8.609533333333333,
+      "median": -8.6725
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 1,
+    "attempts": 32,
+    "chemical_valid": 32,
+    "dual_Dock": 31,
+    "DHA_hits": 3,
+    "Attempt_DHA_percent": 9.375,
+    "Valid_DHA_percent": 9.375,
+    "MaxVina": {
+      "n": 31,
+      "mean": -7.626387096774193,
+      "median": -7.774
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 2,
+    "attempts": 32,
+    "chemical_valid": 30,
+    "dual_Dock": 30,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 30,
+      "mean": -7.525166666666666,
+      "median": -8.1205
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 3,
+    "attempts": 32,
+    "chemical_valid": 26,
+    "dual_Dock": 26,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 26,
+      "mean": -6.747653846153846,
+      "median": -6.9245
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 4,
+    "attempts": 32,
+    "chemical_valid": 29,
+    "dual_Dock": 29,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 28.125,
+    "Valid_DHA_percent": 31.03448275862069,
+    "MaxVina": {
+      "n": 29,
+      "mean": -7.8228275862068966,
+      "median": -7.97
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 5,
+    "attempts": 32,
+    "chemical_valid": 31,
+    "dual_Dock": 31,
+    "DHA_hits": 9,
+    "Attempt_DHA_percent": 28.125,
+    "Valid_DHA_percent": 29.032258064516128,
+    "MaxVina": {
+      "n": 31,
+      "mean": -8.305806451612904,
+      "median": -8.434
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 6,
+    "attempts": 32,
+    "chemical_valid": 24,
+    "dual_Dock": 24,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 24,
+      "mean": -5.574833333333333,
+      "median": -6.2145
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 7,
+    "attempts": 32,
+    "chemical_valid": 29,
+    "dual_Dock": 29,
+    "DHA_hits": 0,
+    "Attempt_DHA_percent": 0.0,
+    "Valid_DHA_percent": 0.0,
+    "MaxVina": {
+      "n": 29,
+      "mean": -6.3998620689655175,
+      "median": -6.417
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 8,
+    "attempts": 32,
+    "chemical_valid": 31,
+    "dual_Dock": 31,
+    "DHA_hits": 1,
+    "Attempt_DHA_percent": 3.125,
+    "Valid_DHA_percent": 3.225806451612903,
+    "MaxVina": {
+      "n": 31,
+      "mean": -8.086548387096775,
+      "median": -7.997
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  },
+  {
+    "dataset": "R10",
+    "pair": 9,
+    "attempts": 32,
+    "chemical_valid": 29,
+    "dual_Dock": 29,
+    "DHA_hits": 21,
+    "Attempt_DHA_percent": 65.625,
+    "Valid_DHA_percent": 72.41379310344827,
+    "MaxVina": {
+      "n": 29,
+      "mean": -7.9896551724137925,
+      "median": -8.024
+    },
+    "score_upper_bound_kcal_mol": 20.0
+  }
+]

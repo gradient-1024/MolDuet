@@ -1,0 +1,5 @@
+"""Sample End-fusion from its final EMA and portable pocket-pair requests."""
+from molduet.batch_generate import main
+
+if __name__ == '__main__':
+    main(package='latefusion', purpose='molduet_ablation_training')

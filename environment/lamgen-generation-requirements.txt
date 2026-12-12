@@ -1,0 +1,8 @@
+# Python 3.10.14; install the CUDA build of torch appropriate to the sampling host.
+torch==2.5.1
+transformers==4.24.0
+tokenizers==0.13.3
+numpy==1.26.4
+rdkit==2024.3.4
+networkx==3.4.2
+pandas==2.3.3

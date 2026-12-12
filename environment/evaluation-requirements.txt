@@ -1,0 +1,9 @@
+# Direct evaluation dependencies for Linux / CPython 3.11.
+# Use evaluation-linux-py311-lock.txt for the tested complete dependency set.
+numpy==1.26.4
+rdkit==2024.3.4
+vina==1.2.7
+meeko==0.5.1
+scipy==1.14.1
+# Meeko 0.5.1 imports pandas from its analysis module during package import.
+pandas==2.3.3

@@ -1,0 +1,696 @@
+{
+  "A100": {
+    "attempts": 2000,
+    "graph_valid": 1876,
+    "chemical_valid": 1873,
+    "validity_percent": 93.65,
+    "unique_connectivity": 1832,
+    "unique_scaffolds": 1603,
+    "unique_recorded_label_keys": 1832,
+    "diversity_connectivity_unique": {
+      "n": 1832,
+      "offdiagonal": 0.8816960724541992,
+      "including_diagonal_N2": 0.8812147973054797
+    },
+    "diversity_all_valid_attempts": {
+      "n": 1873,
+      "offdiagonal": 0.8818121791487632,
+      "including_diagonal_N2": 0.881341377131065
+    },
+    "properties_attempt_weighted": {
+      "QED": {
+        "n": 1873,
+        "mean": 0.5191257884280505,
+        "median": 0.5240625942846581,
+        "sd": 0.21751004617488479,
+        "minimum": 0.01995519034743878,
+        "maximum": 0.9413113069619642
+      },
+      "SA_raw": {
+        "n": 1873,
+        "mean": 2.979832431854101,
+        "median": 2.8170701644858642,
+        "sd": 0.7787385393144481,
+        "minimum": 1.3745552573619335,
+        "maximum": 6.223946622350471
+      },
+      "MW": {
+        "n": 1873,
+        "mean": 428.45117138280847,
+        "median": 416.4890000000002,
+        "sd": 117.23647263982674,
+        "minimum": 75.067,
+        "maximum": 1178.5569999999987
+      },
+      "logP": {
+        "n": 1873,
+        "mean": 3.709355205552592,
+        "median": 3.7765200000000023,
+        "sd": 1.6990531530506403,
+        "minimum": -2.793699999999994,
+        "maximum": 10.069099999999999
+      },
+      "TPSA": {
+        "n": 1873,
+        "mean": 89.0176241324079,
+        "median": 82.51,
+        "sd": 43.91724265865276,
+        "minimum": 3.24,
+        "maximum": 373.50999999999993
+      },
+      "heavy_atoms": {
+        "n": 1873,
+        "mean": 30.37586759209824,
+        "median": 30,
+        "sd": 8.301071821407653,
+        "minimum": 5,
+        "maximum": 83
+      },
+      "rotatable_bonds": {
+        "n": 1873,
+        "mean": 6.573411639081687,
+        "median": 6,
+        "sd": 4.108449437925261,
+        "minimum": 0,
+        "maximum": 35
+      }
+    },
+    "properties_connectivity_unique": {
+      "QED": {
+        "n": 1832,
+        "mean": 0.5208214916965677,
+        "median": 0.5255647265602869,
+        "sd": 0.2176495790437605,
+        "minimum": 0.01995519034743878,
+        "maximum": 0.9413113069619642
+      },
+      "SA_raw": {
+        "n": 1832,
+        "mean": 2.9761723455981337,
+        "median": 2.816281546426887,
+        "sd": 0.774890144753095,
+        "minimum": 1.3745552573619335,
+        "maximum": 6.223946622350471
+      },
+      "MW": {
+        "n": 1832,
+        "mean": 427.5833569868997,
+        "median": 415.5405000000002,
+        "sd": 116.66079063264405,
+        "minimum": 75.067,
+        "maximum": 1178.5569999999987
+      },
+      "logP": {
+        "n": 1832,
+        "mean": 3.7083220960698715,
+        "median": 3.7736600000000027,
+        "sd": 1.7026144413614883,
+        "minimum": -2.793699999999994,
+        "maximum": 10.069099999999999
+      },
+      "TPSA": {
+        "n": 1832,
+        "mean": 88.93430676855895,
+        "median": 82.26,
+        "sd": 43.886020072379935,
+        "minimum": 3.24,
+        "maximum": 373.50999999999993
+      },
+      "heavy_atoms": {
+        "n": 1832,
+        "mean": 30.32150655021834,
+        "median": 30.0,
+        "sd": 8.275487173151088,
+        "minimum": 5,
+        "maximum": 83
+      },
+      "rotatable_bonds": {
+        "n": 1832,
+        "mean": 6.556768558951965,
+        "median": 6.0,
+        "sd": 4.096334234604001,
+        "minimum": 0,
+        "maximum": 35
+      }
+    },
+    "docking": {
+      "threshold": 20,
+      "comparison": "MaxVina > threshold is no dual-Dock score",
+      "attempts": 2000,
+      "chemical_valid": 1873,
+      "dual_Dock": 1863,
+      "DHA_hits": 488,
+      "Attempt_DHA_percent": 24.4,
+      "Valid_DHA_percent": 26.054458088627868,
+      "MaxVina": {
+        "n": 1863,
+        "mean": -7.142041867954911,
+        "median": -7.594,
+        "sd": 2.723798748101272,
+        "minimum": -11.652,
+        "maximum": 19.618
+      },
+      "positive_count": 50,
+      "extreme_count": 5,
+      "extreme_ids": [
+        "LaMGen__A100_p034_r001",
+        "LaMGen__A100_p091_r008",
+        "LaMGen__A100_p091_r013",
+        "LaMGen__A100_p099_r015",
+        "LaMGen__A100_p099_r016"
+      ],
+      "Attempt_DHA_percent_95CI": [
+        19.85,
+        29.2
+      ],
+      "Valid_DHA_percent_95CI": [
+        21.207223268747757,
+        31.14324999999999
+      ],
+      "MaxVina_mean_95CI": [
+        -7.447760101701595,
+        -6.808847660933375
+      ],
+      "bootstrap_draws": 20000,
+      "bootstrap_unit": "whole_target_pair",
+      "seed": 20261017
+    },
+    "novelty_connectivity_count": 1801,
+    "novelty_connectivity_fraction": 0.9830786026200873,
+    "novelty_scaffold_count": 1517,
+    "novelty_scaffold_fraction": 0.9463505926388023,
+    "nearest_training_similarity_unique": {
+      "n": 1832,
+      "mean": 0.34793477484465984,
+      "median": 0.3108108108108108,
+      "sd": 0.13975070025406466,
+      "minimum": 0.12280701754385964,
+      "maximum": 1.0
+    },
+    "chemical_valid_conformers": 1868,
+    "chemical_valid_graph_only": 5,
+    "conformers_before_chemical_admission": 1871,
+    "score_upper_bound_sensitivity": {
+      "10": {
+        "threshold": 10,
+        "comparison": "MaxVina > threshold is no dual-Dock score",
+        "attempts": 2000,
+        "chemical_valid": 1873,
+        "dual_Dock": 1853,
+        "DHA_hits": 488,
+        "Attempt_DHA_percent": 24.4,
+        "Valid_DHA_percent": 26.054458088627868,
+        "MaxVina": {
+          "n": 1853,
+          "mean": -7.257240690771721,
+          "median": -7.6,
+          "sd": 2.2228438926731537,
+          "minimum": -11.652,
+          "maximum": 8.762
+        },
+        "positive_count": 40,
+        "extreme_count": 15,
+        "extreme_ids": [
+          "LaMGen__A100_p003_r019",
+          "LaMGen__A100_p004_r010",
+          "LaMGen__A100_p004_r016",
+          "LaMGen__A100_p034_r001",
+          "LaMGen__A100_p044_r017",
+          "LaMGen__A100_p056_r005",
+          "LaMGen__A100_p088_r001",
+          "LaMGen__A100_p089_r003",
+          "LaMGen__A100_p089_r014",
+          "LaMGen__A100_p091_r006",
+          "LaMGen__A100_p091_r008",
+          "LaMGen__A100_p091_r013",
+          "LaMGen__A100_p099_r015",
+          "LaMGen__A100_p099_r016",
+          "LaMGen__A100_p099_r018"
+        ],
+        "Attempt_DHA_percent_95CI": [
+          19.85,
+          29.2
+        ],
+        "Valid_DHA_percent_95CI": [
+          21.207223268747757,
+          31.14324999999999
+        ],
+        "MaxVina_mean_95CI": [
+          -7.522480740454644,
+          -6.975462121319321
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      },
+      "20": {
+        "threshold": 20,
+        "comparison": "MaxVina > threshold is no dual-Dock score",
+        "attempts": 2000,
+        "chemical_valid": 1873,
+        "dual_Dock": 1863,
+        "DHA_hits": 488,
+        "Attempt_DHA_percent": 24.4,
+        "Valid_DHA_percent": 26.054458088627868,
+        "MaxVina": {
+          "n": 1863,
+          "mean": -7.142041867954911,
+          "median": -7.594,
+          "sd": 2.723798748101272,
+          "minimum": -11.652,
+          "maximum": 19.618
+        },
+        "positive_count": 50,
+        "extreme_count": 5,
+        "extreme_ids": [
+          "LaMGen__A100_p034_r001",
+          "LaMGen__A100_p091_r008",
+          "LaMGen__A100_p091_r013",
+          "LaMGen__A100_p099_r015",
+          "LaMGen__A100_p099_r016"
+        ],
+        "Attempt_DHA_percent_95CI": [
+          19.85,
+          29.2
+        ],
+        "Valid_DHA_percent_95CI": [
+          21.207223268747757,
+          31.14324999999999
+        ],
+        "MaxVina_mean_95CI": [
+          -7.447760101701595,
+          -6.808847660933375
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      },
+      "50": {
+        "threshold": 50,
+        "comparison": "MaxVina > threshold is no dual-Dock score",
+        "attempts": 2000,
+        "chemical_valid": 1873,
+        "dual_Dock": 1867,
+        "DHA_hits": 488,
+        "Attempt_DHA_percent": 24.4,
+        "Valid_DHA_percent": 26.054458088627868,
+        "MaxVina": {
+          "n": 1867,
+          "mean": -7.047161221210498,
+          "median": -7.592,
+          "sd": 3.427866805815193,
+          "minimum": -11.652,
+          "maximum": 46.757
+        },
+        "positive_count": 54,
+        "extreme_count": 1,
+        "extreme_ids": [
+          "LaMGen__A100_p091_r008"
+        ],
+        "Attempt_DHA_percent_95CI": [
+          19.85,
+          29.2
+        ],
+        "Valid_DHA_percent_95CI": [
+          21.207223268747757,
+          31.14324999999999
+        ],
+        "MaxVina_mean_95CI": [
+          -7.403108023022027,
+          -6.641800883297647
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      },
+      "all": {
+        "threshold": null,
+        "comparison": "all finite dual-Dock scores",
+        "attempts": 2000,
+        "chemical_valid": 1873,
+        "dual_Dock": 1868,
+        "DHA_hits": 488,
+        "Attempt_DHA_percent": 24.4,
+        "Valid_DHA_percent": 26.054458088627868,
+        "MaxVina": {
+          "n": 1868,
+          "mean": -7.009483940042827,
+          "median": -7.589499999999999,
+          "sd": 3.794172897294991,
+          "minimum": -11.652,
+          "maximum": 63.334
+        },
+        "positive_count": 55,
+        "extreme_count": 0,
+        "extreme_ids": [],
+        "Attempt_DHA_percent_95CI": [
+          19.85,
+          29.2
+        ],
+        "Valid_DHA_percent_95CI": [
+          21.207223268747757,
+          31.14324999999999
+        ],
+        "MaxVina_mean_95CI": [
+          -7.393248199137598,
+          -6.5646046112173195
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      }
+    }
+  },
+  "R10": {
+    "attempts": 320,
+    "graph_valid": 292,
+    "chemical_valid": 291,
+    "validity_percent": 90.9375,
+    "unique_connectivity": 290,
+    "unique_scaffolds": 268,
+    "unique_recorded_label_keys": 290,
+    "diversity_connectivity_unique": {
+      "n": 290,
+      "offdiagonal": 0.884624293218388,
+      "including_diagonal_N2": 0.8815738646210832
+    },
+    "diversity_all_valid_attempts": {
+      "n": 291,
+      "offdiagonal": 0.8844975121125589,
+      "including_diagonal_N2": 0.8814580017616566
+    },
+    "properties_attempt_weighted": {
+      "QED": {
+        "n": 291,
+        "mean": 0.5173596739310833,
+        "median": 0.5321319746913993,
+        "sd": 0.21196322040193613,
+        "minimum": 0.041258226027208134,
+        "maximum": 0.9329478715767522
+      },
+      "SA_raw": {
+        "n": 291,
+        "mean": 3.0228134001206417,
+        "median": 2.8427381863610197,
+        "sd": 0.7551371684684225,
+        "minimum": 1.5780097971559677,
+        "maximum": 5.624862990299335
+      },
+      "MW": {
+        "n": 291,
+        "mean": 419.91152920962213,
+        "median": 413.5840000000002,
+        "sd": 113.21305288185337,
+        "minimum": 130.191,
+        "maximum": 808.981
+      },
+      "logP": {
+        "n": 291,
+        "mean": 3.4994678006872877,
+        "median": 3.5450000000000017,
+        "sd": 1.847195297326971,
+        "minimum": -2.2069299999999914,
+        "maximum": 8.437700000000005
+      },
+      "TPSA": {
+        "n": 291,
+        "mean": 90.78852233676976,
+        "median": 84.22,
+        "sd": 43.26178584739115,
+        "minimum": 3.88,
+        "maximum": 274.26
+      },
+      "heavy_atoms": {
+        "n": 291,
+        "mean": 29.735395189003437,
+        "median": 29,
+        "sd": 8.041835746325171,
+        "minimum": 9,
+        "maximum": 59
+      },
+      "rotatable_bonds": {
+        "n": 291,
+        "mean": 6.986254295532646,
+        "median": 6,
+        "sd": 4.131437512696724,
+        "minimum": 0,
+        "maximum": 25
+      }
+    },
+    "properties_connectivity_unique": {
+      "QED": {
+        "n": 290,
+        "mean": 0.5169447970199228,
+        "median": 0.5315791955536207,
+        "sd": 0.21221123286626722,
+        "minimum": 0.041258226027208134,
+        "maximum": 0.9329478715767522
+      },
+      "SA_raw": {
+        "n": 290,
+        "mean": 3.0248374854946345,
+        "median": 2.843421480896457,
+        "sd": 0.755651331862342,
+        "minimum": 1.5780097971559677,
+        "maximum": 5.624862990299335
+      },
+      "MW": {
+        "n": 290,
+        "mean": 420.4410827586208,
+        "median": 413.58550000000014,
+        "sd": 113.04715337577873,
+        "minimum": 130.191,
+        "maximum": 808.981
+      },
+      "logP": {
+        "n": 290,
+        "mean": 3.509975965517244,
+        "median": 3.546250000000002,
+        "sd": 1.841655042594977,
+        "minimum": -2.2069299999999914,
+        "maximum": 8.437700000000005
+      },
+      "TPSA": {
+        "n": 290,
+        "mean": 90.80993103448276,
+        "median": 84.22,
+        "sd": 43.33502441641977,
+        "minimum": 3.88,
+        "maximum": 274.26
+      },
+      "heavy_atoms": {
+        "n": 290,
+        "mean": 29.77241379310345,
+        "median": 29.0,
+        "sd": 8.030861603718431,
+        "minimum": 9,
+        "maximum": 59
+      },
+      "rotatable_bonds": {
+        "n": 290,
+        "mean": 6.982758620689655,
+        "median": 6.0,
+        "sd": 4.138148037502857,
+        "minimum": 0,
+        "maximum": 25
+      }
+    },
+    "docking": {
+      "threshold": 20,
+      "comparison": "MaxVina > threshold is no dual-Dock score",
+      "attempts": 320,
+      "chemical_valid": 291,
+      "dual_Dock": 290,
+      "DHA_hits": 44,
+      "Attempt_DHA_percent": 13.75,
+      "Valid_DHA_percent": 15.120274914089347,
+      "MaxVina": {
+        "n": 290,
+        "mean": -7.524189655172413,
+        "median": -7.7485,
+        "sd": 1.5616833041475369,
+        "minimum": -10.594,
+        "maximum": 0.453
+      },
+      "positive_count": 1,
+      "extreme_count": 0,
+      "extreme_ids": [],
+      "Attempt_DHA_percent_95CI": [
+        3.125,
+        27.5
+      ],
+      "Valid_DHA_percent_95CI": [
+        3.4965034965034967,
+        30.136986301369863
+      ],
+      "MaxVina_mean_95CI": [
+        -8.00623378178941,
+        -6.95898816350438
+      ],
+      "bootstrap_draws": 20000,
+      "bootstrap_unit": "whole_target_pair",
+      "seed": 20261017
+    },
+    "novelty_connectivity_count": 288,
+    "novelty_connectivity_fraction": 0.993103448275862,
+    "novelty_scaffold_count": 252,
+    "novelty_scaffold_fraction": 0.9402985074626866,
+    "nearest_training_similarity_unique": {
+      "n": 290,
+      "mean": 0.32160776641273153,
+      "median": 0.2926829268292683,
+      "sd": 0.11346597744514463,
+      "minimum": 0.11320754716981132,
+      "maximum": 1.0
+    },
+    "chemical_valid_conformers": 290,
+    "chemical_valid_graph_only": 1,
+    "conformers_before_chemical_admission": 291,
+    "score_upper_bound_sensitivity": {
+      "10": {
+        "threshold": 10,
+        "comparison": "MaxVina > threshold is no dual-Dock score",
+        "attempts": 320,
+        "chemical_valid": 291,
+        "dual_Dock": 290,
+        "DHA_hits": 44,
+        "Attempt_DHA_percent": 13.75,
+        "Valid_DHA_percent": 15.120274914089347,
+        "MaxVina": {
+          "n": 290,
+          "mean": -7.524189655172413,
+          "median": -7.7485,
+          "sd": 1.5616833041475369,
+          "minimum": -10.594,
+          "maximum": 0.453
+        },
+        "positive_count": 1,
+        "extreme_count": 0,
+        "extreme_ids": [],
+        "Attempt_DHA_percent_95CI": [
+          3.125,
+          27.5
+        ],
+        "Valid_DHA_percent_95CI": [
+          3.4965034965034967,
+          30.136986301369863
+        ],
+        "MaxVina_mean_95CI": [
+          -8.00623378178941,
+          -6.95898816350438
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      },
+      "20": {
+        "threshold": 20,
+        "comparison": "MaxVina > threshold is no dual-Dock score",
+        "attempts": 320,
+        "chemical_valid": 291,
+        "dual_Dock": 290,
+        "DHA_hits": 44,
+        "Attempt_DHA_percent": 13.75,
+        "Valid_DHA_percent": 15.120274914089347,
+        "MaxVina": {
+          "n": 290,
+          "mean": -7.524189655172413,
+          "median": -7.7485,
+          "sd": 1.5616833041475369,
+          "minimum": -10.594,
+          "maximum": 0.453
+        },
+        "positive_count": 1,
+        "extreme_count": 0,
+        "extreme_ids": [],
+        "Attempt_DHA_percent_95CI": [
+          3.125,
+          27.5
+        ],
+        "Valid_DHA_percent_95CI": [
+          3.4965034965034967,
+          30.136986301369863
+        ],
+        "MaxVina_mean_95CI": [
+          -8.00623378178941,
+          -6.95898816350438
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      },
+      "50": {
+        "threshold": 50,
+        "comparison": "MaxVina > threshold is no dual-Dock score",
+        "attempts": 320,
+        "chemical_valid": 291,
+        "dual_Dock": 290,
+        "DHA_hits": 44,
+        "Attempt_DHA_percent": 13.75,
+        "Valid_DHA_percent": 15.120274914089347,
+        "MaxVina": {
+          "n": 290,
+          "mean": -7.524189655172413,
+          "median": -7.7485,
+          "sd": 1.5616833041475369,
+          "minimum": -10.594,
+          "maximum": 0.453
+        },
+        "positive_count": 1,
+        "extreme_count": 0,
+        "extreme_ids": [],
+        "Attempt_DHA_percent_95CI": [
+          3.125,
+          27.5
+        ],
+        "Valid_DHA_percent_95CI": [
+          3.4965034965034967,
+          30.136986301369863
+        ],
+        "MaxVina_mean_95CI": [
+          -8.00623378178941,
+          -6.95898816350438
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      },
+      "all": {
+        "threshold": null,
+        "comparison": "all finite dual-Dock scores",
+        "attempts": 320,
+        "chemical_valid": 291,
+        "dual_Dock": 290,
+        "DHA_hits": 44,
+        "Attempt_DHA_percent": 13.75,
+        "Valid_DHA_percent": 15.120274914089347,
+        "MaxVina": {
+          "n": 290,
+          "mean": -7.524189655172413,
+          "median": -7.7485,
+          "sd": 1.5616833041475369,
+          "minimum": -10.594,
+          "maximum": 0.453
+        },
+        "positive_count": 1,
+        "extreme_count": 0,
+        "extreme_ids": [],
+        "Attempt_DHA_percent_95CI": [
+          3.125,
+          27.5
+        ],
+        "Valid_DHA_percent_95CI": [
+          3.4965034965034967,
+          30.136986301369863
+        ],
+        "MaxVina_mean_95CI": [
+          -8.00623378178941,
+          -6.95898816350438
+        ],
+        "bootstrap_draws": 20000,
+        "bootstrap_unit": "whole_target_pair",
+        "seed": 20261017
+      }
+    }
+  }
+}

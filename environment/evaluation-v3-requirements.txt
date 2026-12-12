@@ -1,0 +1,7 @@
+# Frozen V3 evaluation dependencies for Linux / CPython 3.11.
+numpy==1.26.4
+rdkit==2024.3.4
+meeko==0.5.1
+vina==1.2.7
+scipy==1.14.1
+pandas==2.3.3

@@ -1,0 +1,5 @@
+* -text
+*.png binary
+*.pdf binary
+results/current/** text eol=lf
+release_assets.json text eol=lf

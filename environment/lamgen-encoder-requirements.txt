@@ -1,0 +1,6 @@
+# Python 3.12.12. esm 3.4.1 requires torch >=2.11,<2.12.
+# Install the torch 2.11.0 build appropriate to the host before this file.
+torch==2.11.0
+esm==3.4.1
+transformers==4.57.6
+numpy==1.26.4

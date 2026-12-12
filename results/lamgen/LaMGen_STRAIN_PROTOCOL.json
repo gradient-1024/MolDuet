@@ -1,0 +1,19 @@
+{
+  "rdkit_version": "2024.03.4",
+  "force_field": "MMFF94s",
+  "conformer_source": "Generated LaMGen SMILES and torsion reconstruction",
+  "conformers_per_reconstructed_valid_attempt": 1,
+  "hydrogen_optimization_max_iterations": 200,
+  "local_optimization_max_iterations": 500,
+  "heavy_atoms_fixed_during_hydrogen_optimization": true,
+  "atom_types_and_force_field_parameters_fixed": true,
+  "coordinate_preprocessing": "Assign supported stereochemistry from the unchanged generated 3D conformer before adding hydrogen coordinates",
+  "admission": "Complete supported source and final labels match; both optimizations converge; energy drop >= -1e-6 kcal/mol",
+  "normalization": "energy drop divided by heavy-atom count",
+  "bootstrap": {
+    "unit": "target_pair",
+    "draws": 20000,
+    "seed": 20261017
+  },
+  "graph_ga": "Identity generation has no generated native 3D conformer; evaluator-prepared ETKDG/MMFF structures are outside this endpoint"
+}

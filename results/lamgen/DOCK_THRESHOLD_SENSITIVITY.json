@@ -1,0 +1,458 @@
+[
+  {
+    "dataset": "A100",
+    "model": "Full",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1941,
+    "mean_MaxVina": -8.551176197836167,
+    "DHA_hits": 1052
+  },
+  {
+    "dataset": "A100",
+    "model": "Full",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1941,
+    "mean_MaxVina": -8.551176197836167,
+    "DHA_hits": 1052
+  },
+  {
+    "dataset": "A100",
+    "model": "Full",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1941,
+    "mean_MaxVina": -8.551176197836167,
+    "DHA_hits": 1052
+  },
+  {
+    "dataset": "A100",
+    "model": "FuseDiff",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 854,
+    "mean_MaxVina": -8.521271662763466,
+    "DHA_hits": 455
+  },
+  {
+    "dataset": "A100",
+    "model": "FuseDiff",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 855,
+    "mean_MaxVina": -8.499099415204679,
+    "DHA_hits": 455
+  },
+  {
+    "dataset": "A100",
+    "model": "FuseDiff",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 856,
+    "mean_MaxVina": -8.456918224299065,
+    "DHA_hits": 455
+  },
+  {
+    "dataset": "A100",
+    "model": "DualDiff",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1740,
+    "mean_MaxVina": -7.944734482758621,
+    "DHA_hits": 573
+  },
+  {
+    "dataset": "A100",
+    "model": "DualDiff",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1740,
+    "mean_MaxVina": -7.944734482758621,
+    "DHA_hits": 573
+  },
+  {
+    "dataset": "A100",
+    "model": "DualDiff",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1740,
+    "mean_MaxVina": -7.944734482758621,
+    "DHA_hits": 573
+  },
+  {
+    "dataset": "A100",
+    "model": "N1",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1722,
+    "mean_MaxVina": -8.54094831591173,
+    "DHA_hits": 979
+  },
+  {
+    "dataset": "A100",
+    "model": "N1",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1722,
+    "mean_MaxVina": -8.54094831591173,
+    "DHA_hits": 979
+  },
+  {
+    "dataset": "A100",
+    "model": "N1",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1722,
+    "mean_MaxVina": -8.54094831591173,
+    "DHA_hits": 979
+  },
+  {
+    "dataset": "A100",
+    "model": "N2",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1851,
+    "mean_MaxVina": -7.58923284710967,
+    "DHA_hits": 552
+  },
+  {
+    "dataset": "A100",
+    "model": "N2",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1852,
+    "mean_MaxVina": -7.575382289416846,
+    "DHA_hits": 552
+  },
+  {
+    "dataset": "A100",
+    "model": "N2",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1853,
+    "mean_MaxVina": -7.55189638424177,
+    "DHA_hits": 552
+  },
+  {
+    "dataset": "A100",
+    "model": "N3",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1911,
+    "mean_MaxVina": -8.307124018838305,
+    "DHA_hits": 893
+  },
+  {
+    "dataset": "A100",
+    "model": "N3",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1912,
+    "mean_MaxVina": -8.297213389121339,
+    "DHA_hits": 893
+  },
+  {
+    "dataset": "A100",
+    "model": "N3",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1912,
+    "mean_MaxVina": -8.297213389121339,
+    "DHA_hits": 893
+  },
+  {
+    "dataset": "A100",
+    "model": "LateFusion",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1575,
+    "mean_MaxVina": -8.479415873015872,
+    "DHA_hits": 838
+  },
+  {
+    "dataset": "A100",
+    "model": "LateFusion",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1575,
+    "mean_MaxVina": -8.479415873015872,
+    "DHA_hits": 838
+  },
+  {
+    "dataset": "A100",
+    "model": "LateFusion",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1575,
+    "mean_MaxVina": -8.479415873015872,
+    "DHA_hits": 838
+  },
+  {
+    "dataset": "A100",
+    "model": "SimpleFusion",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1901,
+    "mean_MaxVina": -8.23609258285113,
+    "DHA_hits": 798
+  },
+  {
+    "dataset": "A100",
+    "model": "SimpleFusion",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1901,
+    "mean_MaxVina": -8.23609258285113,
+    "DHA_hits": 798
+  },
+  {
+    "dataset": "A100",
+    "model": "SimpleFusion",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1901,
+    "mean_MaxVina": -8.23609258285113,
+    "DHA_hits": 798
+  },
+  {
+    "dataset": "A100",
+    "model": "LaMGen",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 1853,
+    "mean_MaxVina": -7.257240690771721,
+    "DHA_hits": 488
+  },
+  {
+    "dataset": "A100",
+    "model": "LaMGen",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 1863,
+    "mean_MaxVina": -7.142041867954911,
+    "DHA_hits": 488
+  },
+  {
+    "dataset": "A100",
+    "model": "LaMGen",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 1867,
+    "mean_MaxVina": -7.047161221210498,
+    "DHA_hits": 488
+  },
+  {
+    "dataset": "R10",
+    "model": "Full",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 310,
+    "mean_MaxVina": -9.100848387096773,
+    "DHA_hits": 125
+  },
+  {
+    "dataset": "R10",
+    "model": "Full",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 310,
+    "mean_MaxVina": -9.100848387096773,
+    "DHA_hits": 125
+  },
+  {
+    "dataset": "R10",
+    "model": "Full",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 310,
+    "mean_MaxVina": -9.100848387096773,
+    "DHA_hits": 125
+  },
+  {
+    "dataset": "R10",
+    "model": "FuseDiff",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 156,
+    "mean_MaxVina": -8.841570512820512,
+    "DHA_hits": 59
+  },
+  {
+    "dataset": "R10",
+    "model": "FuseDiff",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 156,
+    "mean_MaxVina": -8.841570512820512,
+    "DHA_hits": 59
+  },
+  {
+    "dataset": "R10",
+    "model": "FuseDiff",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 156,
+    "mean_MaxVina": -8.841570512820512,
+    "DHA_hits": 59
+  },
+  {
+    "dataset": "R10",
+    "model": "DualDiff",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 290,
+    "mean_MaxVina": -8.495044827586208,
+    "DHA_hits": 99
+  },
+  {
+    "dataset": "R10",
+    "model": "DualDiff",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 290,
+    "mean_MaxVina": -8.495044827586208,
+    "DHA_hits": 99
+  },
+  {
+    "dataset": "R10",
+    "model": "DualDiff",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 290,
+    "mean_MaxVina": -8.495044827586208,
+    "DHA_hits": 99
+  },
+  {
+    "dataset": "R10",
+    "model": "N1",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 275,
+    "mean_MaxVina": -9.03154909090909,
+    "DHA_hits": 119
+  },
+  {
+    "dataset": "R10",
+    "model": "N1",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 275,
+    "mean_MaxVina": -9.03154909090909,
+    "DHA_hits": 119
+  },
+  {
+    "dataset": "R10",
+    "model": "N1",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 275,
+    "mean_MaxVina": -9.03154909090909,
+    "DHA_hits": 119
+  },
+  {
+    "dataset": "R10",
+    "model": "N2",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 311,
+    "mean_MaxVina": -8.327209003215435,
+    "DHA_hits": 90
+  },
+  {
+    "dataset": "R10",
+    "model": "N2",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 311,
+    "mean_MaxVina": -8.327209003215435,
+    "DHA_hits": 90
+  },
+  {
+    "dataset": "R10",
+    "model": "N2",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 311,
+    "mean_MaxVina": -8.327209003215435,
+    "DHA_hits": 90
+  },
+  {
+    "dataset": "R10",
+    "model": "N3",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 310,
+    "mean_MaxVina": -8.835435483870969,
+    "DHA_hits": 117
+  },
+  {
+    "dataset": "R10",
+    "model": "N3",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 310,
+    "mean_MaxVina": -8.835435483870969,
+    "DHA_hits": 117
+  },
+  {
+    "dataset": "R10",
+    "model": "N3",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 310,
+    "mean_MaxVina": -8.835435483870969,
+    "DHA_hits": 117
+  },
+  {
+    "dataset": "R10",
+    "model": "LateFusion",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 236,
+    "mean_MaxVina": -8.941033898305085,
+    "DHA_hits": 100
+  },
+  {
+    "dataset": "R10",
+    "model": "LateFusion",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 236,
+    "mean_MaxVina": -8.941033898305085,
+    "DHA_hits": 100
+  },
+  {
+    "dataset": "R10",
+    "model": "LateFusion",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 236,
+    "mean_MaxVina": -8.941033898305085,
+    "DHA_hits": 100
+  },
+  {
+    "dataset": "R10",
+    "model": "SimpleFusion",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 307,
+    "mean_MaxVina": -8.550589576547232,
+    "DHA_hits": 98
+  },
+  {
+    "dataset": "R10",
+    "model": "SimpleFusion",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 307,
+    "mean_MaxVina": -8.550589576547232,
+    "DHA_hits": 98
+  },
+  {
+    "dataset": "R10",
+    "model": "SimpleFusion",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 307,
+    "mean_MaxVina": -8.550589576547232,
+    "DHA_hits": 98
+  },
+  {
+    "dataset": "R10",
+    "model": "LaMGen",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 290,
+    "mean_MaxVina": -7.524189655172413,
+    "DHA_hits": 44
+  },
+  {
+    "dataset": "R10",
+    "model": "LaMGen",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 290,
+    "mean_MaxVina": -7.524189655172413,
+    "DHA_hits": 44
+  },
+  {
+    "dataset": "R10",
+    "model": "LaMGen",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 290,
+    "mean_MaxVina": -7.524189655172413,
+    "DHA_hits": 44
+  },
+  {
+    "dataset": "R10",
+    "model": "Graph-GA",
+    "upper_bound": 10,
+    "accepted_dual_Dock": 320,
+    "mean_MaxVina": -8.2465125,
+    "DHA_hits": 63
+  },
+  {
+    "dataset": "R10",
+    "model": "Graph-GA",
+    "upper_bound": 20,
+    "accepted_dual_Dock": 320,
+    "mean_MaxVina": -8.2465125,
+    "DHA_hits": 63
+  },
+  {
+    "dataset": "R10",
+    "model": "Graph-GA",
+    "upper_bound": 50,
+    "accepted_dual_Dock": 320,
+    "mean_MaxVina": -8.2465125,
+    "DHA_hits": 63
+  }
+]

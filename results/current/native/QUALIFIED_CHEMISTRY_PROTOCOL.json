@@ -1,0 +1,19 @@
+{
+  "schema": "molduet_native_chemistry_join_v1",
+  "join": "Exact attempt id; dataset/model/pair/replicate/chemical validity must agree.",
+  "P": "chemical_valid and MW <= 500 and logP <= 5 and rotatable_bonds <= 10 and SA_raw <= 6; inclusive thresholds; no stereo gate",
+  "descriptor_source": "chemistry properties field, original molecule branch A (single graph for single-conformation methods); no substitution with properties_fresh_3D",
+  "Q": "native_qualified: supported resolved common native identity AND eight native geometry checks",
+  "J": "Q AND raw_DHA in the same attempt",
+  "QP_JP": "Apply P to the same qualifying attempt before independent deduplication; not intersection of independently chosen representatives.",
+  "property_pool_dedup": "V/P use (target pair, constitutional connectivity); does not count confirmed stereoisomers.",
+  "qualified_pool_dedup": "Q/J/QP/JP use (target pair, common complete supported native identity).",
+  "representative": "Lowest replicate then id among attempts satisfying the full endpoint.",
+  "scaffolds": "Stereo-agnostic Bemis-Murcko scaffold keys supplied by chemical analysis, deduplicated across the entire dataset/model panel; [ACYCLIC] counts as one explicitly labelled acyclic bucket.",
+  "pair_scaffold_count": "Distinct (target pair, scaffold) pairs; separate from global scaffold count.",
+  "target_pair_coverage": "Number of target pairs with >= 1 passing attempt / scheduled pairs (100 DP-M, 10 DP-E).",
+  "means": "Arithmetic means over the stated pool: all passing attempts or pair-deduplicated representatives. Overall panel constitutional-unique properties remain in chemistry/summary.json.",
+  "non_native": "Q/J/QP/JP are not applicable to single-conformation methods; no invented paired-native endpoint.",
+  "graph_ga": "GraphGA pool is post-search-selected; rates are conditional on the selected evaluation set, not equal-budget de novo generation yield.",
+  "uncertainty": "These additional scaffold/property-count cells are descriptive. Native Q/J clustered confidence intervals are supplied in the core and parallel native summaries."
+}

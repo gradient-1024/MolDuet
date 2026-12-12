@@ -1,0 +1,10 @@
+{
+  "budget": 512,
+  "population_size": 128,
+  "offspring_size": 25,
+  "mutation_rate": 0.01,
+  "top_k": 32,
+  "max_proposals": 100000,
+  "initial_seed": 40000000,
+  "base_seed": 41000000
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "protocol": "molduet_affinity_v1",
+  "release": "v1.0.0",
+  "models": [
+    "MolDuet",
+    "FuseDiff",
+    "DualDiff",
+    "LaMGen",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "SimpleFusion"
+  ],
+  "model_keys": {
+    "MolDuet": "Full",
+    "FuseDiff": "FuseDiff",
+    "DualDiff": "DualDiff",
+    "N1": "N1",
+    "N2": "N2",
+    "N3": "N3",
+    "N4": "LateFusion",
+    "SimpleFusion": "SimpleFusion",
+    "LaMGen": "LaMGen"
+  },
+  "panels": [
+    "A100",
+    "R10"
+  ],
+  "A100": {
+    "pairs": 100,
+    "attempts_per_pair": 20,
+    "attempts_per_model": 2000,
+    "Attempt_DHA_denominator": 2000
+  },
+  "R10": {
+    "pairs": 10,
+    "attempts_per_pair": 32,
+    "attempts_per_model": 320,
+    "Attempt_DHA_denominator": 320
+  },
+  "generation_population": "all_scheduled_generation_attempts",
+  "auxiliary": {
+    "Graph-GA": {
+      "model_key": "Graph-GA",
+      "panels": [
+        "R10"
+      ],
+      "evaluation_population": "selected_after_search",
+      "final_slots_per_pair": 32,
+      "final_slots": 320,
+      "search_budget_per_pair": 512
+    }
+  },
+  "total_attempts": 20880,
+  "total_evaluation_slots": 21200,
+  "failed_attempts_retained": true,
+  "metrics": {
+    "DHA_hit": "chemical_valid and two finite Dock scores with MaxVina <= +20 kcal/mol, each strictly lower than its corresponding finite reference score",
+    "Attempt-DHA": {
+      "numerator": "DHA_hits",
+      "denominator": "all scheduled generation attempts; planned final evaluation slots for Graph-GA",
+      "scale": 100
+    },
+    "Valid-DHA": {
+      "numerator": "DHA_hits",
+      "denominator": "all chemical_valid attempts in the evaluation population, including unsuccessful Dock",
+      "scale": 100,
+      "empty_population": null
+    },
+    "Dock_MaxVina": "max(score_A, score_B) among chemically valid attempts with two finite scores and MaxVina <= +20 kcal/mol"
+  },
+  "reference_coverage": "finite target-specific references for every pair in both panels",
+  "primary_MaxVina": "max(score_A, score_B) among chemically valid attempts with two finite scores and MaxVina <= +20 kcal/mol",
+  "supplementary_table_4a": "all_success",
+  "supplementary_table_4b": "independent_nonpositive",
+  "dock_acceptance": {
+    "maxvina_upper_bound_kcal_mol": 20.0,
+    "inclusive": true,
+    "sensitivity_upper_bounds_kcal_mol": [
+      10.0,
+      50.0
+    ],
+    "failed_evaluations": "retained in their applicable Attempt-DHA and Valid-DHA denominators"
+  },
+  "nomenclature": "docs/NOMENCLATURE.md",
+  "display_names_source": "molduet/naming.py"
+}

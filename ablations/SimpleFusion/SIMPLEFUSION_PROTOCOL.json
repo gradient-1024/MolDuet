@@ -1,0 +1,72 @@
+{
+  "id": "FLOWR_SimpleFusion_20261018",
+  "name": "SimpleFusion",
+  "title": "FLOWR.root layerwise arithmetic-mean cooperation",
+  "training": "none; frozen original FLOWR.root pretrained checkpoint, no MolDuet or LateFusion finetuned weights",
+  "new_parameters": 0,
+  "decoder": "all12 native ligand Semla layers; mean invariant/equivariant/ligand-edge features after attention and feedforward, before intermediate coordinate and edge recomputation; private pocket encoder and ligand-pocket edges retained",
+  "coordinate": "shared aligned coordinates; mean equivariant features before the shared linear coordinate projection equals mean coordinate increments; never sum increments",
+  "alignment": "exact cached min-MaxVina anchors and A-to-B matrices from the formal DualDiff maxmean A100/R10 run; no new anchors or docking",
+  "frame": "recover global coordinates, exact DualDiff A-to-B alignment, common origin at mean pocket centroids, one proper canonical rotation from the endpoint with lexicographically smaller preparation identity; inverse restoration into each original target",
+  "prior": "one native FLOWR prior shared across two branches, analogous to the one aligned DualDiff trajectory",
+  "sampler": {
+    "steps": 100,
+    "forward_calls": 101,
+    "precision": "float32",
+    "tf32": false,
+    "seed": 202609260,
+    "categorical": "existing validated uniform-sample support guard; one shared draw per step",
+    "self_conditioning": "shared prediction in the same common frame",
+    "valence_repair": false
+  },
+  "datasets": {
+    "A100": {
+      "pairs": 100,
+      "per_pair": 20,
+      "attempts": 2000
+    },
+    "R10": {
+      "pairs": 10,
+      "per_pair": 32,
+      "attempts": 320
+    }
+  },
+  "evaluation": "unchanged native/molecular dual tracks; same targets/size/ETKDG/Dock seeds; all failures retained",
+  "scope": "additional comparator; keep N1/N2/N3 names unchanged",
+  "interpretation": "Controls the backbone substitution when assessing simple cooperation. Full-vs-SimpleFusion alone does not isolate architecture from paired finetuning; interpret alongside the matched-data/budget LateFusion experiment. No outcome assumed.",
+  "queue_gate": "User amendment 2026-10-18: stream on GPU0/1 as each exact DualDiff alignment is complete and independently verified; no wait for all upstream generation/evaluation. Final analysis waits for upstream completion.",
+  "unified_attempts_after_addition": 18560,
+  "model_pair_units": 880,
+  "dispatch_cutoff": "2026-10-20T17:37:14+08:00",
+  "allocation": "1820062",
+  "no_independent_pocket_canonicalization": true,
+  "resource_partition": {
+    "generation_gpu": [
+      0,
+      1
+    ],
+    "generation_cpu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "evaluation_cpu": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "evaluation_workers": 8,
+    "upstream_GPU_2_3_unchanged": true,
+    "upstream_CPU_16_23_32_47_56_63_unchanged": true
+  }
+}

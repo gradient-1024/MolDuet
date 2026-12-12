@@ -1,0 +1,24 @@
+# Direct runtime dependencies for MolDuet generation and training.
+# Linux x86-64 / CPython 3.12. Use generation-linux-py312-lock.txt to install
+# the tested transitive dependency set, including the CUDA 12.4 PyTorch wheel.
+numpy==1.26.4
+scipy==1.16.3
+torch==2.5.1
+lightning==2.6.0
+torch-geometric==2.7.0
+tensordict==0.6.2
+torch-ema==0.3
+rdkit==2025.3.6
+lmdb==1.7.5
+omegaconf==2.3.0
+biopython==1.86
+biotite==1.5.0
+hydride==1.2.3
+pdbinf==0.0.4
+biopandas==0.5.1
+datamol==0.12.5
+openbabel-wheel==3.1.1.22
+prolif==2.1.0
+rmsd==1.6.4
+selfies==2.2.0
+seaborn==0.13.2

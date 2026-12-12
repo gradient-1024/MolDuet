@@ -1,0 +1,202 @@
+[
+  {
+    "pair_index": 0,
+    "pair_id": "pair_00",
+    "input_pt": "data/R10/pairs/pair_00/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "P48547_8QUD_WY0",
+      "endpoint_B": "Q9H237_7URD_O50",
+      "generation_atom_count": 29,
+      "input": {
+        "path": "data/R10/pairs/pair_00/input.pt"
+      },
+      "pair_id": "pair_00",
+      "pair_index": 0,
+      "reference_HA_A": 27,
+      "reference_HA_B": 30,
+      "uniprot_A": "P48547",
+      "uniprot_B": "Q9H237"
+    }
+  },
+  {
+    "pair_index": 1,
+    "pair_id": "pair_01",
+    "input_pt": "data/R10/pairs/pair_01/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "O14929_9MJG_A1BLX",
+      "endpoint_B": "P59540_9W0U_A1EUI",
+      "generation_atom_count": 30,
+      "input": {
+        "path": "data/R10/pairs/pair_01/input.pt"
+      },
+      "pair_id": "pair_01",
+      "pair_index": 1,
+      "reference_HA_A": 32,
+      "reference_HA_B": 27,
+      "uniprot_A": "O14929",
+      "uniprot_B": "P59540"
+    }
+  },
+  {
+    "pair_index": 2,
+    "pair_id": "pair_02",
+    "input_pt": "data/R10/pairs/pair_02/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "P59537_9OXB_GOQ",
+      "endpoint_B": "Q06705_7WWD_SQL",
+      "generation_atom_count": 28,
+      "input": {
+        "path": "data/R10/pairs/pair_02/input.pt"
+      },
+      "pair_id": "pair_02",
+      "pair_index": 2,
+      "reference_HA_A": 25,
+      "reference_HA_B": 30,
+      "uniprot_A": "P59537",
+      "uniprot_B": "Q06705"
+    }
+  },
+  {
+    "pair_index": 3,
+    "pair_id": "pair_03",
+    "input_pt": "data/R10/pairs/pair_03/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "A0A2U9GGW3_6KA2_D4R",
+      "endpoint_B": "B7FJK3_38KF_G50",
+      "generation_atom_count": 22,
+      "input": {
+        "path": "data/R10/pairs/pair_03/input.pt"
+      },
+      "pair_id": "pair_03",
+      "pair_index": 3,
+      "reference_HA_A": 23,
+      "reference_HA_B": 20,
+      "uniprot_A": "A0A2U9GGW3",
+      "uniprot_B": "B7FJK3"
+    }
+  },
+  {
+    "pair_index": 4,
+    "pair_id": "pair_04",
+    "input_pt": "data/R10/pairs/pair_04/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "P23202_1K0C_GTB",
+      "endpoint_B": "Q8VZS8_9J6I_H9X",
+      "generation_atom_count": 27,
+      "input": {
+        "path": "data/R10/pairs/pair_04/input.pt"
+      },
+      "pair_id": "pair_04",
+      "pair_index": 4,
+      "reference_HA_A": 30,
+      "reference_HA_B": 24,
+      "uniprot_A": "P23202",
+      "uniprot_B": "Q8VZS8"
+    }
+  },
+  {
+    "pair_index": 5,
+    "pair_id": "pair_05",
+    "input_pt": "data/R10/pairs/pair_05/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "Q8C4B4_9ODX_A1CA2",
+      "endpoint_B": "Q9Y2U9_8SGE_ZWS",
+      "generation_atom_count": 32,
+      "input": {
+        "path": "data/R10/pairs/pair_05/input.pt"
+      },
+      "pair_id": "pair_05",
+      "pair_index": 5,
+      "reference_HA_A": 30,
+      "reference_HA_B": 33,
+      "uniprot_A": "Q8C4B4",
+      "uniprot_B": "Q9Y2U9"
+    }
+  },
+  {
+    "pair_index": 6,
+    "pair_id": "pair_06",
+    "input_pt": "data/R10/pairs/pair_06/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "O49686_5UR6_8KM",
+      "endpoint_B": "P32318_4Y4L_48N",
+      "generation_atom_count": 31,
+      "input": {
+        "path": "data/R10/pairs/pair_06/input.pt"
+      },
+      "pair_id": "pair_06",
+      "pair_index": 6,
+      "reference_HA_A": 23,
+      "reference_HA_B": 39,
+      "uniprot_A": "O49686",
+      "uniprot_B": "P32318"
+    }
+  },
+  {
+    "pair_index": 7,
+    "pair_id": "pair_07",
+    "input_pt": "data/R10/pairs/pair_07/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "A8J8W0_6FN2_HDF",
+      "endpoint_B": "P0C024_5QHF_H1G",
+      "generation_atom_count": 28,
+      "input": {
+        "path": "data/R10/pairs/pair_07/input.pt"
+      },
+      "pair_id": "pair_07",
+      "pair_index": 7,
+      "reference_HA_A": 26,
+      "reference_HA_B": 29,
+      "uniprot_A": "A8J8W0",
+      "uniprot_B": "P0C024"
+    }
+  },
+  {
+    "pair_index": 8,
+    "pair_id": "pair_08",
+    "input_pt": "data/R10/pairs/pair_08/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "P70303_7MIU_ZG4",
+      "endpoint_B": "Q9H1A3_9VPQ_A1ES7",
+      "generation_atom_count": 35,
+      "input": {
+        "path": "data/R10/pairs/pair_08/input.pt"
+      },
+      "pair_id": "pair_08",
+      "pair_index": 8,
+      "reference_HA_A": 33,
+      "reference_HA_B": 36,
+      "uniprot_A": "P70303",
+      "uniprot_B": "Q9H1A3"
+    }
+  },
+  {
+    "pair_index": 9,
+    "pair_id": "pair_09",
+    "input_pt": "data/R10/pairs/pair_09/input.pt",
+    "attempts_per_model": 32,
+    "construction_pair": {
+      "endpoint_A": "P27472_6U77_VMC",
+      "endpoint_B": "Q9W469_7CIX_COA",
+      "generation_atom_count": 38,
+      "input": {
+        "path": "data/R10/pairs/pair_09/input.pt"
+      },
+      "pair_id": "pair_09",
+      "pair_index": 9,
+      "reference_HA_A": 28,
+      "reference_HA_B": 48,
+      "uniprot_A": "P27472",
+      "uniprot_B": "Q9W469"
+    }
+  }
+]

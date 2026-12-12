@@ -1,0 +1,992 @@
+[
+  {
+    "dataset": "A100",
+    "pair": 0,
+    "receptors": [
+      "target_061",
+      "target_072"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_000.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 1,
+    "receptors": [
+      "target_061",
+      "target_020"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_001.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 2,
+    "receptors": [
+      "target_061",
+      "target_065"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_002.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 3,
+    "receptors": [
+      "target_061",
+      "target_051"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_003.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 4,
+    "receptors": [
+      "target_061",
+      "target_045"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_004.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 5,
+    "receptors": [
+      "target_103",
+      "target_049"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_005.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 6,
+    "receptors": [
+      "target_103",
+      "target_055"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_006.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 7,
+    "receptors": [
+      "target_103",
+      "target_068"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_007.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 8,
+    "receptors": [
+      "target_103",
+      "target_097"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_008.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 9,
+    "receptors": [
+      "target_103",
+      "target_064"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_009.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 10,
+    "receptors": [
+      "target_050",
+      "target_083"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_010.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 11,
+    "receptors": [
+      "target_050",
+      "target_087"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_011.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 12,
+    "receptors": [
+      "target_049",
+      "target_106"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_012.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 13,
+    "receptors": [
+      "target_053",
+      "target_111"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_013.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 14,
+    "receptors": [
+      "target_059",
+      "target_021"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_014.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 15,
+    "receptors": [
+      "target_059",
+      "target_112"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_015.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 16,
+    "receptors": [
+      "target_059",
+      "target_043"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_016.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 17,
+    "receptors": [
+      "target_059",
+      "target_036"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_017.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 18,
+    "receptors": [
+      "target_107",
+      "target_110"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_018.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 19,
+    "receptors": [
+      "target_099",
+      "target_105"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_019.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 20,
+    "receptors": [
+      "target_099",
+      "target_100"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_020.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 21,
+    "receptors": [
+      "target_114",
+      "target_038"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_021.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 22,
+    "receptors": [
+      "target_114",
+      "target_052"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_022.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 23,
+    "receptors": [
+      "target_086",
+      "target_079"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_023.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 24,
+    "receptors": [
+      "target_086",
+      "target_038"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_024.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 25,
+    "receptors": [
+      "target_048",
+      "target_084"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_025.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 26,
+    "receptors": [
+      "target_048",
+      "target_038"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_026.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 27,
+    "receptors": [
+      "target_067",
+      "target_054"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_027.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 28,
+    "receptors": [
+      "target_084",
+      "target_070"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_028.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 29,
+    "receptors": [
+      "target_084",
+      "target_063"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_029.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 30,
+    "receptors": [
+      "target_084",
+      "target_106"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_030.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 31,
+    "receptors": [
+      "target_055",
+      "target_044"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_031.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 32,
+    "receptors": [
+      "target_116",
+      "target_117"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_032.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 33,
+    "receptors": [
+      "target_073",
+      "target_025"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_033.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 34,
+    "receptors": [
+      "target_040",
+      "target_030"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_034.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 35,
+    "receptors": [
+      "target_071",
+      "target_074"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_035.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 36,
+    "receptors": [
+      "target_058",
+      "target_088"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_036.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 37,
+    "receptors": [
+      "target_071",
+      "target_031"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_037.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 38,
+    "receptors": [
+      "target_043",
+      "target_078"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_038.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 39,
+    "receptors": [
+      "target_111",
+      "target_091"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_039.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 40,
+    "receptors": [
+      "target_111",
+      "target_092"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_040.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 41,
+    "receptors": [
+      "target_111",
+      "target_060"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_041.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 42,
+    "receptors": [
+      "target_039",
+      "target_033"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_042.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 43,
+    "receptors": [
+      "target_039",
+      "target_046"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_043.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 44,
+    "receptors": [
+      "target_024",
+      "target_038"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_044.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 45,
+    "receptors": [
+      "target_076",
+      "target_047"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_045.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 46,
+    "receptors": [
+      "target_085",
+      "target_077"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_046.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 47,
+    "receptors": [
+      "target_085",
+      "target_087"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_047.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 48,
+    "receptors": [
+      "target_083",
+      "target_062"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_048.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 49,
+    "receptors": [
+      "target_083",
+      "target_109"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_049.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 50,
+    "receptors": [
+      "target_104",
+      "target_033"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_050.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 51,
+    "receptors": [
+      "target_070",
+      "target_041"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_051.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 52,
+    "receptors": [
+      "target_080",
+      "target_044"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_052.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 53,
+    "receptors": [
+      "target_080",
+      "target_106"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_053.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 54,
+    "receptors": [
+      "target_074",
+      "target_075"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_054.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 55,
+    "receptors": [
+      "target_074",
+      "target_120"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_055.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 56,
+    "receptors": [
+      "target_074",
+      "target_045"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_056.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 57,
+    "receptors": [
+      "target_042",
+      "target_052"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_057.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 58,
+    "receptors": [
+      "target_095",
+      "target_054"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_058.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 59,
+    "receptors": [
+      "target_094",
+      "target_108"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_059.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 60,
+    "receptors": [
+      "target_117",
+      "target_069"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_060.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 61,
+    "receptors": [
+      "target_077",
+      "target_037"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_061.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 62,
+    "receptors": [
+      "target_077",
+      "target_082"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_062.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 63,
+    "receptors": [
+      "target_026",
+      "target_041"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_063.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 64,
+    "receptors": [
+      "target_022",
+      "target_078"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_064.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 65,
+    "receptors": [
+      "target_034",
+      "target_078"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_065.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 66,
+    "receptors": [
+      "target_044",
+      "target_119"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_066.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 67,
+    "receptors": [
+      "target_044",
+      "target_098"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_067.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 68,
+    "receptors": [
+      "target_044",
+      "target_045"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_068.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 69,
+    "receptors": [
+      "target_038",
+      "target_052"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_069.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 70,
+    "receptors": [
+      "target_032",
+      "target_045"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_070.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 71,
+    "receptors": [
+      "target_089",
+      "target_106"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_071.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 72,
+    "receptors": [
+      "target_029",
+      "target_106"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_072.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 73,
+    "receptors": [
+      "target_029",
+      "target_110"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_073.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 74,
+    "receptors": [
+      "target_120",
+      "target_041"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_074.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 75,
+    "receptors": [
+      "target_120",
+      "target_110"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_075.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 76,
+    "receptors": [
+      "target_119",
+      "target_088"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_076.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 77,
+    "receptors": [
+      "target_023",
+      "target_087"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_077.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 78,
+    "receptors": [
+      "target_096",
+      "target_110"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_078.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 79,
+    "receptors": [
+      "target_041",
+      "target_066"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_079.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 80,
+    "receptors": [
+      "target_115",
+      "target_025"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_080.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 81,
+    "receptors": [
+      "target_056",
+      "target_047"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_081.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 82,
+    "receptors": [
+      "target_113",
+      "target_054"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_082.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 83,
+    "receptors": [
+      "target_066",
+      "target_030"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_083.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 84,
+    "receptors": [
+      "target_087",
+      "target_033"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_084.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 85,
+    "receptors": [
+      "target_087",
+      "target_046"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_085.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 86,
+    "receptors": [
+      "target_102",
+      "target_046"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_086.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 87,
+    "receptors": [
+      "target_118",
+      "target_052"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_087.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 88,
+    "receptors": [
+      "target_035",
+      "target_028"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_088.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 89,
+    "receptors": [
+      "target_090",
+      "target_108"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_089.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 90,
+    "receptors": [
+      "target_052",
+      "target_045"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_090.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 91,
+    "receptors": [
+      "target_054",
+      "target_045"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_091.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 92,
+    "receptors": [
+      "target_093",
+      "target_046"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_092.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 93,
+    "receptors": [
+      "target_047",
+      "target_057"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_093.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 94,
+    "receptors": [
+      "target_047",
+      "target_081"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_094.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 95,
+    "receptors": [
+      "target_033",
+      "target_046"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_095.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 96,
+    "receptors": [
+      "target_078",
+      "target_036"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_096.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 97,
+    "receptors": [
+      "target_030",
+      "target_110"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_097.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 98,
+    "receptors": [
+      "target_106",
+      "target_101"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_098.json"
+  },
+  {
+    "dataset": "A100",
+    "pair": 99,
+    "receptors": [
+      "target_027",
+      "target_117"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/A100/pair_099.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 0,
+    "receptors": [
+      "target_000",
+      "target_001"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_000.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 1,
+    "receptors": [
+      "target_002",
+      "target_003"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_001.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 2,
+    "receptors": [
+      "target_004",
+      "target_005"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_002.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 3,
+    "receptors": [
+      "target_006",
+      "target_007"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_003.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 4,
+    "receptors": [
+      "target_008",
+      "target_009"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_004.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 5,
+    "receptors": [
+      "target_010",
+      "target_011"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_005.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 6,
+    "receptors": [
+      "target_012",
+      "target_013"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_006.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 7,
+    "receptors": [
+      "target_014",
+      "target_015"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_007.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 8,
+    "receptors": [
+      "target_016",
+      "target_017"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_008.json"
+  },
+  {
+    "dataset": "R10",
+    "pair": 9,
+    "receptors": [
+      "target_018",
+      "target_019"
+    ],
+    "alignment": "data/evaluation_inputs/alignments/R10/pair_009.json"
+  }
+]

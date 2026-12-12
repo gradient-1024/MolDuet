@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use MolDuet, please cite this software."
+type: software
+title: "MolDuet: Joint dual-target molecular generation with pocket-specific conformations"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+url: "https://github.com/gradient-1024/MolDuet"
+repository-code: "https://github.com/gradient-1024/MolDuet"
+authors:
+  - family-names: You
+    given-names: Zhongyu
+  - family-names: Wang
+    given-names: Rubo
+  - family-names: Gao
+    given-names: Xingyu
+  - family-names: Zhao
+    given-names: Peilin

@@ -1,0 +1,1502 @@
+[
+  {
+    "pair_id": "TEST_A001",
+    "targets": [
+      "O14649",
+      "P00797"
+    ],
+    "endpoints": [
+      "DDF_E0154",
+      "DDF_E0225"
+    ],
+    "atom_count": 34,
+    "input_pt": "data/A100/native_inputs/TEST_A001/input.pt",
+    "pair_index": 0,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A002",
+    "targets": [
+      "O14649",
+      "P04278"
+    ],
+    "endpoints": [
+      "DDF_E0154",
+      "DDF_E0002"
+    ],
+    "atom_count": 26,
+    "input_pt": "data/A100/native_inputs/TEST_A002/input.pt",
+    "pair_index": 1,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A003",
+    "targets": [
+      "O14649",
+      "P31645"
+    ],
+    "endpoints": [
+      "DDF_E0154",
+      "DDF_E0182"
+    ],
+    "atom_count": 26,
+    "input_pt": "data/A100/native_inputs/TEST_A003/input.pt",
+    "pair_index": 2,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A004",
+    "targets": [
+      "O14649",
+      "Q15125"
+    ],
+    "endpoints": [
+      "DDF_E0154",
+      "DDF_E0115"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A004/input.pt",
+    "pair_index": 3,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A005",
+    "targets": [
+      "O14649",
+      "Q8II73"
+    ],
+    "endpoints": [
+      "DDF_E0154",
+      "DDF_E0103"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A005/input.pt",
+    "pair_index": 4,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A006",
+    "targets": [
+      "O14717",
+      "O43451"
+    ],
+    "endpoints": [
+      "DDF_E0322",
+      "DDF_E0108"
+    ],
+    "atom_count": 35,
+    "input_pt": "data/A100/native_inputs/TEST_A006/input.pt",
+    "pair_index": 5,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A007",
+    "targets": [
+      "O14717",
+      "P02768"
+    ],
+    "endpoints": [
+      "DDF_E0322",
+      "DDF_E0135"
+    ],
+    "atom_count": 25,
+    "input_pt": "data/A100/native_inputs/TEST_A007/input.pt",
+    "pair_index": 6,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A008",
+    "targets": [
+      "O14717",
+      "P47898"
+    ],
+    "endpoints": [
+      "DDF_E0322",
+      "DDF_E0188"
+    ],
+    "atom_count": 23,
+    "input_pt": "data/A100/native_inputs/TEST_A008/input.pt",
+    "pair_index": 7,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A009",
+    "targets": [
+      "O14717",
+      "P47989"
+    ],
+    "endpoints": [
+      "DDF_E0322",
+      "DDF_E0302"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A009/input.pt",
+    "pair_index": 8,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A010",
+    "targets": [
+      "O14717",
+      "Q9UM07"
+    ],
+    "endpoints": [
+      "DDF_E0322",
+      "DDF_E0176"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A010/input.pt",
+    "pair_index": 9,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A011",
+    "targets": [
+      "O15379",
+      "P08183"
+    ],
+    "endpoints": [
+      "DDF_E0112",
+      "DDF_E0252"
+    ],
+    "atom_count": 42,
+    "input_pt": "data/A100/native_inputs/TEST_A011/input.pt",
+    "pair_index": 10,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A012",
+    "targets": [
+      "O15379",
+      "P42345"
+    ],
+    "endpoints": [
+      "DDF_E0112",
+      "DDF_E0260"
+    ],
+    "atom_count": 35,
+    "input_pt": "data/A100/native_inputs/TEST_A012/input.pt",
+    "pair_index": 11,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A013",
+    "targets": [
+      "O43451",
+      "P23921"
+    ],
+    "endpoints": [
+      "DDF_E0108",
+      "DDF_E0365"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A013/input.pt",
+    "pair_index": 12,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A014",
+    "targets": [
+      "O60706",
+      "P05981"
+    ],
+    "endpoints": [
+      "DDF_E0131",
+      "DDF_E0392"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A014/input.pt",
+    "pair_index": 13,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A015",
+    "targets": [
+      "O60733",
+      "P00374"
+    ],
+    "endpoints": [
+      "DDF_E0150",
+      "DDF_E0004"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A015/input.pt",
+    "pair_index": 14,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A016",
+    "targets": [
+      "O60733",
+      "P03372"
+    ],
+    "endpoints": [
+      "DDF_E0150",
+      "DDF_E0395"
+    ],
+    "atom_count": 31,
+    "input_pt": "data/A100/native_inputs/TEST_A016/input.pt",
+    "pair_index": 15,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A017",
+    "targets": [
+      "O60733",
+      "P05093"
+    ],
+    "endpoints": [
+      "DDF_E0150",
+      "DDF_E0093"
+    ],
+    "atom_count": 27,
+    "input_pt": "data/A100/native_inputs/TEST_A017/input.pt",
+    "pair_index": 16,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A018",
+    "targets": [
+      "O60733",
+      "Q04912"
+    ],
+    "endpoints": [
+      "DDF_E0150",
+      "DDF_E0076"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A018/input.pt",
+    "pair_index": 17,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A019",
+    "targets": [
+      "O60760",
+      "Q9UHC9"
+    ],
+    "endpoints": [
+      "DDF_E0376",
+      "DDF_E0389"
+    ],
+    "atom_count": 33,
+    "input_pt": "data/A100/native_inputs/TEST_A019/input.pt",
+    "pair_index": 18,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A020",
+    "targets": [
+      "O60885",
+      "P42345"
+    ],
+    "endpoints": [
+      "DDF_E0308",
+      "DDF_E0356"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A020/input.pt",
+    "pair_index": 19,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A021",
+    "targets": [
+      "O60885",
+      "P49356"
+    ],
+    "endpoints": [
+      "DDF_E0308",
+      "DDF_E0314"
+    ],
+    "atom_count": 33,
+    "input_pt": "data/A100/native_inputs/TEST_A021/input.pt",
+    "pair_index": 20,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A022",
+    "targets": [
+      "O75469",
+      "P16444"
+    ],
+    "endpoints": [
+      "DDF_E0398",
+      "DDF_E0081"
+    ],
+    "atom_count": 27,
+    "input_pt": "data/A100/native_inputs/TEST_A022/input.pt",
+    "pair_index": 21,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A023",
+    "targets": [
+      "O75469",
+      "P50859"
+    ],
+    "endpoints": [
+      "DDF_E0398",
+      "DDF_E0121"
+    ],
+    "atom_count": 39,
+    "input_pt": "data/A100/native_inputs/TEST_A023/input.pt",
+    "pair_index": 22,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A024",
+    "targets": [
+      "P00533",
+      "P11388"
+    ],
+    "endpoints": [
+      "DDF_E0258",
+      "DDF_E0237"
+    ],
+    "atom_count": 39,
+    "input_pt": "data/A100/native_inputs/TEST_A024/input.pt",
+    "pair_index": 23,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A025",
+    "targets": [
+      "P00533",
+      "P16444"
+    ],
+    "endpoints": [
+      "DDF_E0258",
+      "DDF_E0081"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A025/input.pt",
+    "pair_index": 24,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A026",
+    "targets": [
+      "P00734",
+      "P01137"
+    ],
+    "endpoints": [
+      "DDF_E0106",
+      "DDF_E0254"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A026/input.pt",
+    "pair_index": 25,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A027",
+    "targets": [
+      "P00734",
+      "P16444"
+    ],
+    "endpoints": [
+      "DDF_E0106",
+      "DDF_E0081"
+    ],
+    "atom_count": 30,
+    "input_pt": "data/A100/native_inputs/TEST_A027/input.pt",
+    "pair_index": 26,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A028",
+    "targets": [
+      "P00918",
+      "P51788"
+    ],
+    "endpoints": [
+      "DDF_E0186",
+      "DDF_E0134"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A028/input.pt",
+    "pair_index": 27,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A029",
+    "targets": [
+      "P01137",
+      "P0A0K8"
+    ],
+    "endpoints": [
+      "DDF_E0254",
+      "DDF_E0217"
+    ],
+    "atom_count": 36,
+    "input_pt": "data/A100/native_inputs/TEST_A029/input.pt",
+    "pair_index": 28,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A030",
+    "targets": [
+      "P01137",
+      "P11387"
+    ],
+    "endpoints": [
+      "DDF_E0254",
+      "DDF_E0166"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A030/input.pt",
+    "pair_index": 29,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A031",
+    "targets": [
+      "P01137",
+      "P23921"
+    ],
+    "endpoints": [
+      "DDF_E0254",
+      "DDF_E0365"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A031/input.pt",
+    "pair_index": 30,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A032",
+    "targets": [
+      "P02768",
+      "P14060"
+    ],
+    "endpoints": [
+      "DDF_E0135",
+      "DDF_E0094"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A032/input.pt",
+    "pair_index": 31,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A033",
+    "targets": [
+      "P03366",
+      "P11388"
+    ],
+    "endpoints": [
+      "DDF_E0404",
+      "DDF_E0405"
+    ],
+    "atom_count": 27,
+    "input_pt": "data/A100/native_inputs/TEST_A033/input.pt",
+    "pair_index": 32,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A034",
+    "targets": [
+      "P04035",
+      "Q09428"
+    ],
+    "endpoints": [
+      "DDF_E0226",
+      "DDF_E0038"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A034/input.pt",
+    "pair_index": 33,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A035",
+    "targets": [
+      "P04150",
+      "Q09428"
+    ],
+    "endpoints": [
+      "DDF_E0088",
+      "DDF_E0052"
+    ],
+    "atom_count": 25,
+    "input_pt": "data/A100/native_inputs/TEST_A035/input.pt",
+    "pair_index": 34,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A036",
+    "targets": [
+      "P05023",
+      "P0AD68"
+    ],
+    "endpoints": [
+      "DDF_E0223",
+      "DDF_E0227"
+    ],
+    "atom_count": 27,
+    "input_pt": "data/A100/native_inputs/TEST_A036/input.pt",
+    "pair_index": 35,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A037",
+    "targets": [
+      "P05023",
+      "Q06432"
+    ],
+    "endpoints": [
+      "DDF_E0140",
+      "DDF_E0263"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A037/input.pt",
+    "pair_index": 36,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A038",
+    "targets": [
+      "P05023",
+      "Q9NY47"
+    ],
+    "endpoints": [
+      "DDF_E0223",
+      "DDF_E0055"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A038/input.pt",
+    "pair_index": 37,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A039",
+    "targets": [
+      "P05093",
+      "Q02880"
+    ],
+    "endpoints": [
+      "DDF_E0093",
+      "DDF_E0236"
+    ],
+    "atom_count": 34,
+    "input_pt": "data/A100/native_inputs/TEST_A039/input.pt",
+    "pair_index": 38,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A040",
+    "targets": [
+      "P05981",
+      "Q16526"
+    ],
+    "endpoints": [
+      "DDF_E0392",
+      "DDF_E0278"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A040/input.pt",
+    "pair_index": 39,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A041",
+    "targets": [
+      "P05981",
+      "Q9H237"
+    ],
+    "endpoints": [
+      "DDF_E0392",
+      "DDF_E0285"
+    ],
+    "atom_count": 30,
+    "input_pt": "data/A100/native_inputs/TEST_A041/input.pt",
+    "pair_index": 40,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A042",
+    "targets": [
+      "P05981",
+      "Q9Y6A5"
+    ],
+    "endpoints": [
+      "DDF_E0392",
+      "DDF_E0151"
+    ],
+    "atom_count": 34,
+    "input_pt": "data/A100/native_inputs/TEST_A042/input.pt",
+    "pair_index": 41,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A043",
+    "targets": [
+      "P06213",
+      "Q02224"
+    ],
+    "endpoints": [
+      "DDF_E0086",
+      "DDF_E0062"
+    ],
+    "atom_count": 37,
+    "input_pt": "data/A100/native_inputs/TEST_A043/input.pt",
+    "pair_index": 42,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A044",
+    "targets": [
+      "P06213",
+      "Q9UBN4"
+    ],
+    "endpoints": [
+      "DDF_E0086",
+      "DDF_E0104"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A044/input.pt",
+    "pair_index": 43,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A045",
+    "targets": [
+      "P06401",
+      "P16444"
+    ],
+    "endpoints": [
+      "DDF_E0025",
+      "DDF_E0081"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A045/input.pt",
+    "pair_index": 44,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A046",
+    "targets": [
+      "P07900",
+      "P84077"
+    ],
+    "endpoints": [
+      "DDF_E0230",
+      "DDF_E0105"
+    ],
+    "atom_count": 21,
+    "input_pt": "data/A100/native_inputs/TEST_A046/input.pt",
+    "pair_index": 45,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A047",
+    "targets": [
+      "P07949",
+      "P11388"
+    ],
+    "endpoints": [
+      "DDF_E0256",
+      "DDF_E0235"
+    ],
+    "atom_count": 34,
+    "input_pt": "data/A100/native_inputs/TEST_A047/input.pt",
+    "pair_index": 46,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A048",
+    "targets": [
+      "P07949",
+      "P42345"
+    ],
+    "endpoints": [
+      "DDF_E0256",
+      "DDF_E0260"
+    ],
+    "atom_count": 36,
+    "input_pt": "data/A100/native_inputs/TEST_A048/input.pt",
+    "pair_index": 47,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A049",
+    "targets": [
+      "P08183",
+      "P10721"
+    ],
+    "endpoints": [
+      "DDF_E0252",
+      "DDF_E0156"
+    ],
+    "atom_count": 43,
+    "input_pt": "data/A100/native_inputs/TEST_A049/input.pt",
+    "pair_index": 48,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A050",
+    "targets": [
+      "P08183",
+      "Q07343"
+    ],
+    "endpoints": [
+      "DDF_E0252",
+      "DDF_E0384"
+    ],
+    "atom_count": 37,
+    "input_pt": "data/A100/native_inputs/TEST_A050/input.pt",
+    "pair_index": 49,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A051",
+    "targets": [
+      "P09874",
+      "Q02224"
+    ],
+    "endpoints": [
+      "DDF_E0331",
+      "DDF_E0062"
+    ],
+    "atom_count": 33,
+    "input_pt": "data/A100/native_inputs/TEST_A051/input.pt",
+    "pair_index": 50,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A052",
+    "targets": [
+      "P0A0K8",
+      "P31213"
+    ],
+    "endpoints": [
+      "DDF_E0217",
+      "DDF_E0090"
+    ],
+    "atom_count": 41,
+    "input_pt": "data/A100/native_inputs/TEST_A052/input.pt",
+    "pair_index": 51,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A053",
+    "targets": [
+      "P0ABQ4",
+      "P14060"
+    ],
+    "endpoints": [
+      "DDF_E0239",
+      "DDF_E0094"
+    ],
+    "atom_count": 23,
+    "input_pt": "data/A100/native_inputs/TEST_A053/input.pt",
+    "pair_index": 52,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A054",
+    "targets": [
+      "P0ABQ4",
+      "P23921"
+    ],
+    "endpoints": [
+      "DDF_E0239",
+      "DDF_E0365"
+    ],
+    "atom_count": 21,
+    "input_pt": "data/A100/native_inputs/TEST_A054/input.pt",
+    "pair_index": 53,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A055",
+    "targets": [
+      "P0AD68",
+      "P20839"
+    ],
+    "endpoints": [
+      "DDF_E0227",
+      "DDF_E0229"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A055/input.pt",
+    "pair_index": 54,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A056",
+    "targets": [
+      "P0AD68",
+      "P27815"
+    ],
+    "endpoints": [
+      "DDF_E0227",
+      "DDF_E0423"
+    ],
+    "atom_count": 35,
+    "input_pt": "data/A100/native_inputs/TEST_A056/input.pt",
+    "pair_index": 55,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A057",
+    "targets": [
+      "P0AD68",
+      "Q8II73"
+    ],
+    "endpoints": [
+      "DDF_E0227",
+      "DDF_E0103"
+    ],
+    "atom_count": 27,
+    "input_pt": "data/A100/native_inputs/TEST_A057/input.pt",
+    "pair_index": 56,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A058",
+    "targets": [
+      "P10275",
+      "P50859"
+    ],
+    "endpoints": [
+      "DDF_E0092",
+      "DDF_E0121"
+    ],
+    "atom_count": 35,
+    "input_pt": "data/A100/native_inputs/TEST_A058/input.pt",
+    "pair_index": 57,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A059",
+    "targets": [
+      "P10721",
+      "P51788"
+    ],
+    "endpoints": [
+      "DDF_E0293",
+      "DDF_E0134"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A059/input.pt",
+    "pair_index": 58,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A060",
+    "targets": [
+      "P11362",
+      "Q96DB2"
+    ],
+    "endpoints": [
+      "DDF_E0291",
+      "DDF_E0377"
+    ],
+    "atom_count": 31,
+    "input_pt": "data/A100/native_inputs/TEST_A060/input.pt",
+    "pair_index": 59,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A061",
+    "targets": [
+      "P11388",
+      "P35968"
+    ],
+    "endpoints": [
+      "DDF_E0405",
+      "DDF_E0197"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A061/input.pt",
+    "pair_index": 60,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A062",
+    "targets": [
+      "P11388",
+      "P53350"
+    ],
+    "endpoints": [
+      "DDF_E0235",
+      "DDF_E0077"
+    ],
+    "atom_count": 34,
+    "input_pt": "data/A100/native_inputs/TEST_A062/input.pt",
+    "pair_index": 61,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A063",
+    "targets": [
+      "P11388",
+      "Q16678"
+    ],
+    "endpoints": [
+      "DDF_E0235",
+      "DDF_E0250"
+    ],
+    "atom_count": 26,
+    "input_pt": "data/A100/native_inputs/TEST_A063/input.pt",
+    "pair_index": 62,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A064",
+    "targets": [
+      "P11511",
+      "P31213"
+    ],
+    "endpoints": [
+      "DDF_E0041",
+      "DDF_E0090"
+    ],
+    "atom_count": 30,
+    "input_pt": "data/A100/native_inputs/TEST_A064/input.pt",
+    "pair_index": 63,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A065",
+    "targets": [
+      "P11511",
+      "Q02880"
+    ],
+    "endpoints": [
+      "DDF_E0012",
+      "DDF_E0236"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A065/input.pt",
+    "pair_index": 64,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A066",
+    "targets": [
+      "P13631",
+      "Q02880"
+    ],
+    "endpoints": [
+      "DDF_E0067",
+      "DDF_E0236"
+    ],
+    "atom_count": 32,
+    "input_pt": "data/A100/native_inputs/TEST_A066/input.pt",
+    "pair_index": 65,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A067",
+    "targets": [
+      "P14060",
+      "P29274"
+    ],
+    "endpoints": [
+      "DDF_E0094",
+      "DDF_E0417"
+    ],
+    "atom_count": 25,
+    "input_pt": "data/A100/native_inputs/TEST_A067/input.pt",
+    "pair_index": 66,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A068",
+    "targets": [
+      "P14060",
+      "P51681"
+    ],
+    "endpoints": [
+      "DDF_E0094",
+      "DDF_E0307"
+    ],
+    "atom_count": 31,
+    "input_pt": "data/A100/native_inputs/TEST_A068/input.pt",
+    "pair_index": 67,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A069",
+    "targets": [
+      "P14060",
+      "Q8II73"
+    ],
+    "endpoints": [
+      "DDF_E0094",
+      "DDF_E0103"
+    ],
+    "atom_count": 22,
+    "input_pt": "data/A100/native_inputs/TEST_A069/input.pt",
+    "pair_index": 68,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A070",
+    "targets": [
+      "P16444",
+      "P50859"
+    ],
+    "endpoints": [
+      "DDF_E0081",
+      "DDF_E0121"
+    ],
+    "atom_count": 37,
+    "input_pt": "data/A100/native_inputs/TEST_A070/input.pt",
+    "pair_index": 69,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A071",
+    "targets": [
+      "P19652",
+      "Q8II73"
+    ],
+    "endpoints": [
+      "DDF_E0057",
+      "DDF_E0103"
+    ],
+    "atom_count": 23,
+    "input_pt": "data/A100/native_inputs/TEST_A071/input.pt",
+    "pair_index": 70,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A072",
+    "targets": [
+      "P22303",
+      "P23921"
+    ],
+    "endpoints": [
+      "DDF_E0268",
+      "DDF_E0365"
+    ],
+    "atom_count": 21,
+    "input_pt": "data/A100/native_inputs/TEST_A072/input.pt",
+    "pair_index": 71,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A073",
+    "targets": [
+      "P23141",
+      "P23921"
+    ],
+    "endpoints": [
+      "DDF_E0049",
+      "DDF_E0365"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A073/input.pt",
+    "pair_index": 72,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A074",
+    "targets": [
+      "P23141",
+      "Q9UHC9"
+    ],
+    "endpoints": [
+      "DDF_E0049",
+      "DDF_E0389"
+    ],
+    "atom_count": 39,
+    "input_pt": "data/A100/native_inputs/TEST_A074/input.pt",
+    "pair_index": 73,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A075",
+    "targets": [
+      "P27815",
+      "P31213"
+    ],
+    "endpoints": [
+      "DDF_E0423",
+      "DDF_E0090"
+    ],
+    "atom_count": 37,
+    "input_pt": "data/A100/native_inputs/TEST_A075/input.pt",
+    "pair_index": 74,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A076",
+    "targets": [
+      "P27815",
+      "Q9UHC9"
+    ],
+    "endpoints": [
+      "DDF_E0423",
+      "DDF_E0389"
+    ],
+    "atom_count": 39,
+    "input_pt": "data/A100/native_inputs/TEST_A076/input.pt",
+    "pair_index": 75,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A077",
+    "targets": [
+      "P29274",
+      "Q06432"
+    ],
+    "endpoints": [
+      "DDF_E0417",
+      "DDF_E0263"
+    ],
+    "atom_count": 28,
+    "input_pt": "data/A100/native_inputs/TEST_A077/input.pt",
+    "pair_index": 76,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A078",
+    "targets": [
+      "P30291",
+      "P42345"
+    ],
+    "endpoints": [
+      "DDF_E0019",
+      "DDF_E0260"
+    ],
+    "atom_count": 36,
+    "input_pt": "data/A100/native_inputs/TEST_A078/input.pt",
+    "pair_index": 77,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A079",
+    "targets": [
+      "P30531",
+      "Q9UHC9"
+    ],
+    "endpoints": [
+      "DDF_E0298",
+      "DDF_E0389"
+    ],
+    "atom_count": 34,
+    "input_pt": "data/A100/native_inputs/TEST_A079/input.pt",
+    "pair_index": 78,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A080",
+    "targets": [
+      "P31213",
+      "P37231"
+    ],
+    "endpoints": [
+      "DDF_E0090",
+      "DDF_E0185"
+    ],
+    "atom_count": 31,
+    "input_pt": "data/A100/native_inputs/TEST_A080/input.pt",
+    "pair_index": 79,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A081",
+    "targets": [
+      "P31645",
+      "Q09428"
+    ],
+    "endpoints": [
+      "DDF_E0401",
+      "DDF_E0038"
+    ],
+    "atom_count": 26,
+    "input_pt": "data/A100/native_inputs/TEST_A081/input.pt",
+    "pair_index": 80,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A082",
+    "targets": [
+      "P35354",
+      "P84077"
+    ],
+    "endpoints": [
+      "DDF_E0136",
+      "DDF_E0105"
+    ],
+    "atom_count": 22,
+    "input_pt": "data/A100/native_inputs/TEST_A082/input.pt",
+    "pair_index": 81,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A083",
+    "targets": [
+      "P35610",
+      "P51788"
+    ],
+    "endpoints": [
+      "DDF_E0397",
+      "DDF_E0134"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A083/input.pt",
+    "pair_index": 82,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A084",
+    "targets": [
+      "P37231",
+      "Q09428"
+    ],
+    "endpoints": [
+      "DDF_E0185",
+      "DDF_E0052"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A084/input.pt",
+    "pair_index": 83,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A085",
+    "targets": [
+      "P42345",
+      "Q02224"
+    ],
+    "endpoints": [
+      "DDF_E0260",
+      "DDF_E0062"
+    ],
+    "atom_count": 38,
+    "input_pt": "data/A100/native_inputs/TEST_A085/input.pt",
+    "pair_index": 84,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A086",
+    "targets": [
+      "P42345",
+      "Q9UBN4"
+    ],
+    "endpoints": [
+      "DDF_E0260",
+      "DDF_E0104"
+    ],
+    "atom_count": 33,
+    "input_pt": "data/A100/native_inputs/TEST_A086/input.pt",
+    "pair_index": 85,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A087",
+    "targets": [
+      "P43490",
+      "Q9UBN4"
+    ],
+    "endpoints": [
+      "DDF_E0319",
+      "DDF_E0104"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A087/input.pt",
+    "pair_index": 86,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A088",
+    "targets": [
+      "P46098",
+      "P50859"
+    ],
+    "endpoints": [
+      "DDF_E0406",
+      "DDF_E0121"
+    ],
+    "atom_count": 36,
+    "input_pt": "data/A100/native_inputs/TEST_A088/input.pt",
+    "pair_index": 87,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A089",
+    "targets": [
+      "P48735",
+      "Q16739"
+    ],
+    "endpoints": [
+      "DDF_E0074",
+      "DDF_E0047"
+    ],
+    "atom_count": 27,
+    "input_pt": "data/A100/native_inputs/TEST_A089/input.pt",
+    "pair_index": 88,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A090",
+    "targets": [
+      "P48736",
+      "Q96DB2"
+    ],
+    "endpoints": [
+      "DDF_E0275",
+      "DDF_E0377"
+    ],
+    "atom_count": 29,
+    "input_pt": "data/A100/native_inputs/TEST_A090/input.pt",
+    "pair_index": 89,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A091",
+    "targets": [
+      "P50859",
+      "Q8II73"
+    ],
+    "endpoints": [
+      "DDF_E0121",
+      "DDF_E0103"
+    ],
+    "atom_count": 35,
+    "input_pt": "data/A100/native_inputs/TEST_A091/input.pt",
+    "pair_index": 90,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A092",
+    "targets": [
+      "P51788",
+      "Q8II73"
+    ],
+    "endpoints": [
+      "DDF_E0134",
+      "DDF_E0103"
+    ],
+    "atom_count": 24,
+    "input_pt": "data/A100/native_inputs/TEST_A092/input.pt",
+    "pair_index": 91,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A093",
+    "targets": [
+      "P52732",
+      "Q9UBN4"
+    ],
+    "endpoints": [
+      "DDF_E0290",
+      "DDF_E0104"
+    ],
+    "atom_count": 35,
+    "input_pt": "data/A100/native_inputs/TEST_A093/input.pt",
+    "pair_index": 92,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A094",
+    "targets": [
+      "P84077",
+      "Q9NYA1"
+    ],
+    "endpoints": [
+      "DDF_E0105",
+      "DDF_E0138"
+    ],
+    "atom_count": 21,
+    "input_pt": "data/A100/native_inputs/TEST_A094/input.pt",
+    "pair_index": 93,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A095",
+    "targets": [
+      "P84077",
+      "Q9NYL2"
+    ],
+    "endpoints": [
+      "DDF_E0105",
+      "DDF_E0245"
+    ],
+    "atom_count": 30,
+    "input_pt": "data/A100/native_inputs/TEST_A095/input.pt",
+    "pair_index": 94,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A096",
+    "targets": [
+      "Q02224",
+      "Q9UBN4"
+    ],
+    "endpoints": [
+      "DDF_E0062",
+      "DDF_E0104"
+    ],
+    "atom_count": 37,
+    "input_pt": "data/A100/native_inputs/TEST_A096/input.pt",
+    "pair_index": 95,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A097",
+    "targets": [
+      "Q02880",
+      "Q04912"
+    ],
+    "endpoints": [
+      "DDF_E0236",
+      "DDF_E0076"
+    ],
+    "atom_count": 36,
+    "input_pt": "data/A100/native_inputs/TEST_A097/input.pt",
+    "pair_index": 96,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A098",
+    "targets": [
+      "Q09428",
+      "Q9UHC9"
+    ],
+    "endpoints": [
+      "DDF_E0052",
+      "DDF_E0389"
+    ],
+    "atom_count": 33,
+    "input_pt": "data/A100/native_inputs/TEST_A098/input.pt",
+    "pair_index": 97,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A099",
+    "targets": [
+      "P23921",
+      "P27487"
+    ],
+    "endpoints": [
+      "DDF_E0365",
+      "DDF_E0318"
+    ],
+    "atom_count": 22,
+    "input_pt": "data/A100/native_inputs/TEST_A099/input.pt",
+    "pair_index": 98,
+    "attempts_per_model": 20
+  },
+  {
+    "pair_id": "TEST_A100",
+    "targets": [
+      "P08235",
+      "P11388"
+    ],
+    "endpoints": [
+      "DDF_E0043",
+      "DDF_E0405"
+    ],
+    "atom_count": 31,
+    "input_pt": "data/A100/native_inputs/TEST_A100/input.pt",
+    "pair_index": 99,
+    "attempts_per_model": 20
+  }
+]

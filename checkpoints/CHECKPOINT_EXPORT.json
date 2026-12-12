@@ -1,0 +1,99 @@
+{
+  "final_stage": 1,
+  "final_steps": 18000,
+  "ema_tensors": 979,
+  "native_tensors": 818,
+  "config": {
+    "version": "molduet-2.0.0",
+    "run_id": "molduet_v2_T0_s1_20261006",
+    "architecture": {
+      "node_dim": 128,
+      "edge_dim": 64,
+      "fusion_layers": [
+        2,
+        5,
+        8
+      ],
+      "auxiliary_weight": 0.1
+    },
+    "stages": [
+      {
+        "index": 0,
+        "max_steps": 12000,
+        "warmup_steps": 500,
+        "seed": 26101,
+        "trainable": "adapter",
+        "adapter_lr": 0.0001,
+        "backbone_lr": 5e-06,
+        "ema_decay": 0.999
+      },
+      {
+        "index": 1,
+        "max_steps": 18000,
+        "warmup_steps": 500,
+        "seed": 27101,
+        "trainable": "tail",
+        "adapter_lr": 5e-05,
+        "backbone_lr": 5e-06,
+        "ema_decay": 0.999
+      }
+    ],
+    "rho": 0.95,
+    "global_pair_batch": 16,
+    "precision": "float32",
+    "tf32": false,
+    "clip_grad": 10.0,
+    "validate_every": 500,
+    "checkpoint_every": 1000,
+    "monitor_every": 1000,
+    "monitoring_conditions": 4,
+    "steps": 100,
+    "common_eval_seed": 202609260,
+    "checkpoint_selection": "final_stage1_ema"
+  },
+  "behavior": {
+    "revision": "molduet-2.0.0",
+    "coordinate_normalization": "masked_coordnorm_v1",
+    "prior": "paired_rho0.95_real_n_zero_com_v1",
+    "adapter": "shared_private_node_edge_memory_v2",
+    "categorical_states": "nonpad_state_support_v1",
+    "prediction_and_loss_vocabularies": [
+      15,
+      8,
+      5
+    ],
+    "chemical_readout": "learned_shared_feature_head_v2",
+    "coordinate_training_recipe": "native_endpoint_denoising_sigma0.3_beta1.8_1",
+    "pocket_frame": "proper_geometric_anchors_v1",
+    "chemical_self_conditioning": "shared_head_probabilities",
+    "memory_lifetime": "within_one_forward_across_decoder_layers"
+  },
+  "files": {
+    "MolDuet_ema.pt": {
+      "path": "checkpoints/MolDuet_ema.pt",
+      "role": "final stage-2 EMA inference weights"
+    },
+    "MolDuet_backbone_init.ckpt": {
+      "path": "checkpoints/MolDuet_backbone_init.ckpt",
+      "role": "fine-tuned native backbone used to construct the full EMA model"
+    }
+  },
+  "training_sources": {
+    "pretrained": {
+      "model": "FLOWR.ROOT SPINDR",
+      "argument": "--official",
+      "distribution": "external",
+      "path_environment_variable": "FLOWR_ROOT_CHECKPOINT",
+      "source": "upstream/flowr_root/README.md#checkpoints",
+      "variant": "SPINDR generation-only",
+      "filename": "flowr_root_spindr.ckpt"
+    },
+    "metadata": [
+      "data/training_metadata/records.jsonl",
+      "data/training_metadata/pairs.jsonl",
+      "data/training_metadata/pairs_val_pretraining_clean.jsonl",
+      "data/training_metadata/splits.npz",
+      "data/training_metadata/val_pretraining_clean.npy"
+    ]
+  }
+}

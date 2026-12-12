@@ -1,0 +1,101 @@
+{
+  "model": "LaMGen",
+  "official_repository": "https://github.com/cholin01/LaMGen",
+  "checkpoint": "dual_target_ckpt",
+  "panel_attempts": {
+    "A100": {
+      "pairs": 100,
+      "attempts_per_pair": 20
+    },
+    "R10": {
+      "pairs": 10,
+      "attempts_per_pair": 32
+    }
+  },
+  "sequence_inputs": "LaMGen_protein_inputs.json",
+  "sequence_cropping": {
+    "A100_pairs": 21,
+    "R10_pairs": 0
+  },
+  "protein_encoder": {
+    "model": "biohub/ESMC-6B",
+    "representation": "final post-LayerNorm last_hidden_state",
+    "feature_width": 2560,
+    "special_tokens": "BOS and EOS retained",
+    "precision": "BF16 weights, residuals and RoPE; FP32 final LayerNorm; features stored as float32"
+  },
+  "sampling": {
+    "batch_size": 1,
+    "max_new_tokens": 195,
+    "native_pocket_pose": false,
+    "pair_padding": "zero-pad-both-to-max-length",
+    "precision": "float32",
+    "prefix": "<|beginoftext|> <|mask:0|> <|mask:0|>",
+    "temperature": 1.0,
+    "top_k": null,
+    "top_p": null
+  },
+  "seed_rule": {
+    "A100": "31000000 + 100*pair_index + replicate",
+    "R10": "32000000 + 100*pair_index + replicate",
+    "score_dependent_selection": false
+  },
+  "reconstruction": {
+    "smiles_parser": "RDKit 2024.03.4",
+    "conformer_algorithm": "EmbedMultipleConfs(numConfs=1, randomSeed=generation_seed)",
+    "torsion_order": "official get_torsion_angles order",
+    "torsion_units": "radians",
+    "missing_torsion_values": 0.0,
+    "surplus_torsion_values": "truncate to the number of official torsions",
+    "zero_rotatable_bonds": "retain the embedded conformer",
+    "geometry_optimization": false,
+    "poses": "one free conformer used independently for both receptor Dock searches"
+  },
+  "chemical_admission": {
+    "sanitization": true,
+    "connected_components": 1,
+    "radical_electrons": 0,
+    "fixed_atom_count": false,
+    "stereochemical_completeness_required": false,
+    "conformer_required_for_molecular_properties": false
+  },
+  "ligand_preparation": {
+    "path": "SDF -> OpenBabel MOL2 -> AutoDockTools PDBQT",
+    "prepare_ligand4_arguments": [
+      "-A",
+      "hydrogens"
+    ]
+  },
+  "docking": {
+    "vina_version": "1.2.7",
+    "scoring_function": "vina",
+    "box_dimensions_angstrom": [
+      20,
+      20,
+      20
+    ],
+    "exhaustiveness": 8,
+    "n_poses": 9,
+    "cpu_per_search": 1,
+    "receptor_and_centres": "the corresponding DP-M/DP-E benchmark receptor preparation and reference-centred box",
+    "maxvina_definition": "max(best target-A affinity, best target-B affinity)",
+    "score_upper_bound_kcal_mol": 20.0,
+    "score_above_upper_bound": "docking failure; retained in the applicable hit rate per attempt and hit rate per valid molecule denominators",
+    "sensitivity_upper_bounds_kcal_mol": [
+      10,
+      50
+    ]
+  },
+  "DHA": {
+    "hit": "both accepted target-specific scores strictly lower than the corresponding reference-ligand scores",
+    "Attempt_DHA": "hit count divided by every scheduled generation attempt",
+    "Valid_DHA": "the same hit count divided by every chemically valid attempt"
+  },
+  "statistics": {
+    "bootstrap_unit": "whole target pair",
+    "draws": 20000,
+    "seed": 20261017,
+    "interval": "percentile 95% confidence interval"
+  },
+  "chemical_space_reference": "the MolDuet paired-training ligand reference set used in Supplementary Table 7"
+}

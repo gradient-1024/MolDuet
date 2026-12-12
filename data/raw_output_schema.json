@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "serialization": {
+    "arrays": "NPZ without pickle",
+    "metadata": "JSON typed tree",
+    "path_base": "repository_root",
+    "array_placeholder_fields": [
+      "$array",
+      "dtype",
+      "shape",
+      "source_type"
+    ],
+    "tuple_marker": "$tuple",
+    "numpy_scalar_marker": "$numpy_scalar"
+  },
+  "units": {
+    "coordinates": "angstrom",
+    "formal_charge": "elementary charge"
+  },
+  "flowr": {
+    "atom_classes": [
+      "<PAD>",
+      "H",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Se",
+      "Br",
+      "I",
+      "Bi"
+    ],
+    "charge_classes": [
+      "<PAD>",
+      0,
+      1,
+      2,
+      3,
+      -1,
+      -2,
+      -3
+    ],
+    "bond_classes": [
+      "absent",
+      "single",
+      "double",
+      "triple",
+      "aromatic"
+    ],
+    "fields": {
+      "graph.atomics": [
+        1,
+        "N",
+        15
+      ],
+      "graph.charges": [
+        1,
+        "N",
+        8
+      ],
+      "graph.bonds": [
+        1,
+        "N",
+        "N",
+        5
+      ],
+      "coordinates": "list of [1,N,3] arrays",
+      "mask": [
+        1,
+        "N"
+      ]
+    }
+  },
+  "fusediff": {
+    "atom_classes": [
+      {
+        "element": 1,
+        "aromatic": false
+      },
+      {
+        "element": 5,
+        "aromatic": false
+      },
+      {
+        "element": 6,
+        "aromatic": false
+      },
+      {
+        "element": 6,
+        "aromatic": true
+      },
+      {
+        "element": 7,
+        "aromatic": false
+      },
+      {
+        "element": 7,
+        "aromatic": true
+      },
+      {
+        "element": 8,
+        "aromatic": false
+      },
+      {
+        "element": 8,
+        "aromatic": true
+      },
+      {
+        "element": 9,
+        "aromatic": false
+      },
+      {
+        "element": 15,
+        "aromatic": false
+      },
+      {
+        "element": 15,
+        "aromatic": true
+      },
+      {
+        "element": 16,
+        "aromatic": false
+      },
+      {
+        "element": 16,
+        "aromatic": true
+      },
+      {
+        "element": 17,
+        "aromatic": false
+      },
+      {
+        "element": 35,
+        "aromatic": false
+      },
+      {
+        "element": 53,
+        "aromatic": false
+      }
+    ],
+    "bond_classes": [
+      "absent",
+      "single",
+      "double",
+      "triple",
+      "aromatic"
+    ],
+    "fields": {
+      "node_logits": [
+        "N",
+        16
+      ],
+      "edge_logits": [
+        "E",
+        5
+      ],
+      "ij": [
+        2,
+        "E"
+      ],
+      "coords_0": [
+        "N",
+        3
+      ],
+      "coords_1": [
+        "N",
+        3
+      ]
+    }
+  },
+  "dualdiff": {
+    "atom_classes": [
+      {
+        "element": 1,
+        "aromatic": false
+      },
+      {
+        "element": 6,
+        "aromatic": false
+      },
+      {
+        "element": 6,
+        "aromatic": true
+      },
+      {
+        "element": 7,
+        "aromatic": false
+      },
+      {
+        "element": 7,
+        "aromatic": true
+      },
+      {
+        "element": 8,
+        "aromatic": false
+      },
+      {
+        "element": 8,
+        "aromatic": true
+      },
+      {
+        "element": 9,
+        "aromatic": false
+      },
+      {
+        "element": 15,
+        "aromatic": false
+      },
+      {
+        "element": 15,
+        "aromatic": true
+      },
+      {
+        "element": 16,
+        "aromatic": false
+      },
+      {
+        "element": 16,
+        "aromatic": true
+      },
+      {
+        "element": 17,
+        "aromatic": false
+      }
+    ],
+    "fields": {
+      "pos": [
+        "B",
+        "N",
+        3
+      ],
+      "v": [
+        "B",
+        "N"
+      ]
+    },
+    "coordinate_frame": "B frame; A uses inverse(transform_A_to_B)",
+    "batch_size": {
+      "A100": 20,
+      "R10": 32
+    }
+  }
+}

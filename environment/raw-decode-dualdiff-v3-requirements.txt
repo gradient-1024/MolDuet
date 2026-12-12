@@ -1,0 +1,4 @@
+numpy==1.26.4
+scipy==1.13.1
+rdkit==2024.3.4
+openbabel-wheel==3.1.1.22

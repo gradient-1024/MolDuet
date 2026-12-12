@@ -1,0 +1,22 @@
+{
+  "chemical_validity": "Sanitizable, nonempty, connected, radical-free molecular graph; coordinate generators additionally require their specified atom count, finite coordinates and compatible paired constitutional graphs where applicable. LaMGen uses its generated SMILES graph, including valid graphs with unsuccessful conformer reconstruction. Chemical validity does not require complete stereochemical labels.",
+  "DHA": "An accepted dual-Dock candidate whose two scores each strictly improve on the corresponding reference score; H denotes the number of such hits.",
+  "stereo": "S: supported agreement across every potential stereo element under an admissible complete mapping; D: supported conflict under every admissible complete mapping; U: unresolved. No detected potential stereo and unsupported classes are tracked separately.",
+  "I": "Complete supported common native identity, including eligible identities without potential stereo elements.",
+  "G": "All eight geometry checks assessable and true on both sides of the same attempt.",
+  "Q": "I AND G within the same attempt.",
+  "JointHit": "Q AND dual hit within the same attempt.",
+  "UniqueJointHit": "JointHit qualified first, then deduplicated by target pair and complete supported common identity.",
+  "chemical_properties": "One graph per chemically valid attempt, using branch A for paired-native output; source-object QED and SA descriptors.",
+  "diversity": "Primary: 1 minus the all-ordered-pair mean Morgan Tanimoto over all valid attempts, including self-pairs and duplicate multiplicity. Secondary: off-diagonal mean over unique constitutional identities. radius2,2048bit,no chirality.",
+  "identity_dedup": "Constitutional identity retains formal charge and isotope; Q/J identities additionally require supported complete stereo and are deduplicated within target pair.",
+  "scaffolds": "Bemis-Murcko scaffold, with acyclic outputs in one explicit [ACYCLIC] bucket.",
+  "strain": "Conditional MMFF94s local relaxation energy per heavy atom. Fixed parameters; converged H-only and full local relaxation; nonnegative drop; supported complete source/final label identity match.",
+  "torsion": "Maximum mapped heavy-atom dihedral change using a single complete fixed-microstate RMSD-optimal mapping and all explicit heavy endpoint combinations for every eligible bond.",
+  "nearest_training": "4721 recorded paired fine-tuning endpoint identities; fingerprint comparison against their 4638 distinct constitutional identities.",
+  "Attempt-DHA": "100 H / N (%), with N all scheduled generation attempts. DP-M N=2000; DP-E N=320. No deduplication. Corresponds to DHA_all_percent.",
+  "Valid-DHA": "100 H / N_V (%), with N_V all chemically valid attempts, including Dock failures. Same H as hit rate per attempt; no deduplication. Corresponds to DHA_valid_percent.",
+  "Attempt-StrictDHA": "100 H_I / N (%), with H_I attempts satisfying both dual hit and supported common native identity I.",
+  "Valid-StrictDHA": "100 H_I / N_V (%), using the same strict dual hit count H_I and all chemically valid attempts.",
+  "Dock_acceptability": "A chemically valid candidate must yield two finite independently searched Dock scores with max(score_A, score_B) <= +20 kcal mol^-1. Larger scores count as unsuccessful Dock; the attempt remains in hit rate per attempt and, if chemically valid, hit rate per valid molecule denominators. Native score-only and local minimization retain their independent finite-score populations."
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "model": "MolDuet",
+    "dataset": "A100",
+    "common_n": 1833,
+    "raw": -3.939734860883797,
+    "local": -4.0846988543371525,
+    "Dock": -8.588685761047463
+  },
+  {
+    "model": "FuseDiff",
+    "dataset": "A100",
+    "common_n": 837,
+    "raw": 0.9332293906810036,
+    "local": 0.3285137395459976,
+    "Dock": -8.48242054958184
+  },
+  {
+    "model": "DualDiff",
+    "dataset": "A100",
+    "common_n": 1646,
+    "raw": 1.5581154313487242,
+    "local": 0.5351828675577157,
+    "Dock": -8.031798906439855
+  },
+  {
+    "model": "LaMGen",
+    "dataset": "A100",
+    "common_n": 0,
+    "raw": null,
+    "local": null,
+    "Dock": null,
+    "applicable": false
+  },
+  {
+    "model": "N1",
+    "dataset": "A100",
+    "common_n": 1530,
+    "raw": -3.2739745098039217,
+    "local": -3.4455039215686276,
+    "Dock": -8.572307189542483
+  },
+  {
+    "model": "N2",
+    "dataset": "A100",
+    "common_n": 0,
+    "raw": null,
+    "local": null,
+    "Dock": null
+  },
+  {
+    "model": "N3",
+    "dataset": "A100",
+    "common_n": 1665,
+    "raw": -3.579733933933934,
+    "local": -3.7371465465465463,
+    "Dock": -8.424059459459459
+  },
+  {
+    "model": "N4",
+    "dataset": "A100",
+    "common_n": 1460,
+    "raw": -3.989309589041096,
+    "local": -4.19037602739726,
+    "Dock": -8.501786301369863
+  },
+  {
+    "model": "SimpleFusion",
+    "dataset": "A100",
+    "common_n": 1674,
+    "raw": -3.57510513739546,
+    "local": -4.167492831541218,
+    "Dock": -8.315986857825568
+  },
+  {
+    "model": "MolDuet",
+    "dataset": "R10",
+    "common_n": 304,
+    "raw": -8.156950657894736,
+    "local": -8.251773026315789,
+    "Dock": -9.112526315789474
+  },
+  {
+    "model": "FuseDiff",
+    "dataset": "R10",
+    "common_n": 156,
+    "raw": -4.4992820512820515,
+    "local": -5.269948717948718,
+    "Dock": -8.841570512820512
+  },
+  {
+    "model": "DualDiff",
+    "dataset": "R10",
+    "common_n": 279,
+    "raw": 2.931655913978495,
+    "local": 2.0044408602150536,
+    "Dock": -8.516383512544802
+  },
+  {
+    "model": "LaMGen",
+    "dataset": "R10",
+    "common_n": 0,
+    "raw": null,
+    "local": null,
+    "Dock": null,
+    "applicable": false
+  },
+  {
+    "model": "Graph-GA",
+    "dataset": "R10",
+    "common_n": 0,
+    "raw": null,
+    "local": null,
+    "Dock": null,
+    "applicable": false
+  },
+  {
+    "model": "N1",
+    "dataset": "R10",
+    "common_n": 246,
+    "raw": -7.571760162601626,
+    "local": -7.6650528455284554,
+    "Dock": -8.962170731707317
+  },
+  {
+    "model": "N2",
+    "dataset": "R10",
+    "common_n": 0,
+    "raw": null,
+    "local": null,
+    "Dock": null
+  },
+  {
+    "model": "N3",
+    "dataset": "R10",
+    "common_n": 272,
+    "raw": -7.456209558823529,
+    "local": -7.52860294117647,
+    "Dock": -8.815522058823529
+  },
+  {
+    "model": "N4",
+    "dataset": "R10",
+    "common_n": 224,
+    "raw": -7.3553258928571426,
+    "local": -7.465678571428572,
+    "Dock": -8.909254464285715
+  },
+  {
+    "model": "SimpleFusion",
+    "dataset": "R10",
+    "common_n": 292,
+    "raw": -5.10775,
+    "local": -5.619914383561643,
+    "Dock": -8.547318493150685
+  }
+]

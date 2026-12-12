@@ -1,0 +1,128 @@
+[
+  {
+    "dataset": "A100",
+    "model": "LaMGen",
+    "valid_native_sides": 1868,
+    "available": 1865,
+    "admitted": 1670,
+    "coverage_all_valid_sides": 0.8940042826552462,
+    "coverage_bootstrap": {
+      "n": 1868,
+      "mean": 0.8940042826552462,
+      "median": 1.0,
+      "q25": 1.0,
+      "q75": 1.0,
+      "mean_ci95": [
+        0.8732460963319685,
+        0.9135278514588859
+      ],
+      "median_ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_valid": 20000,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 20261017,
+      "bootstrap_unit": "target_pair",
+      "target_pairs_with_observations": 100
+    },
+    "identity_states": {
+      "complete_supported_label_match": 1800,
+      "incomplete_identity_unresolved": 41,
+      "complete_supported_label_difference": 23,
+      "unsupported_unresolved": 1,
+      "calculation_unavailable": 3
+    },
+    "unavailable_reasons": {
+      "MMFF_parameters_unavailable": 3
+    },
+    "proxy_energy_per_heavy_atom": {
+      "n": 1670,
+      "mean": 98.67641000268672,
+      "median": 2.130858068628236,
+      "q25": 1.4293262911733051,
+      "q75": 3.792461444534904,
+      "mean_ci95": [
+        30.878041614376258,
+        205.36044224294136
+      ],
+      "median_ci95": [
+        2.0276063473671897,
+        2.24771305037811
+      ],
+      "bootstrap_valid": 20000,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 20261017,
+      "bootstrap_unit": "target_pair",
+      "target_pairs_with_observations": 100,
+      "p95": 22.84103203995841,
+      "max": 65684.40911702599
+    },
+    "overlapping_convergence_failures": {
+      "H_not_converged": 22,
+      "local_not_converged": 141,
+      "negative_drop": 0
+    }
+  },
+  {
+    "dataset": "R10",
+    "model": "LaMGen",
+    "valid_native_sides": 290,
+    "available": 290,
+    "admitted": 267,
+    "coverage_all_valid_sides": 0.9206896551724137,
+    "coverage_bootstrap": {
+      "n": 290,
+      "mean": 0.9206896551724137,
+      "median": 1.0,
+      "q25": 1.0,
+      "q75": 1.0,
+      "mean_ci95": [
+        0.8986013986013986,
+        0.9409884281581481
+      ],
+      "median_ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_valid": 20000,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 20261017,
+      "bootstrap_unit": "target_pair",
+      "target_pairs_with_observations": 10
+    },
+    "identity_states": {
+      "complete_supported_label_match": 283,
+      "incomplete_identity_unresolved": 5,
+      "complete_supported_label_difference": 2
+    },
+    "unavailable_reasons": {},
+    "proxy_energy_per_heavy_atom": {
+      "n": 267,
+      "mean": 146.30350438473263,
+      "median": 2.3033957269765732,
+      "q25": 1.4420117432442177,
+      "q75": 4.190906435401034,
+      "mean_ci95": [
+        29.12196359686303,
+        272.2884391357502
+      ],
+      "median_ci95": [
+        1.9389929001575599,
+        2.5567536671045543
+      ],
+      "bootstrap_valid": 20000,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 20261017,
+      "bootstrap_unit": "target_pair",
+      "target_pairs_with_observations": 10,
+      "p95": 21.362872499016635,
+      "max": 12786.625791039913
+    },
+    "overlapping_convergence_failures": {
+      "H_not_converged": 3,
+      "local_not_converged": 18,
+      "negative_drop": 0
+    }
+  }
+]

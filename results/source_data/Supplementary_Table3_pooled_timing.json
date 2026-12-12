@@ -1,0 +1,26 @@
+{
+  "hardware": "one NVIDIA GeForce RTX 4090",
+  "definition": "Mean synchronized generation-call time per attempt with models and conditioning inputs resident.",
+  "neural_generation": [
+    {
+      "model": "MolDuet",
+      "mean_seconds_per_attempt": 1.5105426452743511
+    },
+    {
+      "model": "FuseDiff",
+      "mean_seconds_per_attempt": 232.25072003000727
+    },
+    {
+      "model": "DualDiff",
+      "mean_seconds_per_attempt": 16.617275879485533
+    },
+    {
+      "model": "LaMGen",
+      "mean_seconds_per_attempt": 0.26778091416539
+    }
+  ],
+  "CPU_search": {
+    "model": "Graph-GA",
+    "seconds_per_selected_candidate": 128.49605563655496
+  }
+}

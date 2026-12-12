@@ -1,0 +1,6 @@
+model,unique_valid,I,G,Q,UniqueJointHit
+Full,310,227,266,202,71
+FuseDiff,156,41,21,11,3
+N1,275,198,111,86,38
+N3,310,257,254,218,80
+LateFusion,236,152,89,62,28

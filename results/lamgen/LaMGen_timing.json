@@ -1,0 +1,81 @@
+{
+  "model": "LaMGen",
+  "metric": "mean recorded generation worker time per generation attempt",
+  "unit": "seconds per attempt",
+  "attempts": 2320,
+  "panel_attempts": {
+    "A100": 2000,
+    "R10": 320
+  },
+  "total_recorded_worker_seconds": 4046.9124517440796,
+  "mean_seconds_per_attempt": 1.744358815406931,
+  "display_seconds_per_attempt": 1.74,
+  "aggregation": "Sum the individually recorded elapsed durations of all generation worker segments and divide by the 2320 distinct scheduled generation attempts, including failed attempts.",
+  "measurement_start": "The common launch timestamp recorded after the two generation workers are started for each segment.",
+  "measurement_end": "The modification timestamp of the final completed result for that worker segment.",
+  "included_operations": [
+    "model initialization",
+    "loading of the encoded protein inputs",
+    "autoregressive token generation",
+    "molecular reconstruction",
+    "output writing",
+    "completed-output checks"
+  ],
+  "excluded_operations": [
+    "protein-sequence encoding",
+    "Dock evaluation",
+    "waiting between generation segments"
+  ],
+  "hardware": {
+    "gpu_model": "NVIDIA GeForce RTX 4090",
+    "generation_workers": 2,
+    "gpus_per_worker": 1,
+    "cpu_cores_per_worker": 2
+  },
+  "sampling": {
+    "batch_size": 1,
+    "precision": "float32",
+    "max_new_tokens": 195
+  },
+  "software": {
+    "networkx": "3.4.2",
+    "numpy": "1.26.4",
+    "rdkit": "2024.3.4",
+    "torch": "2.5.1",
+    "transformers": "4.24.0"
+  },
+  "segments": [
+    {
+      "segment": "segment_1",
+      "worker": 0,
+      "attempt_count": 16,
+      "launch_unix_seconds": 1793350065.0062616,
+      "final_result_unix_seconds": 1793350212.863868,
+      "elapsed_seconds": 147.85760641098022
+    },
+    {
+      "segment": "segment_1",
+      "worker": 1,
+      "attempt_count": 16,
+      "launch_unix_seconds": 1793350065.0062616,
+      "final_result_unix_seconds": 1793350212.1578434,
+      "elapsed_seconds": 147.1515817642212
+    },
+    {
+      "segment": "segment_2",
+      "worker": 0,
+      "attempt_count": 1144,
+      "launch_unix_seconds": 1793350301.249716,
+      "final_result_unix_seconds": 1793352183.75958,
+      "elapsed_seconds": 1882.5098638534546
+    },
+    {
+      "segment": "segment_2",
+      "worker": 1,
+      "attempt_count": 1144,
+      "launch_unix_seconds": 1793350301.249716,
+      "final_result_unix_seconds": 1793352170.6431158,
+      "elapsed_seconds": 1869.3933997154236
+    }
+  ]
+}

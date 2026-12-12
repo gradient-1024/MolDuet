@@ -1,0 +1,48 @@
+{
+  "version": "molduet-2.0.0",
+  "run_id": "molduet_v2_development",
+  "architecture": {
+    "node_dim": 128,
+    "edge_dim": 64,
+    "fusion_layers": [
+      2,
+      5,
+      8
+    ],
+    "auxiliary_weight": 0.1
+  },
+  "stages": [
+    {
+      "index": 0,
+      "max_steps": 12000,
+      "warmup_steps": 500,
+      "seed": 26101,
+      "trainable": "adapter",
+      "adapter_lr": 0.0001,
+      "backbone_lr": 5e-06,
+      "ema_decay": 0.999
+    },
+    {
+      "index": 1,
+      "max_steps": 18000,
+      "warmup_steps": 500,
+      "seed": 27101,
+      "trainable": "tail",
+      "adapter_lr": 5e-05,
+      "backbone_lr": 5e-06,
+      "ema_decay": 0.999
+    }
+  ],
+  "rho": 0.95,
+  "global_pair_batch": 16,
+  "precision": "float32",
+  "tf32": false,
+  "clip_grad": 10.0,
+  "validate_every": 500,
+  "checkpoint_every": 1000,
+  "monitor_every": 1000,
+  "monitoring_conditions": 4,
+  "steps": 100,
+  "common_eval_seed": 202609260,
+  "checkpoint_selection": "final_stage1_ema"
+}

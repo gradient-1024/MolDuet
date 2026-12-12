@@ -1,0 +1,815 @@
+{
+  "definition": "Each method and dataset independently includes finite paired native-score and local-minimization results. Dock scores additionally require MaxVina <= +20 kcal mol^-1. MaxVina is max(target A, target B).",
+  "source": [
+    "results/current/affinity/attempts.json",
+    "results/analysis_inputs/current_metrics/SCORE_ROWS.json"
+  ],
+  "source_attempts": 21200,
+  "stages": [
+    "raw",
+    "local",
+    "Dock"
+  ],
+  "units": "kcal mol^-1",
+  "rounding": "Decimal ROUND_HALF_UP, 3 decimals",
+  "rows": [
+    {
+      "model": "Full",
+      "source_model": "Full",
+      "display_model": "MolDuet",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 1833,
+          "mean": -3.939734860883797,
+          "median": -7.571,
+          "positive_n": 91,
+          "zero_n": 0,
+          "negative_n": 1742,
+          "missing_or_nonfinite_n": 167,
+          "mean_display": "-3.940",
+          "median_display": "-7.571"
+        },
+        "local": {
+          "n": 1833,
+          "mean": -4.0846988543371525,
+          "median": -7.694,
+          "positive_n": 88,
+          "zero_n": 0,
+          "negative_n": 1745,
+          "missing_or_nonfinite_n": 167,
+          "mean_display": "-4.085",
+          "median_display": "-7.694"
+        },
+        "Dock": {
+          "n": 1941,
+          "mean": -8.551176197836167,
+          "median": -8.565,
+          "positive_n": 3,
+          "zero_n": 0,
+          "negative_n": 1938,
+          "mean_display": "-8.551",
+          "median_display": "-8.565",
+          "no_accepted_score_n": 59
+        }
+      }
+    },
+    {
+      "model": "FuseDiff",
+      "source_model": "FuseDiff",
+      "display_model": "FuseDiff",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 838,
+          "mean": 0.982445107398568,
+          "median": -4.697,
+          "positive_n": 153,
+          "zero_n": 0,
+          "negative_n": 685,
+          "missing_or_nonfinite_n": 1162,
+          "mean_display": "0.982",
+          "median_display": "-4.697"
+        },
+        "local": {
+          "n": 838,
+          "mean": 0.3784510739856802,
+          "median": -5.395,
+          "positive_n": 138,
+          "zero_n": 0,
+          "negative_n": 700,
+          "missing_or_nonfinite_n": 1162,
+          "mean_display": "0.378",
+          "median_display": "-5.395"
+        },
+        "Dock": {
+          "n": 855,
+          "mean": -8.499099415204679,
+          "median": -8.656,
+          "positive_n": 5,
+          "zero_n": 0,
+          "negative_n": 850,
+          "mean_display": "-8.499",
+          "median_display": "-8.656",
+          "no_accepted_score_n": 1145
+        }
+      }
+    },
+    {
+      "model": "DualDiff",
+      "source_model": "DualDiff",
+      "display_model": "DualDiff",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 1646,
+          "mean": 1.5581154313487242,
+          "median": -2.208,
+          "positive_n": 606,
+          "zero_n": 0,
+          "negative_n": 1040,
+          "missing_or_nonfinite_n": 354,
+          "mean_display": "1.558",
+          "median_display": "-2.208"
+        },
+        "local": {
+          "n": 1646,
+          "mean": 0.5351828675577157,
+          "median": -3.3425000000000002,
+          "positive_n": 503,
+          "zero_n": 0,
+          "negative_n": 1143,
+          "missing_or_nonfinite_n": 354,
+          "mean_display": "0.535",
+          "median_display": "-3.343"
+        },
+        "Dock": {
+          "n": 1740,
+          "mean": -7.944734482758621,
+          "median": -7.970000000000001,
+          "positive_n": 9,
+          "zero_n": 0,
+          "negative_n": 1731,
+          "mean_display": "-7.945",
+          "median_display": "-7.970",
+          "no_accepted_score_n": 260
+        }
+      }
+    },
+    {
+      "model": "LaMGen",
+      "source_model": "LaMGen",
+      "display_model": "LaMGen",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "applicable": false,
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "mean_display": "—",
+          "median_display": "—"
+        },
+        "local": {
+          "applicable": false,
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "mean_display": "—",
+          "median_display": "—"
+        },
+        "Dock": {
+          "n": 1863,
+          "mean": -7.142041867954911,
+          "median": -7.594,
+          "positive_n": 50,
+          "zero_n": 0,
+          "negative_n": 1813,
+          "no_accepted_score_n": 137,
+          "mean_display": "-7.142",
+          "median_display": "-7.594"
+        }
+      }
+    },
+    {
+      "model": "N1",
+      "source_model": "N1",
+      "display_model": "Write-only",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 1530,
+          "mean": -3.2739745098039217,
+          "median": -7.0645,
+          "positive_n": 115,
+          "zero_n": 0,
+          "negative_n": 1415,
+          "missing_or_nonfinite_n": 470,
+          "mean_display": "-3.274",
+          "median_display": "-7.065"
+        },
+        "local": {
+          "n": 1530,
+          "mean": -3.4455039215686276,
+          "median": -7.172499999999999,
+          "positive_n": 108,
+          "zero_n": 0,
+          "negative_n": 1422,
+          "missing_or_nonfinite_n": 470,
+          "mean_display": "-3.446",
+          "median_display": "-7.172"
+        },
+        "Dock": {
+          "n": 1722,
+          "mean": -8.54094831591173,
+          "median": -8.5445,
+          "positive_n": 2,
+          "zero_n": 0,
+          "negative_n": 1720,
+          "mean_display": "-8.541",
+          "median_display": "-8.545",
+          "no_accepted_score_n": 278
+        }
+      }
+    },
+    {
+      "model": "N2",
+      "source_model": "N2",
+      "display_model": "Unadapted",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "missing_or_nonfinite_n": 2000,
+          "mean_display": "N/A",
+          "median_display": "N/A"
+        },
+        "local": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "missing_or_nonfinite_n": 2000,
+          "mean_display": "N/A",
+          "median_display": "N/A"
+        },
+        "Dock": {
+          "n": 1852,
+          "mean": -7.575382289416846,
+          "median": -7.741,
+          "positive_n": 17,
+          "zero_n": 0,
+          "negative_n": 1835,
+          "mean_display": "-7.575",
+          "median_display": "-7.741",
+          "no_accepted_score_n": 148
+        }
+      }
+    },
+    {
+      "model": "N3",
+      "source_model": "N3",
+      "display_model": "No-pooling",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 1665,
+          "mean": -3.579733933933934,
+          "median": -7.04,
+          "positive_n": 103,
+          "zero_n": 0,
+          "negative_n": 1562,
+          "missing_or_nonfinite_n": 335,
+          "mean_display": "-3.580",
+          "median_display": "-7.040"
+        },
+        "local": {
+          "n": 1665,
+          "mean": -3.7371465465465463,
+          "median": -7.148,
+          "positive_n": 100,
+          "zero_n": 0,
+          "negative_n": 1565,
+          "missing_or_nonfinite_n": 335,
+          "mean_display": "-3.737",
+          "median_display": "-7.148"
+        },
+        "Dock": {
+          "n": 1912,
+          "mean": -8.297213389121339,
+          "median": -8.341999999999999,
+          "positive_n": 10,
+          "zero_n": 0,
+          "negative_n": 1902,
+          "mean_display": "-8.297",
+          "median_display": "-8.342",
+          "no_accepted_score_n": 88
+        }
+      }
+    },
+    {
+      "model": "LateFusion",
+      "source_model": "LateFusion",
+      "display_model": "End-fusion",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 1460,
+          "mean": -3.989309589041096,
+          "median": -6.9955,
+          "positive_n": 86,
+          "zero_n": 0,
+          "negative_n": 1374,
+          "missing_or_nonfinite_n": 540,
+          "mean_display": "-3.989",
+          "median_display": "-6.996"
+        },
+        "local": {
+          "n": 1460,
+          "mean": -4.19037602739726,
+          "median": -7.1175,
+          "positive_n": 81,
+          "zero_n": 0,
+          "negative_n": 1379,
+          "missing_or_nonfinite_n": 540,
+          "mean_display": "-4.190",
+          "median_display": "-7.118"
+        },
+        "Dock": {
+          "n": 1575,
+          "mean": -8.479415873015872,
+          "median": -8.45,
+          "positive_n": 1,
+          "zero_n": 0,
+          "negative_n": 1574,
+          "mean_display": "-8.479",
+          "median_display": "-8.450",
+          "no_accepted_score_n": 425
+        }
+      }
+    },
+    {
+      "model": "SimpleFusion",
+      "source_model": "SimpleFusion",
+      "display_model": "SimpleFusion",
+      "dataset": "A100",
+      "attempts": 2000,
+      "stages": {
+        "raw": {
+          "n": 1674,
+          "mean": -3.57510513739546,
+          "median": -5.757,
+          "positive_n": 150,
+          "zero_n": 0,
+          "negative_n": 1524,
+          "missing_or_nonfinite_n": 326,
+          "mean_display": "-3.575",
+          "median_display": "-5.757"
+        },
+        "local": {
+          "n": 1674,
+          "mean": -4.167492831541218,
+          "median": -6.37,
+          "positive_n": 134,
+          "zero_n": 0,
+          "negative_n": 1540,
+          "missing_or_nonfinite_n": 326,
+          "mean_display": "-4.167",
+          "median_display": "-6.370"
+        },
+        "Dock": {
+          "n": 1901,
+          "mean": -8.23609258285113,
+          "median": -8.278,
+          "positive_n": 4,
+          "zero_n": 0,
+          "negative_n": 1897,
+          "mean_display": "-8.236",
+          "median_display": "-8.278",
+          "no_accepted_score_n": 99
+        }
+      }
+    },
+    {
+      "model": "Full",
+      "source_model": "Full",
+      "display_model": "MolDuet",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 304,
+          "mean": -8.156950657894736,
+          "median": -8.189,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 304,
+          "missing_or_nonfinite_n": 16,
+          "mean_display": "-8.157",
+          "median_display": "-8.189"
+        },
+        "local": {
+          "n": 304,
+          "mean": -8.251773026315789,
+          "median": -8.2405,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 304,
+          "missing_or_nonfinite_n": 16,
+          "mean_display": "-8.252",
+          "median_display": "-8.241"
+        },
+        "Dock": {
+          "n": 310,
+          "mean": -9.100848387096773,
+          "median": -9.196,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 310,
+          "mean_display": "-9.101",
+          "median_display": "-9.196",
+          "no_accepted_score_n": 10
+        }
+      }
+    },
+    {
+      "model": "FuseDiff",
+      "source_model": "FuseDiff",
+      "display_model": "FuseDiff",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 156,
+          "mean": -4.4992820512820515,
+          "median": -5.701499999999999,
+          "positive_n": 15,
+          "zero_n": 0,
+          "negative_n": 141,
+          "missing_or_nonfinite_n": 164,
+          "mean_display": "-4.499",
+          "median_display": "-5.701"
+        },
+        "local": {
+          "n": 156,
+          "mean": -5.269948717948718,
+          "median": -6.286,
+          "positive_n": 10,
+          "zero_n": 0,
+          "negative_n": 146,
+          "missing_or_nonfinite_n": 164,
+          "mean_display": "-5.270",
+          "median_display": "-6.286"
+        },
+        "Dock": {
+          "n": 156,
+          "mean": -8.841570512820512,
+          "median": -9.000499999999999,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 156,
+          "mean_display": "-8.842",
+          "median_display": "-9.000",
+          "no_accepted_score_n": 164
+        }
+      }
+    },
+    {
+      "model": "DualDiff",
+      "source_model": "DualDiff",
+      "display_model": "DualDiff",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 279,
+          "mean": 2.931655913978495,
+          "median": -2.608,
+          "positive_n": 118,
+          "zero_n": 0,
+          "negative_n": 161,
+          "missing_or_nonfinite_n": 41,
+          "mean_display": "2.932",
+          "median_display": "-2.608"
+        },
+        "local": {
+          "n": 279,
+          "mean": 2.0044408602150536,
+          "median": -3.772,
+          "positive_n": 105,
+          "zero_n": 0,
+          "negative_n": 174,
+          "missing_or_nonfinite_n": 41,
+          "mean_display": "2.004",
+          "median_display": "-3.772"
+        },
+        "Dock": {
+          "n": 290,
+          "mean": -8.495044827586208,
+          "median": -8.7205,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 290,
+          "mean_display": "-8.495",
+          "median_display": "-8.721",
+          "no_accepted_score_n": 30
+        }
+      }
+    },
+    {
+      "model": "LaMGen",
+      "source_model": "LaMGen",
+      "display_model": "LaMGen",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "applicable": false,
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "mean_display": "—",
+          "median_display": "—"
+        },
+        "local": {
+          "applicable": false,
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "mean_display": "—",
+          "median_display": "—"
+        },
+        "Dock": {
+          "n": 290,
+          "mean": -7.524189655172414,
+          "median": -7.7485,
+          "positive_n": 1,
+          "zero_n": 0,
+          "negative_n": 289,
+          "no_accepted_score_n": 30,
+          "mean_display": "-7.524",
+          "median_display": "-7.749"
+        }
+      }
+    },
+    {
+      "model": "Graph-GA",
+      "source_model": "Graph-GA",
+      "display_model": "Graph-GA",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "applicable": false,
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "mean_display": "—",
+          "median_display": "—"
+        },
+        "local": {
+          "applicable": false,
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "mean_display": "—",
+          "median_display": "—"
+        },
+        "Dock": {
+          "n": 320,
+          "mean": -8.2465125,
+          "median": -8.227,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 320,
+          "no_accepted_score_n": 0,
+          "mean_display": "-8.247",
+          "median_display": "-8.227"
+        }
+      }
+    },
+    {
+      "model": "N1",
+      "source_model": "N1",
+      "display_model": "Write-only",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 246,
+          "mean": -7.571760162601626,
+          "median": -7.676500000000001,
+          "positive_n": 1,
+          "zero_n": 0,
+          "negative_n": 245,
+          "missing_or_nonfinite_n": 74,
+          "mean_display": "-7.572",
+          "median_display": "-7.677"
+        },
+        "local": {
+          "n": 246,
+          "mean": -7.6650528455284554,
+          "median": -7.7545,
+          "positive_n": 1,
+          "zero_n": 0,
+          "negative_n": 245,
+          "missing_or_nonfinite_n": 74,
+          "mean_display": "-7.665",
+          "median_display": "-7.755"
+        },
+        "Dock": {
+          "n": 275,
+          "mean": -9.03154909090909,
+          "median": -9.134,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 275,
+          "mean_display": "-9.032",
+          "median_display": "-9.134",
+          "no_accepted_score_n": 45
+        }
+      }
+    },
+    {
+      "model": "N2",
+      "source_model": "N2",
+      "display_model": "Unadapted",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "missing_or_nonfinite_n": 320,
+          "mean_display": "N/A",
+          "median_display": "N/A"
+        },
+        "local": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 0,
+          "missing_or_nonfinite_n": 320,
+          "mean_display": "N/A",
+          "median_display": "N/A"
+        },
+        "Dock": {
+          "n": 311,
+          "mean": -8.327209003215435,
+          "median": -8.328,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 311,
+          "mean_display": "-8.327",
+          "median_display": "-8.328",
+          "no_accepted_score_n": 9
+        }
+      }
+    },
+    {
+      "model": "N3",
+      "source_model": "N3",
+      "display_model": "No-pooling",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 272,
+          "mean": -7.456209558823529,
+          "median": -7.4415,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 272,
+          "missing_or_nonfinite_n": 48,
+          "mean_display": "-7.456",
+          "median_display": "-7.442"
+        },
+        "local": {
+          "n": 272,
+          "mean": -7.52860294117647,
+          "median": -7.5465,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 272,
+          "missing_or_nonfinite_n": 48,
+          "mean_display": "-7.529",
+          "median_display": "-7.547"
+        },
+        "Dock": {
+          "n": 310,
+          "mean": -8.835435483870969,
+          "median": -8.8575,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 310,
+          "mean_display": "-8.835",
+          "median_display": "-8.858",
+          "no_accepted_score_n": 10
+        }
+      }
+    },
+    {
+      "model": "LateFusion",
+      "source_model": "LateFusion",
+      "display_model": "End-fusion",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 224,
+          "mean": -7.3553258928571426,
+          "median": -7.324,
+          "positive_n": 2,
+          "zero_n": 0,
+          "negative_n": 222,
+          "missing_or_nonfinite_n": 96,
+          "mean_display": "-7.355",
+          "median_display": "-7.324"
+        },
+        "local": {
+          "n": 224,
+          "mean": -7.465678571428572,
+          "median": -7.3645,
+          "positive_n": 2,
+          "zero_n": 0,
+          "negative_n": 222,
+          "missing_or_nonfinite_n": 96,
+          "mean_display": "-7.466",
+          "median_display": "-7.365"
+        },
+        "Dock": {
+          "n": 236,
+          "mean": -8.941033898305085,
+          "median": -8.9555,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 236,
+          "mean_display": "-8.941",
+          "median_display": "-8.956",
+          "no_accepted_score_n": 84
+        }
+      }
+    },
+    {
+      "model": "SimpleFusion",
+      "source_model": "SimpleFusion",
+      "display_model": "SimpleFusion",
+      "dataset": "R10",
+      "attempts": 320,
+      "stages": {
+        "raw": {
+          "n": 292,
+          "mean": -5.10775,
+          "median": -5.725,
+          "positive_n": 29,
+          "zero_n": 0,
+          "negative_n": 263,
+          "missing_or_nonfinite_n": 28,
+          "mean_display": "-5.108",
+          "median_display": "-5.725"
+        },
+        "local": {
+          "n": 292,
+          "mean": -5.619914383561643,
+          "median": -6.391,
+          "positive_n": 25,
+          "zero_n": 0,
+          "negative_n": 267,
+          "missing_or_nonfinite_n": 28,
+          "mean_display": "-5.620",
+          "median_display": "-6.391"
+        },
+        "Dock": {
+          "n": 307,
+          "mean": -8.550589576547232,
+          "median": -8.594,
+          "positive_n": 0,
+          "zero_n": 0,
+          "negative_n": 307,
+          "mean_display": "-8.551",
+          "median_display": "-8.594",
+          "no_accepted_score_n": 13
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Python 3.12 for statistics and coordinate analysis.
+numpy==1.26.4
+scipy==1.14.1
+rdkit==2024.3.4
+Pillow==13.0.0

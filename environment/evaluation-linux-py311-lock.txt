@@ -1,0 +1,16 @@
+# Complete evaluation dependency lock: Linux x86-64 / CPython 3.11.
+# Meeko 0.5.1's supported Python range excludes Python 3.12.
+meeko==0.5.1
+numpy==1.26.4
+packaging==26.3
+pandas==2.3.3
+pillow==13.0.0
+python-dateutil==3.0.0
+pytz==2026.5
+rdkit==2024.3.4
+scipy==1.14.1
+setuptools==84.2.1
+six==1.17.0
+tzdata==2026.5
+vina==1.2.7
+wheel==0.48.0

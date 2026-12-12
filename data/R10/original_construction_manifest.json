@@ -1,0 +1,2895 @@
+{
+  "schema": "bindingnet_unseen10_packager_v1",
+  "endpoints": [
+    {
+      "admission": {
+        "ccd": "D4R",
+        "endpoint_id": "A0A2U9GGW3_6KA2_D4R",
+        "gene": "THS2",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "A0A2U9GGW3",
+          "secondary_accessions": []
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/complex.bin"
+        },
+        "pdb": "6KA2",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/pocket7.pdb"
+        },
+        "pocket_CA_count": 36,
+        "pocket_atoms": 308,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/6KA2.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/6ka2/ligand?label_comp_id=D4R&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 308
+        },
+        "reference_heavy_atoms": 23,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "D4R",
+          "endpoint_id": "A0A2U9GGW3_6KA2_D4R",
+          "entity_id": "1",
+          "pdb_id": "6KA2",
+          "prior_reason": null,
+          "prior_role_status": null,
+          "reason": "D4R is the deposited bound product/reference in the THS2 structure. An endogenous pathway product is eligible for the computational pocket/reference purpose subject to unchanged structural/context QC.",
+          "reference_kind": "bound pathway product",
+          "scope_correction": "Observed noncovalent organic substrates/products are permitted as pocket and original relative-docking references. No inhibitor-only requirement or pharmacological/joint-activity-positive claim. Frozen coordinate, mapped-contact, omitted-hetero, novelty, and context rules are unchanged.",
+          "sources": [
+            "https://www.rcsb.org/structure/6KA2",
+            "https://www.rcsb.org/ligand/D4R",
+            "https://doi.org/10.1016/j.bbrc.2020.05.199"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "A0A2U9GGW3"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 200,
+          "coordinate_max_error_A": 7.64044913218514e-07,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "6KA2.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "A",
+            "auth_seq_id": "200",
+            "comp_id": "D4R",
+            "entity_id": "2",
+            "entry_id": "6KA2"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.916,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 23
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 12,
+          "target_mapped_contact_residues_within4A": 12
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": "A0A2U9GGW3__canonical_full"
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Papaver somniferum",
+        "species_taxon_id": 3469,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "A0A2U9GGW3"
+      },
+      "admission_record": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/A0A2U9GGW3_6KA2_D4R/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "HDF",
+        "endpoint_id": "A8J8W0_6FN2_HDF",
+        "gene": "Cryptochrome photoreceptor",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "A8J8W0",
+          "secondary_accessions": []
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/complex.bin"
+        },
+        "pdb": "6FN2",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/pocket7.pdb"
+        },
+        "pocket_CA_count": 40,
+        "pocket_atoms": 364,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/6FN2.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/6fn2/ligand?label_comp_id=HDF&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 364
+        },
+        "reference_heavy_atoms": 26,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "HDF",
+          "context_resolution_evidence": {
+            "interpretation": "Resolves the prior local hetero-context hold only; independent retained protein context and full novelty checks remain mandatory."
+          },
+          "endpoint_id": "A8J8W0_6FN2_HDF",
+          "entity_id": "1",
+          "pdb_id": "6FN2",
+          "prior_reason": null,
+          "prior_role_status": null,
+          "reason": "HDF is the experimentally characterized deazaflavin antenna ligand in a defined binding pocket of CraCRY (6FN2; primary paper Figure 6), rather than an incidental crystallization additive. Original structural QC passed with no omitted nonwater hetero within 7 A, including zero within 4 A. Its antenna/cofactor identity is explicitly retained; eligibility is for an observed organic binding reference, not inhibition, photochemical performance, or therapeutic activity.",
+          "reference_kind": "bound photoreceptor antenna cofactor",
+          "scope_correction": "Observed noncovalent organic substrates/products are permitted as pocket and original relative-docking references. No inhibitor-only requirement or pharmacological/joint-activity-positive claim. Frozen coordinate, mapped-contact, omitted-hetero, novelty, and context rules are unchanged.",
+          "sources": [
+            "https://www.rcsb.org/structure/6FN2",
+            "https://www.rcsb.org/ligand/HDF",
+            "https://doi.org/10.1093/nar/gky621",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6125616/"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "A8J8W0"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 602,
+          "coordinate_max_error_A": 9.717843016970783e-07,
+          "ins_code": "",
+          "label_asym_id": "C",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "6FN2.C"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "C",
+            "auth_asym_id": "A",
+            "auth_seq_id": "602",
+            "comp_id": "HDF",
+            "entity_id": "3",
+            "entry_id": "6FN2"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.94,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 26
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 15,
+          "target_mapped_contact_residues_within4A": 15
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Chlamydomonas reinhardtii",
+        "species_taxon_id": 3055,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "A8J8W0"
+      },
+      "admission_record": "data/R10/endpoints/A8J8W0_6FN2_HDF/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/A8J8W0_6FN2_HDF/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "G50",
+        "endpoint_id": "B7FJK3_38KF_G50",
+        "gene": "11445536",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "B7FJK3",
+          "secondary_accessions": [
+            "A0A396K1Z2"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/complex.bin"
+        },
+        "pdb": "38KF",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/pocket7.pdb"
+        },
+        "pocket_CA_count": 32,
+        "pocket_atoms": 250,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/38KF.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/38kf/ligand?label_comp_id=G50&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 250
+        },
+        "reference_heavy_atoms": 20,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "G50",
+          "endpoint_id": "B7FJK3_38KF_G50",
+          "entity_id": "1",
+          "pdb_id": "38KF",
+          "prior_reason": "Sequence PASS is not ligand-role admission.",
+          "prior_role_status": "pending_individual_review",
+          "reason": "Phloretin is the observed organic ligand in the chalcone-isomerase structure. Its natural-product identity does not preclude use as a computational pocket/reference.",
+          "reference_kind": "bound flavonoid analogue",
+          "scope_correction": "Observed noncovalent organic substrates/products are permitted as pocket and original relative-docking references. No inhibitor-only requirement or pharmacological/joint-activity-positive claim. Frozen coordinate, mapped-contact, omitted-hetero, novelty, and context rules are unchanged.",
+          "sources": [
+            "https://www.rcsb.org/structure/38KF",
+            "https://www.rcsb.org/ligand/G50"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "B7FJK3"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 301,
+          "coordinate_max_error_A": 1.2979840284631913e-06,
+          "ins_code": "",
+          "label_asym_id": "I",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "38KF.I"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "I",
+            "auth_asym_id": "A",
+            "auth_seq_id": "301",
+            "comp_id": "G50",
+            "entity_id": "2",
+            "entry_id": "38KF"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.987,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 20
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 7,
+          "target_mapped_contact_residues_within4A": 7
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": "B7FJK3__canonical_full"
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Medicago truncatula",
+        "species_taxon_id": 3880,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "B7FJK3"
+      },
+      "admission_record": "data/R10/endpoints/B7FJK3_38KF_G50/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/B7FJK3_38KF_G50/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "A1BLX",
+        "endpoint_id": "O14929_9MJG_A1BLX",
+        "gene": "HAT1",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "O14929",
+          "secondary_accessions": [
+            "Q49A44",
+            "Q53QF0",
+            "Q53SU4",
+            "Q6P594",
+            "Q8WWB9"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/complex.bin"
+        },
+        "pdb": "9MJG",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/pocket7.pdb"
+        },
+        "pocket_CA_count": 35,
+        "pocket_atoms": 269,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/9MJG.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/9mjg/ligand?label_comp_id=A1BLX&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 269
+        },
+        "reference_heavy_atoms": 32,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 401,
+          "coordinate_max_error_A": 1.8875708391902192e-06,
+          "ins_code": "",
+          "label_asym_id": "I",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "9MJG.I"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "I",
+            "auth_asym_id": "A",
+            "auth_seq_id": "401",
+            "comp_id": "A1BLX",
+            "entity_id": "2",
+            "entry_id": "9MJG"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 12,
+          "target_mapped_contact_residues_within4A": 12
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "O14929"
+      },
+      "admission_record": "data/R10/endpoints/O14929_9MJG_A1BLX/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/O14929_9MJG_A1BLX/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "8KM",
+        "endpoint_id": "O49686_5UR6_8KM",
+        "gene": "PYR1",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "O49686",
+          "secondary_accessions": []
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/complex.bin"
+        },
+        "pdb": "5UR6",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/pocket7.pdb"
+        },
+        "pocket_CA_count": 37,
+        "pocket_atoms": 304,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/5UR6.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/5ur6/ligand?label_comp_id=8KM&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 304
+        },
+        "reference_heavy_atoms": 23,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "8KM",
+          "endpoint_id": "O49686_5UR6_8KM",
+          "historical_review": {
+            "binding_semantics": "Historical extraction description only, not a live dependency."
+          },
+          "instance_quality": [
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "5UR6.H",
+              "rscc": 0.932,
+              "target_contact_residues": 15,
+              "validation": [
+                {
+                  "RSCC": 0.932,
+                  "average_occupancy": 1.0,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 23
+                }
+              ]
+            }
+          ],
+          "pdb_id": "5UR6",
+          "reason": "The selected component itself is identified as a small-molecule modulator or research compound in the entry/publication context; source instance is explicitly noncovalent. Sequence, complete receptor assembly, and coordinate admission remain independent.",
+          "reference_kind": "noncovalent crystallographic small-molecule binding reference",
+          "scope": "Ligand role only for an observed pocket and original relative docking threshold. No joint-activity, therapeutic potency, whole-receptor novelty, or final admission claim. Separate exact retained receptor context, structural QC and sequence/pocket novelty proofs remain mandatory.",
+          "source_bindings": [],
+          "sources": [
+            "https://www.rcsb.org/structure/5UR6",
+            "https://www.rcsb.org/ligand/8KM",
+            "https://doi.org/10.1021/acschembio.7b00650"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "O49686"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 207,
+          "coordinate_max_error_A": 3.808963275975801e-06,
+          "ins_code": "",
+          "label_asym_id": "H",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "5UR6.H"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "H",
+            "auth_asym_id": "A",
+            "auth_seq_id": "207",
+            "comp_id": "8KM",
+            "entity_id": "3",
+            "entry_id": "5UR6"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.932,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 23
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 15,
+          "target_mapped_contact_residues_within4A": 15
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Arabidopsis thaliana",
+        "species_taxon_id": 3702,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "O49686"
+      },
+      "admission_record": "data/R10/endpoints/O49686_5UR6_8KM/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/O49686_5UR6_8KM/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "H1G",
+        "endpoint_id": "P0C024_5QHF_H1G",
+        "gene": "NUDT7",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P0C024",
+          "secondary_accessions": [
+            "B4DLE5",
+            "H3BUB8"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/complex.bin"
+        },
+        "pdb": "5QHF",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/pocket7.pdb"
+        },
+        "pocket_CA_count": 37,
+        "pocket_atoms": 293,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/5QHF.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/5qhf/ligand?label_comp_id=H1G&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 293
+        },
+        "reference_heavy_atoms": 29,
+        "reference_quality_qualification": {
+          "instance_quality": [
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "5QHF.F",
+              "rscc": 0.692,
+              "target_contact_residues": 14,
+              "validation": [
+                {
+                  "RSCC": 0.692,
+                  "average_occupancy": 0.44,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 29
+                }
+              ]
+            }
+          ],
+          "note": "H1G is the ordinary fragment in5QHF, not the covalent NUDT7 probe. SGC TEP explicitly lists5QHF in its fragment series and distinguishes other covalent-library compounds. It supports use as an observed binding-pocket/pose reference, not a validated high-potency activity positive. Occupancy0.44 and conventional RSCC0.692 arise in a PanDDA event model and should be reported; an event-map check is appropriate if demanding high-confidence pose ground truth.",
+          "reference_recommendation": "eligible_crystallographic_binding_reference_with_PanDDA_qualification",
+          "validated_high_potency_positive": false
+        },
+        "reference_role_evidence": {
+          "ccd": "H1G",
+          "endpoint_id": "P0C024_5QHF_H1G",
+          "historical_review": {
+            "binding_semantics": "Historical extraction description only, not a live dependency."
+          },
+          "instance_quality": [
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "5QHF.F",
+              "rscc": 0.692,
+              "target_contact_residues": 14,
+              "validation": [
+                {
+                  "RSCC": 0.692,
+                  "average_occupancy": 0.44,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 29
+                }
+              ]
+            }
+          ],
+          "pdb_id": "5QHF",
+          "reason": "H1G is the ordinary fragment in5QHF, not the covalent NUDT7 probe. SGC TEP explicitly lists5QHF in its fragment series and distinguishes other covalent-library compounds. It supports use as an observed binding-pocket/pose reference, not a validated high-potency activity positive. Occupancy0.44 and conventional RSCC0.692 arise in a PanDDA event model and should be reported; an event-map check is appropriate if demanding high-confidence pose ground truth.",
+          "reference_kind": "noncovalent crystallographic small-molecule binding reference",
+          "reference_recommendation": "eligible_crystallographic_binding_reference_with_PanDDA_qualification",
+          "scope": "Ligand role only for an observed pocket and original relative docking threshold. No joint-activity, therapeutic potency, whole-receptor novelty, or final admission claim. Separate exact retained receptor context, structural QC and sequence/pocket novelty proofs remain mandatory.",
+          "source_bindings": [],
+          "sources": [
+            "https://www.rcsb.org/structure/5QHF",
+            "https://www.rcsb.org/ligand/H1G",
+            "https://www.thesgc.org/sites/default/files/2024-05/NUDT7_TEP_datasheet_v3.pdf",
+            "https://doi.org/10.5281/zenodo.1343363"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "P0C024"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 305,
+          "coordinate_max_error_A": 4.213747125604022e-06,
+          "ins_code": "",
+          "label_asym_id": "F",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "5QHF.F"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "F",
+            "auth_asym_id": "A",
+            "auth_seq_id": "305",
+            "comp_id": "H1G",
+            "entity_id": "4",
+            "entry_id": "5QHF"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.692,
+              "average_occupancy": 0.44,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 29
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 14,
+          "target_mapped_contact_residues_within4A": 14
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P0C024"
+      },
+      "admission_record": "data/R10/endpoints/P0C024_5QHF_H1G/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P0C024_5QHF_H1G/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "GTB",
+        "endpoint_id": "P23202_1K0C_GTB",
+        "gene": "URE2",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P23202",
+          "secondary_accessions": [
+            "D6W0W3"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/complex.bin"
+        },
+        "pdb": "1K0C",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/pocket7.pdb"
+        },
+        "pocket_CA_count": 41,
+        "pocket_atoms": 327,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/1K0C.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/1k0c/ligand?label_comp_id=GTB&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 295,
+          "B": 32
+        },
+        "reference_heavy_atoms": 30,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "GTB",
+          "endpoint_id": "P23202_1K0C_GTB",
+          "entity_id": "1",
+          "pdb_id": "1K0C",
+          "prior_reason": "Selected S-(p-nitrobenzyl)glutathione is a glutathione conjugate in Ure2p.",
+          "prior_role_status": "exclude_reference_role",
+          "reason": "GTB is an observed noncovalent glutathione-conjugate ligand of URE2; its biochemical role is interpretable. Its glutathione-derived chemistry alone is not grounds for exclusion from a computational binding-pocket reference.",
+          "reference_kind": "organic glutathione-conjugate analogue",
+          "scope_correction": "Observed noncovalent organic substrates/products are permitted as pocket and original relative-docking references. No inhibitor-only requirement or pharmacological/joint-activity-positive claim. Frozen coordinate, mapped-contact, omitted-hetero, novelty, and context rules are unchanged.",
+          "sources": [
+            "https://www.rcsb.org/structure/1K0C",
+            "https://www.rcsb.org/ligand/GTB",
+            "https://doi.org/10.1021/bi011007b"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "P23202"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 355,
+          "coordinate_max_error_A": 2.0017060523257297e-06,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "1K0C.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "A",
+            "auth_seq_id": "355",
+            "comp_id": "GTB",
+            "entity_id": "2",
+            "entry_id": "1K0C"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.87,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 30
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 14,
+          "target_mapped_contact_residues_within4A": 14
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+        "species_taxon_id": 559292,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P23202"
+      },
+      "admission_record": "data/R10/endpoints/P23202_1K0C_GTB/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P23202_1K0C_GTB/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "VMC",
+        "endpoint_id": "P27472_6U77_VMC",
+        "gene": "GSY2",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P27472",
+          "secondary_accessions": [
+            "D6VYQ5"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/complex.bin"
+        },
+        "pdb": "6U77",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/pocket7.pdb"
+        },
+        "pocket_CA_count": 26,
+        "pocket_atoms": 223,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/6U77.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/6u77/ligand?label_comp_id=VMC&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 223
+        },
+        "reference_heavy_atoms": 28,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "VMC",
+          "endpoint_id": "P27472_6U77_VMC",
+          "historical_review": {
+            "binding_semantics": "Historical extraction description only, not a live dependency."
+          },
+          "instance_quality": [
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "6U77.F",
+              "rscc": 0.894,
+              "target_contact_residues": 8,
+              "validation": [
+                {
+                  "RSCC": 0.894,
+                  "average_occupancy": 1.0,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 28
+                }
+              ]
+            },
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "6U77.J",
+              "rscc": 0.898,
+              "target_contact_residues": 8,
+              "validation": [
+                {
+                  "RSCC": 0.898,
+                  "average_occupancy": 1.0,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 28
+                }
+              ]
+            },
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "6U77.L",
+              "rscc": 0.895,
+              "target_contact_residues": 9,
+              "validation": [
+                {
+                  "RSCC": 0.895,
+                  "average_occupancy": 1.0,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 28
+                }
+              ]
+            }
+          ],
+          "pdb_id": "6U77",
+          "reason": "The selected component itself is identified as a small-molecule modulator or research compound in the entry/publication context; source instance is explicitly noncovalent. Sequence, complete receptor assembly, and coordinate admission remain independent.",
+          "reference_kind": "noncovalent crystallographic small-molecule binding reference",
+          "scope": "Ligand role only for an observed pocket and original relative docking threshold. No joint-activity, therapeutic potency, whole-receptor novelty, or final admission claim. Separate exact retained receptor context, structural QC and sequence/pocket novelty proofs remain mandatory.",
+          "source_bindings": [],
+          "sources": [
+            "https://www.rcsb.org/structure/6U77",
+            "https://www.rcsb.org/ligand/VMC",
+            "https://doi.org/10.1021/acs.jmedchem.9b01851"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "P27472"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 902,
+          "coordinate_max_error_A": 1.3414723408428181e-06,
+          "ins_code": "",
+          "label_asym_id": "F",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "6U77.F"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "F",
+            "auth_asym_id": "A",
+            "auth_seq_id": "902",
+            "comp_id": "VMC",
+            "entity_id": "3",
+            "entry_id": "6U77"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.894,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 28
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 8,
+          "target_mapped_contact_residues_within4A": 8
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+        "species_taxon_id": 559292,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P27472"
+      },
+      "admission_record": "data/R10/endpoints/P27472_6U77_VMC/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P27472_6U77_VMC/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "48N",
+        "endpoint_id": "P32318_4Y4L_48N",
+        "gene": "THI4",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P32318",
+          "secondary_accessions": [
+            "D6VUS4"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/complex.bin"
+        },
+        "pdb": "4Y4L",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/pocket7.pdb"
+        },
+        "pocket_CA_count": 59,
+        "pocket_atoms": 405,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/4Y4L.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/4y4l/ligand?label_comp_id=48N&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 405
+        },
+        "reference_heavy_atoms": 39,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "48N",
+          "endpoint_id": "P32318_4Y4L_48N",
+          "entity_id": "1",
+          "pdb_id": "4Y4L",
+          "prior_reason": "Sequence PASS is not ligand-role admission.",
+          "prior_role_status": "pending_individual_review",
+          "reason": "48N is the glycine-imine intermediate explicitly identified in the yeast Thi4 C205S primary structure paper. It is an interpretable noncovalently bound organic reaction intermediate, not a protein-linked adduct inferred merely from the title. Report the mutant and intermediary role; original structural/context QC remains mandatory.",
+          "reference_kind": "bound biosynthetic intermediate",
+          "scope_correction": "Observed noncovalent organic substrates/products are permitted as pocket and original relative-docking references. No inhibitor-only requirement or pharmacological/joint-activity-positive claim. Frozen coordinate, mapped-contact, omitted-hetero, novelty, and context rules are unchanged.",
+          "sources": [
+            "https://www.rcsb.org/structure/4Y4L",
+            "https://www.rcsb.org/ligand/48N",
+            "https://doi.org/10.1021/acs.biochem.6b00030"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "P32318"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 401,
+          "coordinate_max_error_A": 7.913429257805068e-06,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "4Y4L.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "A",
+            "auth_seq_id": "401",
+            "comp_id": "48N",
+            "entity_id": "2",
+            "entry_id": "4Y4L"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.966,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 39
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 27,
+          "target_mapped_contact_residues_within4A": 27
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+        "species_taxon_id": 559292,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P32318"
+      },
+      "admission_record": "data/R10/endpoints/P32318_4Y4L_48N/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P32318_4Y4L_48N/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "WY0",
+        "endpoint_id": "P48547_8QUD_WY0",
+        "gene": "KCNC1",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P48547",
+          "secondary_accessions": [
+            "K4DI87",
+            "Q3KNS8"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/complex.bin"
+        },
+        "pdb": "8QUD",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/pocket7.pdb"
+        },
+        "pocket_CA_count": 28,
+        "pocket_atoms": 216,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/8QUD.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/8qud/ligand?label_comp_id=WY0&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 147,
+          "B": 69
+        },
+        "reference_heavy_atoms": 27,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 601,
+          "coordinate_max_error_A": 1.0135695849294649e-05,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "8QUD.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "A",
+            "auth_seq_id": "601",
+            "comp_id": "WY0",
+            "entity_id": "2",
+            "entry_id": "8QUD"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 11,
+          "target_mapped_contact_residues_within4A": 11
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P48547"
+      },
+      "admission_record": "data/R10/endpoints/P48547_8QUD_WY0/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P48547_8QUD_WY0/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "GOQ",
+        "endpoint_id": "P59537_9OXB_GOQ",
+        "gene": "TAS2R43",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P59537",
+          "secondary_accessions": [
+            "P59546",
+            "Q645X4"
+          ]
+        },
+        "metadata_selected_target_entity_id": "5",
+        "native_complex": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/complex.bin"
+        },
+        "pdb": "9OXB",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/pocket7.pdb"
+        },
+        "pocket_CA_count": 36,
+        "pocket_atoms": 307,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/9OXB.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/9oxb/ligand?label_comp_id=GOQ&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "R": 307
+        },
+        "reference_heavy_atoms": 25,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "R",
+          "auth_res_id": 501,
+          "coordinate_max_error_A": 1.2828422516944912e-05,
+          "ins_code": "",
+          "label_asym_id": "F",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "9OXB.F"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "F",
+            "auth_asym_id": "R",
+            "auth_seq_id": "501",
+            "comp_id": "GOQ",
+            "entity_id": "6",
+            "entry_id": "9OXB"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 11,
+          "target_mapped_contact_residues_within4A": 11
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": "P59537__canonical_full"
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P59537"
+      },
+      "admission_record": "data/R10/endpoints/P59537_9OXB_GOQ/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P59537_9OXB_GOQ/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "A1EUI",
+        "endpoint_id": "P59540_9W0U_A1EUI",
+        "gene": "TAS2R46",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P59540",
+          "secondary_accessions": [
+            "P59548",
+            "Q645X6"
+          ]
+        },
+        "metadata_selected_target_entity_id": "4",
+        "native_complex": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/complex.bin"
+        },
+        "pdb": "9W0U",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/pocket7.pdb"
+        },
+        "pocket_CA_count": 31,
+        "pocket_atoms": 245,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/9W0U.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/9w0u/ligand?label_comp_id=A1EUI&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "R": 245
+        },
+        "reference_heavy_atoms": 27,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "R",
+          "auth_res_id": 401,
+          "coordinate_max_error_A": 1.0875909973902557e-05,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "9W0U.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "R",
+            "auth_seq_id": "401",
+            "comp_id": "A1EUI",
+            "entity_id": "5",
+            "entry_id": "9W0U"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 9,
+          "target_mapped_contact_residues_within4A": 9
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P59540"
+      },
+      "admission_record": "data/R10/endpoints/P59540_9W0U_A1EUI/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P59540_9W0U_A1EUI/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "ZG4",
+        "endpoint_id": "P70303_7MIU_ZG4",
+        "gene": "Ctps2",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "P70303",
+          "secondary_accessions": [
+            "Q3TPQ2",
+            "Q3TT59"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/complex.bin"
+        },
+        "pdb": "7MIU",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/pocket7.pdb"
+        },
+        "pocket_CA_count": 43,
+        "pocket_atoms": 346,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/7MIU.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/7miu/ligand?label_comp_id=ZG4&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "D": 346
+        },
+        "reference_heavy_atoms": 33,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "ZG4",
+          "endpoint_id": "P70303_7MIU_ZG4",
+          "entity_id": "1",
+          "pdb_id": "7MIU",
+          "reason": "ZG4 is the intentionally investigated R80 inhibitor in the mouse CTPS2 structure 7MIU. The primary study characterizes inhibitor recognition by CTPS isoforms, including the deposited mouse CTPS2 complex. This is an ordinary bound small-molecule reference rather than a nucleotide cofactor or crystallization additive. The full native oligomeric binding context must be retained and independently pass the unchanged coordinate, hetero and whole-pocket novelty rules; this role receipt does not assert CTPS1-selective potency for mouse CTPS2.",
+          "reference_kind": "synthetic noncovalent enzyme inhibitor",
+          "scope_correction": "Actual noncovalent organic substrates/products/cargo analogues can define computational pocket and original relative-docking references. No inhibitor-only criterion, joint-activity claim, coordinate threshold change, or score-based selection.",
+          "sources": [
+            "https://www.rcsb.org/structure/7MIU",
+            "https://www.rcsb.org/ligand/ZG4",
+            "https://doi.org/10.1073/pnas.2107968118"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "P70303"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "D",
+          "auth_res_id": 602,
+          "coordinate_max_error_A": 9.144687884277798e-06,
+          "ins_code": "",
+          "label_asym_id": "F",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "7MIU.F"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "F",
+            "auth_asym_id": "D",
+            "auth_seq_id": "602",
+            "comp_id": "ZG4",
+            "entity_id": "3",
+            "entry_id": "7MIU"
+          },
+          "quality_scores": [
+            {
+              "RSCC": null,
+              "average_occupancy": null,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": null
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 18,
+          "target_mapped_contact_residues_within4A": 18
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": "P70303__canonical_full"
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Mus musculus",
+        "species_taxon_id": 10090,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "P70303"
+      },
+      "admission_record": "data/R10/endpoints/P70303_7MIU_ZG4/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/P70303_7MIU_ZG4/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "SQL",
+        "endpoint_id": "Q06705_7WWD_SQL",
+        "gene": "CSR1",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q06705",
+          "secondary_accessions": [
+            "D6VZ15",
+            "Q6B265"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/complex.bin"
+        },
+        "pdb": "7WWD",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/pocket7.pdb"
+        },
+        "pocket_CA_count": 49,
+        "pocket_atoms": 420,
+        "prior_failures_preserved": [
+          {
+            "reason": "AssertionError('native-vs-QC CA coordinates differ')",
+            "status": "failed"
+          }
+        ],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/7WWD.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/7wwd/ligand?label_comp_id=SQL&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 420
+        },
+        "reference_heavy_atoms": 30,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "SQL",
+          "endpoint_id": "Q06705_7WWD_SQL",
+          "entity_id": "1",
+          "pdb_id": "7WWD",
+          "prior_reason": null,
+          "prior_role_status": null,
+          "reason": "Squalene is the observed cargo in the Sfh2 lipid-transport protein structure, with ligand recognition addressed in the primary study. It is not a detergent or arbitrary lipid assigned solely by proximity. Its cargo role can define a computational pocket/reference if the original structural/context rules pass; no inhibitory activity is claimed.",
+          "reference_kind": "endogenous lipid cargo",
+          "scope_correction": "Observed noncovalent organic substrates/products are permitted as pocket and original relative-docking references. No inhibitor-only requirement or pharmacological/joint-activity-positive claim. Frozen coordinate, mapped-contact, omitted-hetero, novelty, and context rules are unchanged.",
+          "sources": [
+            "https://www.rcsb.org/structure/7WWD",
+            "https://www.rcsb.org/ligand/SQL",
+            "https://doi.org/10.1107/S2059798322005666"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "Q06705"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 501,
+          "coordinate_max_error_A": 1.9257534865501452e-06,
+          "ins_code": "",
+          "label_asym_id": "B",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "7WWD.B"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "B",
+            "auth_asym_id": "A",
+            "auth_seq_id": "501",
+            "comp_id": "SQL",
+            "entity_id": "2",
+            "entry_id": "7WWD"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.901,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 30
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 20,
+          "target_mapped_contact_residues_within4A": 20
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+        "species_taxon_id": 559292,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q06705"
+      },
+      "admission_record": "data/R10/endpoints/Q06705_7WWD_SQL/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q06705_7WWD_SQL/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "A1CA2",
+        "endpoint_id": "Q8C4B4_9ODX_A1CA2",
+        "gene": "Unc119b",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q8C4B4",
+          "secondary_accessions": [
+            "Q14BY8",
+            "Q8BRC4",
+            "Q922B4"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/complex.bin"
+        },
+        "pdb": "9ODX",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/pocket7.pdb"
+        },
+        "pocket_CA_count": 53,
+        "pocket_atoms": 461,
+        "prior_failures_preserved": [
+          {
+            "reason": "AssertionError('native-vs-QC CA coordinates differ')",
+            "status": "failed"
+          }
+        ],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/9ODX.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/9odx/ligand?label_comp_id=A1CA2&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 461
+        },
+        "reference_heavy_atoms": 30,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "A1CA2",
+          "endpoint_id": "Q8C4B4_9ODX_A1CA2",
+          "entity_id": "1",
+          "pdb_id": "9ODX",
+          "reason": "A1CA2 is the experimentally investigated N-acetyl-S-geranylgeranyl-L-cysteine ligand in the Unc119b cargo-binding pocket. The primary study explicitly connects this pocket with the prenylated Rac1 terminus and a competing small-molecule binder. Its lipid-derived cargo-mimetic role is interpretable, distinct from an incidental detergent; no inhibition or potency is claimed for this exact reference. It is eligible as a noncovalent organic pocket/reference subject to unchanged coordinate, omitted-hetero, mapped-contact and complete retained-protein-context checks.",
+          "reference_kind": "prenylated cargo-terminus analogue",
+          "scope_correction": "Actual noncovalent organic substrates/products/cargo analogues can define computational pocket and original relative-docking references. No inhibitor-only criterion, joint-activity claim, coordinate threshold change, or score-based selection.",
+          "sources": [
+            "https://www.rcsb.org/structure/9ODX",
+            "https://www.rcsb.org/ligand/A1CA2",
+            "https://doi.org/10.1016/j.molmet.2025.102230"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "Q8C4B4"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 301,
+          "coordinate_max_error_A": 8.635607517492825e-05,
+          "ins_code": "",
+          "label_asym_id": "B",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "9ODX.B"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "B",
+            "auth_asym_id": "A",
+            "auth_seq_id": "301",
+            "comp_id": "A1CA2",
+            "entity_id": "2",
+            "entry_id": "9ODX"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.925,
+              "average_occupancy": 0.49,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 60
+            },
+            {
+              "RSCC": 0.925,
+              "average_occupancy": 0.49,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 60
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 20,
+          "target_mapped_contact_residues_within4A": 20
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Mus musculus",
+        "species_taxon_id": 10090,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q8C4B4"
+      },
+      "admission_record": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q8C4B4_9ODX_A1CA2/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "H9X",
+        "endpoint_id": "Q8VZS8_9J6I_H9X",
+        "gene": "PYL1",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q8VZS8",
+          "secondary_accessions": [
+            "Q9FIP6"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/complex.bin"
+        },
+        "pdb": "9J6I",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/pocket7.pdb"
+        },
+        "pocket_CA_count": 40,
+        "pocket_atoms": 330,
+        "prior_failures_preserved": [
+          {
+            "reason": "AssertionError('native-vs-QC CA coordinates differ')",
+            "status": "failed"
+          }
+        ],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/9J6I.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/9j6i/ligand?label_comp_id=H9X&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 65,
+          "B": 265
+        },
+        "reference_heavy_atoms": 24,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "H9X",
+          "endpoint_id": "Q8VZS8_9J6I_H9X",
+          "historical_review": {
+            "binding_semantics": "Historical extraction description only, not a live dependency."
+          },
+          "instance_quality": [
+            {
+              "annotations": [
+                "HAS_NO_COVALENT_LINKAGE"
+              ],
+              "completeness": 1.0,
+              "instance_id": "9J6I.C",
+              "rscc": 0.973,
+              "target_contact_residues": 12,
+              "validation": [
+                {
+                  "RSCC": 0.973,
+                  "average_occupancy": 1.0,
+                  "completeness": 1.0,
+                  "is_subject_of_investigation": "Y",
+                  "natoms_eds": 24
+                }
+              ]
+            }
+          ],
+          "pdb_id": "9J6I",
+          "reason": "The selected component itself is identified as a small-molecule modulator or research compound in the entry/publication context; source instance is explicitly noncovalent. Sequence, complete receptor assembly, and coordinate admission remain independent.",
+          "reference_kind": "noncovalent crystallographic small-molecule binding reference",
+          "scope": "Ligand role only for an observed pocket and original relative docking threshold. No joint-activity, therapeutic potency, whole-receptor novelty, or final admission claim. Separate exact retained receptor context, structural QC and sequence/pocket novelty proofs remain mandatory.",
+          "source_bindings": [],
+          "sources": [
+            "https://www.rcsb.org/structure/9J6I",
+            "https://www.rcsb.org/ligand/H9X",
+            "https://doi.org/10.1038/s41467-024-52426-y"
+          ],
+          "status": "eligible_metadata",
+          "uniprot": "Q8VZS8"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "B",
+          "auth_res_id": 201,
+          "coordinate_max_error_A": 7.428863248256429e-05,
+          "ins_code": "",
+          "label_asym_id": "C",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "9J6I.C"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "C",
+            "auth_asym_id": "B",
+            "auth_seq_id": "201",
+            "comp_id": "H9X",
+            "entity_id": "2",
+            "entry_id": "9J6I"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.973,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 24
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 12,
+          "target_mapped_contact_residues_within4A": 12
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Arabidopsis thaliana",
+        "species_taxon_id": 3702,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q8VZS8"
+      },
+      "admission_record": "data/R10/endpoints/Q8VZS8_9J6I_H9X/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q8VZS8_9J6I_H9X/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "A1ES7",
+        "endpoint_id": "Q9H1A3_9VPQ_A1ES7",
+        "gene": "METTL9",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q9H1A3",
+          "secondary_accessions": [
+            "Q8NBT8",
+            "Q9BWJ7",
+            "Q9H1A2",
+            "Q9Y390"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/complex.bin"
+        },
+        "pdb": "9VPQ",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/pocket7.pdb"
+        },
+        "pocket_CA_count": 33,
+        "pocket_atoms": 242,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [
+          {
+            "reason": "AssertionError('native-vs-QC CA coordinates differ')",
+            "status": "failed"
+          }
+        ],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/9VPQ.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/9vpq/ligand?label_comp_id=A1ES7&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 242
+        },
+        "reference_heavy_atoms": 36,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 401,
+          "coordinate_max_error_A": 8.106584697966083e-05,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "9VPQ.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "A",
+            "auth_seq_id": "401",
+            "comp_id": "A1ES7",
+            "entity_id": "3",
+            "entry_id": "9VPQ"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 17,
+          "target_mapped_contact_residues_within4A": 17
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q9H1A3"
+      },
+      "admission_record": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9H1A3_9VPQ_A1ES7/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "O50",
+        "endpoint_id": "Q9H237_7URD_O50",
+        "gene": "PORCN",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q9H237",
+          "secondary_accessions": [
+            "B2RBN8",
+            "B7ZAR3",
+            "Q14829",
+            "Q9H234",
+            "Q9H235",
+            "Q9H236",
+            "Q9UJU7"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/complex.bin"
+        },
+        "pdb": "7URD",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/pocket7.pdb"
+        },
+        "pocket_CA_count": 43,
+        "pocket_atoms": 344,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/7URD.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/7urd/ligand?label_comp_id=O50&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 344
+        },
+        "reference_heavy_atoms": 30,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 501,
+          "coordinate_max_error_A": 5.472100453528229e-06,
+          "ins_code": "",
+          "label_asym_id": "E",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "7URD.E"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "E",
+            "auth_asym_id": "A",
+            "auth_seq_id": "501",
+            "comp_id": "O50",
+            "entity_id": "5",
+            "entry_id": "7URD"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 16,
+          "target_mapped_contact_residues_within4A": 16
+        },
+        "sequence_proof": {
+          "query_ids": [
+            "Q9H237__full",
+            "Q9H237__7URD_1"
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q9H237"
+      },
+      "admission_record": "data/R10/endpoints/Q9H237_7URD_O50/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9H237_7URD_O50/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "COA",
+        "endpoint_id": "Q9W469_7CIX_COA",
+        "gene": "AgmNAT",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q9W469",
+          "secondary_accessions": []
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/complex.bin"
+        },
+        "pdb": "7CIX",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/pocket7.pdb"
+        },
+        "pocket_CA_count": 40,
+        "pocket_atoms": 317,
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/7CIX.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/7cix/ligand?label_comp_id=COA&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 317
+        },
+        "reference_heavy_atoms": 48,
+        "reference_quality_qualification": null,
+        "reference_role_evidence": {
+          "ccd": "COA",
+          "endpoint_id": "Q9W469_7CIX_COA",
+          "entity_id": "1",
+          "pdb_id": "7CIX",
+          "reason": "The independent 7CIX crystal structure explicitly investigates CoA bound to AgmNAT S171A, and CoA is its only deposited nonwater small-molecule species. Its enzyme-coproduct/coenzyme recognition role is interpretable and within the corrected reference scope. This is an experimentally separate holo from the rejected 7CIW ternary complex; no N-acetylagmatine was deleted from 7CIW. The S171A mutation and to-be-published citation must be disclosed; no wild-type potency or inhibitor-activity claim is made.",
+          "reference_kind": "bound coenzyme coproduct",
+          "scope": "Observed organic substrate/product/coenzyme pocket reference. All original coordinate, hetero, mapped-contact, full/construct sequence and retained-context requirements remain unchanged. No model-generated or docking outcome used for selection.",
+          "sources": [
+            "https://www.rcsb.org/structure/7CIX",
+            "https://www.rcsb.org/ligand/COA"
+          ],
+          "specific_option": {
+            "ccd": "COA",
+            "ligand_name": "COENZYME A",
+            "original_option_index_zero_based": 1,
+            "pdb_id": "7CIX"
+          },
+          "status": "eligible_metadata",
+          "uniprot": "Q9W469"
+        },
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 301,
+          "coordinate_max_error_A": 1.0114919944173297e-06,
+          "ins_code": "",
+          "label_asym_id": "B",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "7CIX.B"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "B",
+            "auth_asym_id": "A",
+            "auth_seq_id": "301",
+            "comp_id": "COA",
+            "entity_id": "2",
+            "entry_id": "7CIX"
+          },
+          "quality_scores": [
+            {
+              "RSCC": 0.94,
+              "average_occupancy": 1.0,
+              "completeness": 1.0,
+              "is_subject_of_investigation": "Y",
+              "natoms_eds": 48
+            }
+          ],
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 16,
+          "target_mapped_contact_residues_within4A": 16
+        },
+        "sequence_proof": {
+          "queries": [
+            {
+              "equivalent_query_reused": null
+            },
+            {
+              "equivalent_query_reused": null
+            }
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Drosophila melanogaster",
+        "species_taxon_id": 7227,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q9W469"
+      },
+      "admission_record": "data/R10/endpoints/Q9W469_7CIX_COA/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9W469_7CIX_COA/ligand.sdf"
+        }
+      }
+    },
+    {
+      "admission": {
+        "ccd": "ZWS",
+        "endpoint_id": "Q9Y2U9_8SGE_ZWS",
+        "gene": "KLHDC2",
+        "identity_alias_check": {
+          "coverage_intersections": {
+            "BindingNet_accession_aliases": [],
+            "BindingNet_model_or_template_accessions": [],
+            "SPINDR_conservative_TRAIN_accessions": []
+          },
+          "primary": "Q9Y2U9",
+          "secondary_accessions": [
+            "B3KPF9",
+            "Q6IAF0",
+            "Q86TY9"
+          ]
+        },
+        "metadata_selected_target_entity_id": "1",
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/complex.bin"
+        },
+        "pdb": "8SGE",
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/pocket7.pdb"
+        },
+        "pocket_CA_count": 35,
+        "pocket_atoms": 314,
+        "previous_admission_status": "PRELIMINARY_ENDPOINT_PASS_UNDER_DECLARED_RULES",
+        "prior_failures_preserved": [],
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/protein.pdb"
+        },
+        "raw_coordinate_source_urls": {
+          "CIF": "https://files.rcsb.org/download/8SGE.cif",
+          "experimental_SDF": "https://models.rcsb.org/v1/8sge/ligand?label_comp_id=ZWS&encoding=sdf&copy_all_categories=false"
+        },
+        "receptor_pocket_chain_atom_counts": {
+          "A": 314
+        },
+        "reference_heavy_atoms": 33,
+        "reference_role_status": "eligible_metadata",
+        "retained_receptor_context_status": "PASS",
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/ligand.sdf"
+        },
+        "selected_actual_ligand": {
+          "auth_chain": "A",
+          "auth_res_id": 406,
+          "coordinate_max_error_A": 1.4026471188792807e-06,
+          "ins_code": "",
+          "label_asym_id": "H",
+          "raw_SDF_index": 0,
+          "raw_and_retained_SDF_identity_atom_order_coordinates_exact": true,
+          "rcsb_instance_id": "8SGE.H"
+        },
+        "selected_instance_metadata_binding": {
+          "annotations": [
+            "HAS_NO_COVALENT_LINKAGE"
+          ],
+          "completeness": 1.0,
+          "container_identifiers": {
+            "asym_id": "H",
+            "auth_asym_id": "A",
+            "auth_seq_id": "406",
+            "comp_id": "ZWS",
+            "entity_id": "3",
+            "entry_id": "8SGE"
+          },
+          "same_instance_as_retained_experimental_SDF": true,
+          "status": "PASS",
+          "target_contact_residues_within4A": 13,
+          "target_mapped_contact_residues_within4A": 13
+        },
+        "sequence_proof": {
+          "query_ids": [
+            "Q9Y2U9__full",
+            "Q9Y2U9__8SGE_1"
+          ],
+          "reference_groups": 18326,
+          "status": "PASS"
+        },
+        "species": "Homo sapiens",
+        "species_taxon_id": 9606,
+        "training_PDB_membership": {
+          "BindingNet_all_models": false,
+          "BindingNet_models_and_templates": false,
+          "SPINDR_TRAIN": false
+        },
+        "uniprot": "Q9Y2U9"
+      },
+      "admission_record": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/ADMISSION_RECORD.json",
+      "packaged_files": {
+        "native_complex": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/complex.bin"
+        },
+        "pocket7_PDB": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/pocket7.pdb"
+        },
+        "protein_PDB": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/protein.pdb"
+        },
+        "retained_reference_SDF": {
+          "path": "data/R10/endpoints/Q9Y2U9_8SGE_ZWS/ligand.sdf"
+        }
+      }
+    }
+  ],
+  "evaluation_contract": {
+    "DHA": "E_A<R_A AND E_B<R_B; fixed common reference-valid pair denominator; failures retained",
+    "Full": "native A pose to A and native B pose to B; original route and gates",
+    "MaxVina": "max(E_A,E_B), lower is better; only finite completed two-sided results",
+    "ST": "same generated ligand identity/PDBQT independently docked to A and B; preserve original supplementary route",
+    "Vina_box_size_A": [
+      20,
+      20,
+      20
+    ],
+    "Vina_cpu": 1,
+    "Vina_exhaustiveness": 8,
+    "Vina_n_poses": 9,
+    "failures": "no replacement or re-sampling; reference failures and candidate failures reported separately",
+    "receptor_preparation": "NOT_RUN; original evaluation implementation must be bound separately before execution",
+    "reference_truth": "two independent experimental holo ligands; no known joint-activity assertion"
+  },
+  "novelty": "Pass under bound identity, sequence and pocket detectors/reference snapshots; not universal absence of homology",
+  "pairing_rule": {
+    "domain": "bindingnet_unseen10_pairing_v1|",
+    "rank": "fixed deterministic endpoint order; adjacent pairs; within-pair A/B ascending canonical UniProt"
+  },
+  "pairs": [
+    {
+      "endpoint_A": "P48547_8QUD_WY0",
+      "endpoint_B": "Q9H237_7URD_O50",
+      "generation_atom_count": 29,
+      "input": {
+        "path": "data/R10/pairs/pair_00/input.pt"
+      },
+      "pair_id": "pair_00",
+      "pair_index": 0,
+      "reference_HA_A": 27,
+      "reference_HA_B": 30,
+      "uniprot_A": "P48547",
+      "uniprot_B": "Q9H237"
+    },
+    {
+      "endpoint_A": "O14929_9MJG_A1BLX",
+      "endpoint_B": "P59540_9W0U_A1EUI",
+      "generation_atom_count": 30,
+      "input": {
+        "path": "data/R10/pairs/pair_01/input.pt"
+      },
+      "pair_id": "pair_01",
+      "pair_index": 1,
+      "reference_HA_A": 32,
+      "reference_HA_B": 27,
+      "uniprot_A": "O14929",
+      "uniprot_B": "P59540"
+    },
+    {
+      "endpoint_A": "P59537_9OXB_GOQ",
+      "endpoint_B": "Q06705_7WWD_SQL",
+      "generation_atom_count": 28,
+      "input": {
+        "path": "data/R10/pairs/pair_02/input.pt"
+      },
+      "pair_id": "pair_02",
+      "pair_index": 2,
+      "reference_HA_A": 25,
+      "reference_HA_B": 30,
+      "uniprot_A": "P59537",
+      "uniprot_B": "Q06705"
+    },
+    {
+      "endpoint_A": "A0A2U9GGW3_6KA2_D4R",
+      "endpoint_B": "B7FJK3_38KF_G50",
+      "generation_atom_count": 22,
+      "input": {
+        "path": "data/R10/pairs/pair_03/input.pt"
+      },
+      "pair_id": "pair_03",
+      "pair_index": 3,
+      "reference_HA_A": 23,
+      "reference_HA_B": 20,
+      "uniprot_A": "A0A2U9GGW3",
+      "uniprot_B": "B7FJK3"
+    },
+    {
+      "endpoint_A": "P23202_1K0C_GTB",
+      "endpoint_B": "Q8VZS8_9J6I_H9X",
+      "generation_atom_count": 27,
+      "input": {
+        "path": "data/R10/pairs/pair_04/input.pt"
+      },
+      "pair_id": "pair_04",
+      "pair_index": 4,
+      "reference_HA_A": 30,
+      "reference_HA_B": 24,
+      "uniprot_A": "P23202",
+      "uniprot_B": "Q8VZS8"
+    },
+    {
+      "endpoint_A": "Q8C4B4_9ODX_A1CA2",
+      "endpoint_B": "Q9Y2U9_8SGE_ZWS",
+      "generation_atom_count": 32,
+      "input": {
+        "path": "data/R10/pairs/pair_05/input.pt"
+      },
+      "pair_id": "pair_05",
+      "pair_index": 5,
+      "reference_HA_A": 30,
+      "reference_HA_B": 33,
+      "uniprot_A": "Q8C4B4",
+      "uniprot_B": "Q9Y2U9"
+    },
+    {
+      "endpoint_A": "O49686_5UR6_8KM",
+      "endpoint_B": "P32318_4Y4L_48N",
+      "generation_atom_count": 31,
+      "input": {
+        "path": "data/R10/pairs/pair_06/input.pt"
+      },
+      "pair_id": "pair_06",
+      "pair_index": 6,
+      "reference_HA_A": 23,
+      "reference_HA_B": 39,
+      "uniprot_A": "O49686",
+      "uniprot_B": "P32318"
+    },
+    {
+      "endpoint_A": "A8J8W0_6FN2_HDF",
+      "endpoint_B": "P0C024_5QHF_H1G",
+      "generation_atom_count": 28,
+      "input": {
+        "path": "data/R10/pairs/pair_07/input.pt"
+      },
+      "pair_id": "pair_07",
+      "pair_index": 7,
+      "reference_HA_A": 26,
+      "reference_HA_B": 29,
+      "uniprot_A": "A8J8W0",
+      "uniprot_B": "P0C024"
+    },
+    {
+      "endpoint_A": "P70303_7MIU_ZG4",
+      "endpoint_B": "Q9H1A3_9VPQ_A1ES7",
+      "generation_atom_count": 35,
+      "input": {
+        "path": "data/R10/pairs/pair_08/input.pt"
+      },
+      "pair_id": "pair_08",
+      "pair_index": 8,
+      "reference_HA_A": 33,
+      "reference_HA_B": 36,
+      "uniprot_A": "P70303",
+      "uniprot_B": "Q9H1A3"
+    },
+    {
+      "endpoint_A": "P27472_6U77_VMC",
+      "endpoint_B": "Q9W469_7CIX_COA",
+      "generation_atom_count": 38,
+      "input": {
+        "path": "data/R10/pairs/pair_09/input.pt"
+      },
+      "pair_id": "pair_09",
+      "pair_index": 9,
+      "reference_HA_A": 28,
+      "reference_HA_B": 48,
+      "uniprot_A": "P27472",
+      "uniprot_B": "Q9W469"
+    }
+  ],
+  "counts": {
+    "pairs": 10,
+    "targets": 20,
+    "models": 8,
+    "attempts_per_model_per_pair": 32,
+    "attempts_per_model": 320,
+    "total_attempts": 2560
+  },
+  "path_base": "repository_root",
+  "pair_receptor_index": "data/PAIR_RECEPTOR_INDEX.json"
+}
