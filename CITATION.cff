@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use MolDuet, please cite this software."
+message: "If you use MolDuet, please cite the bioRxiv preprint."
 type: software
 title: "MolDuet: Joint dual-target molecular generation with pocket-specific conformations"
 version: 1.0.0
@@ -16,3 +16,19 @@ authors:
     given-names: Xingyu
   - family-names: Zhao
     given-names: Peilin
+preferred-citation:
+  type: article
+  title: "MolDuet: Joint dual-target molecular generation with pocket-specific conformations"
+  authors:
+    - family-names: You
+      given-names: Zhongyu
+    - family-names: Wang
+      given-names: Rubo
+    - family-names: Gao
+      given-names: Xingyu
+    - family-names: Zhao
+      given-names: Peilin
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.12.10.772799"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.10.772799v1"

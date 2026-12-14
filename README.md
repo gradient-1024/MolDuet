@@ -180,13 +180,16 @@ Model and benchmark terminology and stable data identifiers are listed in
 
 ## Citation
 
+If you use MolDuet, please cite the [bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.12.10.772799v1).
+
 ```bibtex
-@software{molduet2026,
+@article{molduet2026,
   author = {You, Zhongyu and Wang, Rubo and Gao, Xingyu and Zhao, Peilin},
-  title = {MolDuet: Joint dual-target molecular generation with pocket-specific conformations},
+  title = {{MolDuet}: Joint dual-target molecular generation with pocket-specific conformations},
   year = {2026},
-  version = {1.0.0},
-  url = {https://github.com/gradient-1024/MolDuet}
+  journal = {bioRxiv},
+  doi = {10.64898/2026.12.10.772799},
+  url = {https://www.biorxiv.org/content/10.64898/2026.12.10.772799v1}
 }
 ```
 
